@@ -30,7 +30,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           repository: govfresh/schemaGov
-          ref: 3061e7515b71fa79109a6541ffd03c188a2134f3
+          ref: 314fa496c43abf0eb62fb74a3a2dded666b286d4
           path: schemaGov
           persist-credentials: false
       - uses: actions/setup-python@v7
