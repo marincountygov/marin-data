@@ -110,4 +110,5 @@ An app never edits a copy. `consumers.json` lists each app, the files it copies,
 ## Retired and leftover
 
 - `convert_org.py` and `tests/` made the first version of the organization data. Do not run them. The organization data is now kept by hand. `FINDINGS.md` explains why.
-- `BUDGET-PLAN.md`, `BUDGET-DOCS-PLAN.md` and `CIP-PLAN.md` are design notes for the budget and capital extracts.
+- `plans/BUDGET-PLAN.md` and `plans/BUDGET-DOCS-PLAN.md` are design notes for the budget extracts.
+- Capital plan (`extract_cip.py`): the book's text says 227 projects and its tables list 226. Still to ask the County: the Civic Center subtotal, and which department and fund each project belongs to.
