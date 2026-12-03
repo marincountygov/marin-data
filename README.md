@@ -26,7 +26,7 @@ Published at https://marincountygov.github.io/marin-data/. Every file in this re
 | `organizations/monitors-not-organizations.json` | Watched names that are not County organizations, with the reason | By hand | marin-mentions |
 | `organizations/aliases.json` | Other names for organizations, such as CDA | Generated | marin-reach |
 | `organizations/place-aliases.json` | Other names for each place (such as `D3` for District 3), and the name an app shows for it | Generated | marin-reach |
-| `projects/projects.json` | The projects and campaigns the apps show: each with a Links campaign code, and whether Reach lists it and Mentions watches its name | By hand | marin-links, marin-reach, marin-mentions |
+| `projects/projects.json` | The projects and campaigns the apps show: each with a Links campaign code, whether Reach lists it and Mentions watches its name, whether Pulse lists it, and the organization that runs it (`owner`) | By hand | marin-links, marin-reach, marin-mentions, marin-pulse |
 | `engage/campaigns.json` | The Engage Marin campaigns, each for one project or one organization, with its questions and their links | By hand | marin-pulse |
 | `organizations/index.json` | A short list of every organization: id, name, other names, type and parent | Generated | marin-os |
 | `output/sources.json` | The older shape of `sources.json` that some app scripts still read | Generated | marin-budget, marin-pulse |
@@ -44,6 +44,7 @@ The files marked "Generated" are never edited by hand. Change what they come fro
 **Add a project:** add an entry to `projects/projects.json`. Give it an `id` (permanent), a `name`, and only the apps that should show it:
 - `links` with a new permanent `code` (the next `cmp-NN`) and `legacy: []`, to show it as a campaign in Marin Links.
 - `pulse: true`, to list it in Marin Pulse. Only real projects get it: leave it out for a campaign or an event series.
+- `owner`, the `@id` of the organization that runs it (from `output/organizations.jsonld`), for a project Marin Pulse lists. Pulse links the project and the organization to each other.
 - `reach: true`, to list it in the Project filter in Marin Reach. It shows with a count of 0 until it has engagements.
 - `mentions` with `include`, the phrases Marin Mentions watches for. Use the exact project name.
 
