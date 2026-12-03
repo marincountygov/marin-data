@@ -138,6 +138,14 @@
           "to": "organization/data/facilities.jsonld"
         },
         {
+          "from": "output/services.jsonld",
+          "to": "organization/data/services.jsonld"
+        },
+        {
+          "from": "output/events.jsonld",
+          "to": "organization/data/events.jsonld"
+        },
+        {
           "from": "organizations/place-kinds.json",
           "to": "organization/data/place-kinds.json"
         },
@@ -163,7 +171,7 @@
         "node scripts/build-organization.js ../marin-data/output"
       ],
       "check": "bash scripts/check.sh",
-      "notes": "build-organization.js copies the files itself. It also reads budgets.jsonld, budget-lines.jsonld and source/budget-display.json from output/ for the Budget tab. It reads output/statistics/ (variables, datasets, topics and the county and places observations) for the Census section of a place's About tab. The Projects pages are built from projects/projects.json. The Engage tab on project and organization pages is built from engage/campaigns.json. The home page search reads data/search-index.json, copied from organizations/search-index.json."
+      "notes": "build-organization.js copies the files itself. It also reads budgets.jsonld, budget-lines.jsonld and source/budget-display.json from output/ for the Budget tab. It reads output/statistics/ (variables, datasets, topics and the county and places observations) for the Census tab of a place. The Projects pages are built from projects/projects.json, and each project's owner links it to the organization that runs it (a Projects tab there). The Services tab of an organization is built from services.jsonld, the People pages (for now only people who hold a post, the supervisors) from people.jsonld, roles.jsonld and posts.jsonld, and the Events pages from events.jsonld. Labels for every kind come from place-kinds.json. The Engage tab on project and organization pages is built from engage/campaigns.json. The home page search reads data/search-index.json, copied from organizations/search-index.json."
     },
     {
       "repo": "marin-budget",
@@ -316,7 +324,7 @@
         "node scripts/build-pmrs.js"
       ],
       "check": "bash scripts/check.sh",
-      "notes": "The Personnel Management Regulations pages are built from the three regulations files. The search box on the home page also reads the list of organizations, programs, places and services (data/search-index.json)."
+      "notes": "The Personnel Management Regulations pages are built from the three regulations files. The search box on the home page also reads the list of organizations, programs, places, services, people, projects and events (data/search-index.json)."
     },
     {
       "repo": "marin-census",

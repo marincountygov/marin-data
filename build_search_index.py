@@ -2,15 +2,19 @@
 """Write organizations/search-index.json: one flat list of what a person can look up, for a search box.
 
 Each entry is { "k": kind, "n": name, "a": other names, "c": a code (when it has one), "d": one plain line, "h": where it opens }.
+"kinds" lists every kind in the order a search box shows them, each with the heading for its group ("plural"), so an app
+reads them from here instead of keeping its own list.
 `h` is a page of Marin Pulse, relative to "base" (or a whole address, for an organization that is not the County's). The kinds:
 
   Organization  the County's departments and offices (output/organizations.jsonld) and the other organizations (external-organizations.jsonld)
   Program       output/programs.jsonld
   Place         every city, district, community and building (organizations/locations.json), with their other names
-  Service       output/services.jsonld, opened on its provider's page
-  Person        the people who hold a post (output/people.jsonld and roles.jsonld): the name and the post, opened on the organization they serve
+  Service       output/services.jsonld, opened on the Services tab of its provider's page
+  Person        every person who holds a post (roles.jsonld; for now, the supervisors), opened on their own page
+  Project       the projects Marin Pulse lists (projects/projects.json), with the organization that runs each
+  Event         output/events.jsonld, opened on its own page
 
-Nothing here that is not already public on a Marin Pulse page. Built from the files in output/; do not edit by hand.
+Nothing here that is not already public on a Marin Pulse page. Built from the files in output/ and projects/; do not edit by hand.
 
   python3 build_search_index.py           write organizations/search-index.json
   python3 build_search_index.py --check   fail if the file is out of date
@@ -75,7 +79,7 @@ for loc in locations["locations"]:
 
 for s in graph("services"):
     provider = (s.get("provider") or {}).get("@id")
-    entries.append({"k": "Service", "n": s["name"], "a": sorted(s.get("alternateName", [])), "c": "", "d": f"Service of {org_name[provider]}" if provider in org_name else "Service", "h": org_page.get(provider, "")})
+    entries.append({"k": "Service", "n": s["name"], "a": sorted(s.get("alternateName", [])), "c": "", "d": f"Service of {org_name[provider]}" if provider in org_name else "Service", "h": org_page[provider] + "#services" if provider in org_page else ""})
 
 roles = {}
 for r in graph("roles"):
@@ -83,11 +87,25 @@ for r in graph("roles"):
 for person in graph("people"):
     mine = roles.get(person["@id"], [])
     if not mine:
-        continue
-    where = (mine[0].get("memberOf") or {}).get("@id")
-    entries.append({"k": "Person", "n": person["name"], "a": [], "c": "", "d": "; ".join(sorted({r["roleName"] for r in mine})), "h": org_page.get(where, "")})
+        continue  # for now only people who hold a post (the supervisors) have a page
+    entries.append({"k": "Person", "n": person["name"], "a": sorted(person.get("alternateName", [])), "c": "", "d": "; ".join(sorted({r["roleName"] for r in mine})), "h": f"people/{slug(person['@id'])}.html"})
 
-errors = [f"{e['k']} {e['n']!r}: needs a page to open" for e in entries if not e["h"]]
+for project in json.loads((ROOT / "projects" / "projects.json").read_text())["projects"]:
+    if not project.get("pulse"):
+        continue  # only the projects Marin Pulse has a page for
+    owner = org_name.get(project.get("owner"), "")
+    entries.append({"k": "Project", "n": project["name"], "a": [], "c": "", "d": f"Project of {owner}" if owner else "Project", "h": f"projects/{project['id']}.html"})
+
+for event in graph("events"):
+    entries.append({"k": "Event", "n": event["name"], "a": sorted(event.get("alternateName", [])), "c": "", "d": "Event", "h": f"events/{slug(event['@id'])}.html"})
+
+# The kinds in the order a search box shows them. The plural is the group heading; where organizations/place-kinds.json
+# has the kind (person, service, project, event) its plural comes from there.
+place_kinds = {k["key"]: k for k in json.loads((ROOT / "organizations" / "place-kinds.json").read_text())["kinds"]}
+KINDS = [("Organization", "Organizations"), ("Program", "Programs"), ("Place", "Places"), ("Service", place_kinds["service"]["plural"]),
+         ("Person", place_kinds["person"]["plural"]), ("Project", place_kinds["project"]["plural"]), ("Event", place_kinds["event"]["plural"])]
+errors = [f"{e['k']} {e['n']!r}: is not one of the kinds" for e in entries if e["k"] not in dict(KINDS)]
+errors += [f"{e['k']} {e['n']!r}: needs a page to open" for e in entries if not e["h"]]
 errors += [f"{e['k']} {e['n']!r}: needs a name" for e in entries if not e["n"].strip()]
 if errors:
     sys.exit("\n".join(errors))
@@ -99,8 +117,9 @@ for e in entries:  # empty fields are left out: the file stays small
 doc = {
     "schemaVersion": "1.0.0",
     "title": "What a person can look up in County of Marin data: one list for a search box",
-    "generated": "Generated by build_search_index.py from output/ and organizations/locations.json. Do not edit.",
+    "generated": "Generated by build_search_index.py from output/, projects/projects.json and organizations/locations.json. Do not edit.",
     "base": BASE,
+    "kinds": [{"k": k, "plural": plural} for k, plural in KINDS],
     "entries": entries,
 }
 text = json.dumps(doc, indent=1, ensure_ascii=False) + "\n"

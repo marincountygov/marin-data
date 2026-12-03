@@ -26,6 +26,7 @@
               "legacy": { "type": "array", "items": { "type": "string" }, "description": "Older values that mean the same project." }
             }
           },
+          "owner": { "type": "string", "pattern": "^https://marincountygov\\.github\\.io/marin-data/id/organization/[a-z0-9]+(-[a-z0-9]+)*$", "description": "The @id of the organization that runs the project, from output/organizations.jsonld." },
           "pulse": { "const": true, "description": "Lists the project in Marin Pulse. Leave it out for a campaign or event series that is not a project." },
           "reach": { "const": true, "description": "Shows the project in the Project filter in Marin Reach, even with no engagements." },
           "mentions": {

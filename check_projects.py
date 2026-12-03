@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check projects/projects.json: fields, unique ids, names and Links codes, and the shape of each app's block.
+"""Check projects/projects.json: fields, unique ids, names and Links codes, owners, and the shape of each app's block.
 
   python3 check_projects.py
   python3 check_projects.py --against origin/main
@@ -23,6 +23,7 @@ item = schema["properties"]["projects"]["items"]
 allowed, links_allowed = set(item["properties"]), set(item["properties"]["links"]["properties"])
 mentions_allowed = set(item["properties"]["mentions"]["properties"])
 SLUG, CODE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$"), re.compile(r"^cmp-[0-9]{2,}$")
+ORG_IDS = {o["@id"] for o in json.loads((ROOT / "output" / "organizations.jsonld").read_text())["@graph"]}
 errors, ids, names, codes = [], set(), set(), set()
 
 for p in doc["projects"]:
@@ -42,6 +43,8 @@ for p in doc["projects"]:
     if n in names:
         errors.append(f"{i}: name {p.get('name')!r} is used twice")
     names.add(n)
+    if "owner" in p and p["owner"] not in ORG_IDS:
+        errors.append(f"{i}: owner {p['owner']} is not an organization in output/organizations.jsonld")
     if "pulse" in p and p["pulse"] is not True:
         errors.append(f"{i}: pulse must be true, or left out")
     if "reach" in p and p["reach"] is not True:
