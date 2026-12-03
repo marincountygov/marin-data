@@ -10,7 +10,7 @@ reads them from here instead of keeping its own list.
   Program       output/programs.jsonld
   Place         every city, district, community and building (organizations/locations.json), with their other names
   Service       output/services.jsonld, opened on the Services tab of its provider's page
-  Person        every person (output/people.jsonld), with their post when they hold one (roles.jsonld), opened on their own page
+  Person        every person who holds a post (roles.jsonld; for now, the supervisors), opened on their own page
   Project       the projects Marin Pulse lists (projects/projects.json), with the organization that runs each
   Event         output/events.jsonld, opened on its own page
 
@@ -86,7 +86,9 @@ for r in graph("roles"):
     roles.setdefault((r.get("member") or {}).get("@id"), []).append(r)
 for person in graph("people"):
     mine = roles.get(person["@id"], [])
-    entries.append({"k": "Person", "n": person["name"], "a": sorted(person.get("alternateName", [])), "c": "", "d": "; ".join(sorted({r["roleName"] for r in mine})) or "Person", "h": f"people/{slug(person['@id'])}.html"})
+    if not mine:
+        continue  # for now only people who hold a post (the supervisors) have a page
+    entries.append({"k": "Person", "n": person["name"], "a": sorted(person.get("alternateName", [])), "c": "", "d": "; ".join(sorted({r["roleName"] for r in mine})), "h": f"people/{slug(person['@id'])}.html"})
 
 for project in json.loads((ROOT / "projects" / "projects.json").read_text())["projects"]:
     if not project.get("pulse"):
