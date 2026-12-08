@@ -7,7 +7,7 @@
     "A consumer never edits a copy. Change the data in marin-data, then sync.",
     "dependsOn names a repo whose own output is needed first, so it must be synced before this one.",
     "A consumer records the marin-data commit it last synced in marin-data.lock at its root, written by scripts/lock.sh after marin-data is pushed. Its CI checks out that commit, so a later change here cannot turn it red. With no lock file, the CI skips the comparison.",
-    "sync_copies.py copies and checks every file a consumer lists, so a consumer needs no sync script of its own. A consumer whose build copies its own files (marin-pulse, marin-budget) lists no sync command."
+    "sync_copies.py copies and checks every file a consumer lists, so a consumer needs no sync script of its own. A consumer whose build copies its own files (marin-budget) lists no sync command."
   ],
   "consumers": [
     {
@@ -166,12 +166,14 @@
           "to": "data/search-index.json"
         }
       ],
-      "sync": [],
+      "sync": [
+        "python3 ../marin-data/scripts/sync_copies.py ."
+      ],
       "build": [
         "node scripts/build-organization.js ../marin-data/output"
       ],
       "check": "bash scripts/check.sh",
-      "notes": "build-organization.js copies the files itself. It also reads budgets.jsonld, budget-lines.jsonld and source/budget-display.json from output/ for the Budget tab. It reads output/statistics/ (variables, datasets, topics and the county and places observations) for the Census tab of a place. The Projects pages are built from projects/projects.json, and each project's owner links it to the organization that runs it (a Projects tab there). The Services tab of an organization is built from services.jsonld, the People pages (for now only people who hold a post, the supervisors) from people.jsonld, roles.jsonld and posts.jsonld, and the Events pages from events.jsonld. Labels for every kind come from place-kinds.json. The Engage tab on project and organization pages is built from engage/campaigns.json. The home page search reads data/search-index.json, copied from organizations/search-index.json."
+      "notes": "sync_copies.py copies the files. build-organization.js also reads budgets.jsonld, budget-lines.jsonld and source/budget-display.json from output/ for the Budget tab. It reads output/statistics/ (variables, datasets, topics and the county and places observations) for the Census tab of a place. The Projects pages are built from projects/projects.json, and each project's owner links it to the organization that runs it (a Projects tab there). The Services tab of an organization is built from services.jsonld, the People pages (for now only people who hold a post, the supervisors) from people.jsonld, roles.jsonld and posts.jsonld, and the Events pages from events.jsonld. Labels for every kind come from place-kinds.json. The Engage tab on project and organization pages is built from engage/campaigns.json. The home page search reads data/search-index.json, copied from organizations/search-index.json."
     },
     {
       "repo": "marin-budget",
@@ -321,7 +323,8 @@
         "python3 ../marin-data/scripts/sync_copies.py ."
       ],
       "build": [
-        "node scripts/build-pmrs.js"
+        "node scripts/build-pmrs.js",
+        "node scripts/build-search-index.js"
       ],
       "check": "bash scripts/check.sh",
       "notes": "The Personnel Management Regulations pages are built from the three regulations files. The search box on the home page also reads the list of organizations, programs, places, services, people, projects and events (data/search-index.json)."

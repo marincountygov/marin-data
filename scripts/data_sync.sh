@@ -9,6 +9,8 @@
 # 3. Otherwise writes marin-data.lock, then runs the consumer's own check.sh. If the check fails, so does this.
 # Writes changed=true or changed=false to $GITHUB_OUTPUT when it is set.
 set -euo pipefail
+# No Python cache files: they differ on every run, so the data-sync branch would be pushed again every hour.
+export PYTHONDONTWRITEBYTECODE=1
 HERE=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)
 CONSUMER=$(cd -- "${1:?usage: data_sync.sh <consumer folder>}" && pwd)
 out() { [[ -z "${GITHUB_OUTPUT:-}" ]] || printf '%s\n' "$1" >> "$GITHUB_OUTPUT"; }
