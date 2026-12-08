@@ -50,7 +50,15 @@ def prop(record, property_id):
 
 organizations = graph("organizations")
 org_name = {o["@id"]: o["name"] for o in organizations}
-org_page = {o["@id"]: f"organization/{slug(o['@id'])}.html" for o in organizations}
+
+
+def page_of(o):
+    """An organization's page in Marin Pulse. A service area has its own folder there (urlOf in its build-organization.js)."""
+    name = slug(o["@id"])
+    return f"service-areas/{name.removeprefix('service-area-')}.html" if o.get("organizationClassification") == "serviceArea" else f"organization/{name}.html"
+
+
+org_page = {o["@id"]: page_of(o) for o in organizations}
 CLASS = {"department": "Department", "division": "Division", "serviceArea": "Service area", "office": "Office", "government": "County government", "authority": "Authority", "legislature": "Board", "court": "Court"}
 entries = []
 
