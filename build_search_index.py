@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Write organizations/search-index.json: one flat list of what a person can look up, for a search box.
 
-Each entry is { "k": kind, "n": name, "a": other names, "c": a code (when it has one), "d": one plain line, "h": where it opens }.
+Each entry is { "k": kind, "n": name, "a": other names, "c": a code, "w": what it is and what it is part of ("Division of Health
+and Human Services"), "d": its description, "h": where it opens }. A field with nothing in it is left out, and so is a "w" that
+only repeats the kind.
 "kinds" lists every kind in the order a search box shows them, each with the heading for its group ("plural"), so an app
 reads them from here instead of keeping its own list.
 `h` is a page of Marin Pulse, relative to "base" (or a whole address, for an organization that is not the County's). The kinds:
@@ -64,30 +66,30 @@ entries = []
 
 for o in organizations:
     kind = CLASS.get(o.get("organizationClassification"), "Organization")
-    parent = org_name.get((o.get("parentOrganization") or {}).get("@id"))
-    line = clip(o.get("description")) or (f"{kind} of {parent}" if parent else kind)
-    entries.append({"k": "Organization", "n": o["name"], "a": sorted(o.get("alternateName", [])), "c": prop(o, "local:marin-budget-department-code"), "d": line, "h": org_page[o["@id"]]})
+    parent = org_name.get((o.get("parentOrganization") or {}).get("@id")) if kind == "Division" else None  # a department's parent is its service area, which can have the same name
+    what = f"{kind} of {parent}" if parent else kind
+    entries.append({"k": "Organization", "n": o["name"], "a": sorted(o.get("alternateName", [])), "c": prop(o, "local:marin-budget-department-code"), "w": what, "d": clip(o.get("description")), "h": org_page[o["@id"]]})
 
 for o in graph("external-organizations"):
     if not o.get("url"):
         continue  # no page of ours and no address: nothing to open
     kind = CLASS.get(o.get("organizationClassification"), "Organization")
-    entries.append({"k": "Organization", "n": o["name"], "a": sorted(o.get("alternateName", [])), "c": "", "d": kind, "h": o.get("url") or ""})
+    entries.append({"k": "Organization", "n": o["name"], "a": sorted(o.get("alternateName", [])), "c": "", "w": kind, "h": o.get("url") or ""})
 
 for p in graph("programs"):
     owner = org_name.get((p.get("administeredBy") or {}).get("@id"), "")
-    entries.append({"k": "Program", "n": p["name"], "a": sorted(p.get("alternateName", [])), "c": "", "d": f"Program of {owner}" if owner else "Program", "h": f"programs/{slug(p['@id'])}.html"})
+    entries.append({"k": "Program", "n": p["name"], "a": sorted(p.get("alternateName", [])), "c": "", "w": f"Program of {owner}" if owner else "Program", "h": f"programs/{slug(p['@id'])}.html"})
 
 # Places: the list of places that have a page, with each one's other names.
 locations = json.loads((ROOT / "organizations" / "locations.json").read_text())
 kind_label = {k["key"]: k["singular"] for k in locations["kinds"]}
 others = {r["@id"]: r.get("alternateName", []) for r in graph("jurisdictions") + graph("facilities")}
 for loc in locations["locations"]:
-    entries.append({"k": "Place", "n": loc["label"], "a": sorted(others.get(loc["id"], [])), "c": "", "d": kind_label.get(loc["kind"], str(loc["kind"]).title()), "h": f"places/{loc['code']}.html"})
+    entries.append({"k": "Place", "n": loc["label"], "a": sorted(others.get(loc["id"], [])), "c": "", "w": kind_label.get(loc["kind"], str(loc["kind"]).title()), "h": f"places/{loc['code']}.html"})
 
 for s in graph("services"):
     provider = (s.get("provider") or {}).get("@id")
-    entries.append({"k": "Service", "n": s["name"], "a": sorted(s.get("alternateName", [])), "c": "", "d": f"Service of {org_name[provider]}" if provider in org_name else "Service", "h": org_page[provider] + "#services" if provider in org_page else ""})
+    entries.append({"k": "Service", "n": s["name"], "a": sorted(s.get("alternateName", [])), "c": "", "w": f"Service of {org_name[provider]}" if provider in org_name else "Service", "h": org_page[provider] + "#services" if provider in org_page else ""})
 
 roles = {}
 for r in graph("roles"):
@@ -96,16 +98,16 @@ for person in graph("people"):
     mine = roles.get(person["@id"], [])
     if not mine:
         continue  # for now only people who hold a post (the supervisors) have a page
-    entries.append({"k": "Person", "n": person["name"], "a": sorted(person.get("alternateName", [])), "c": "", "d": "; ".join(sorted({r["roleName"] for r in mine})), "h": f"people/{slug(person['@id'])}.html"})
+    entries.append({"k": "Person", "n": person["name"], "a": sorted(person.get("alternateName", [])), "c": "", "w": "; ".join(sorted({r["roleName"] for r in mine})), "h": f"people/{slug(person['@id'])}.html"})
 
 for project in json.loads((ROOT / "projects" / "projects.json").read_text())["projects"]:
     if not project.get("pulse"):
         continue  # only the projects Marin Pulse has a page for
     owner = org_name.get(project.get("owner"), "")
-    entries.append({"k": "Project", "n": project["name"], "a": [], "c": "", "d": f"Project of {owner}" if owner else "Project", "h": f"projects/{project['id']}.html"})
+    entries.append({"k": "Project", "n": project["name"], "a": [], "c": "", "w": f"Project of {owner}" if owner else "Project", "h": f"projects/{project['id']}.html"})
 
 for event in graph("events"):
-    entries.append({"k": "Event", "n": event["name"], "a": sorted(event.get("alternateName", [])), "c": "", "d": "Event", "h": f"events/{slug(event['@id'])}.html"})
+    entries.append({"k": "Event", "n": event["name"], "a": sorted(event.get("alternateName", [])), "c": "", "w": "Event", "h": f"events/{slug(event['@id'])}.html"})
 
 # The kinds in the order a search box shows them. The plural is the group heading; where organizations/place-kinds.json
 # has the kind (person, service, project, event) its plural comes from there.
@@ -119,9 +121,9 @@ if errors:
     sys.exit("\n".join(errors))
 entries.sort(key=lambda e: (e["k"], e["n"].casefold()))
 for e in entries:  # empty fields are left out: the file stays small
-    for key in ("a", "c"):
-        if not e[key]:
-            del e[key]
+    for key in ("a", "c", "w", "d"):
+        if not e.get(key) or (key == "w" and e["w"] == e["k"]):
+            e.pop(key, None)
 doc = {
     "schemaVersion": "1.0.0",
     "title": "What a person can look up in County of Marin data: one list for a search box",
