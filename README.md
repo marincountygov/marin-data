@@ -83,7 +83,7 @@ Never reuse or renumber a code. Run `python3 check_projects.py`. The apps pick i
 
 **Change or add a brand:** edit `brand/<slug>/brand.json` and put the files it names in `brand/<slug>/assets/`. To start a new brand, copy `templates/brand.template.json`. Run `python3 check_brand.py`. It fails if `brand.json` names a file that is missing, or a file is not named.
 
-**Read a new budget book:** download it from its link in `sources.json`, then run the extract script, for example `python3 extract_budget.py BOOK.pdf`. The scripts need `pypdf`. They write into `output/` and check their numbers against the totals the book prints.
+**Read a new budget book:** download it from its link in `sources.json`, then run the extract script, for example `python3 extract_budget.py BOOK.pdf`. The scripts need `pypdf` (`python3 -m pip install -r requirements-budget.txt`). They write into `output/` and check their numbers against the totals the book prints.
 
 ## Check before you commit
 
