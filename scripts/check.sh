@@ -37,6 +37,12 @@ python3 check_consumers.py          # every file a consumer copies exists
 python3 check_brand.py              # brand.json files and their assets agree
 python3 check_projects.py           # the shared list of projects is well formed
 python3 check_engage.py             # the Engage campaigns name real projects and organizations
+# Outside code must be on the approved list (marin-digital-standards/security/dependencies.md). GitHub runs this on every pull request too.
+if [[ -f "$ROOT/../marin-app-shell/scripts/audit-dependencies.py" && -f "$ROOT/../marin-digital-standards/security/approved-dependencies.json" ]]; then
+  python3 "$ROOT/../marin-app-shell/scripts/audit-dependencies.py" "$ROOT" --fail
+else
+  printf 'SKIP: marin-app-shell and marin-digital-standards are not next to this repo; outside code was not checked.\n' >&2
+fi
 # Nothing permanent about a project may change (ids, Links codes). Compared with main. In GitHub the check
 # must run, so a missing main is an error there. On your own machine it is skipped if main has not been fetched.
 if git rev-parse --verify --quiet origin/main >/dev/null 2>&1; then

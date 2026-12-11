@@ -1,0 +1,2 @@
+# For the budget book scripts (extract_budget.py, extract_budget_2025.py, extract_cip.py), run by hand.
+pypdf==7.2.0
