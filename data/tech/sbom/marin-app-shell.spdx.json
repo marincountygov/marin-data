@@ -1,0 +1,38 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "com.github.marincountygov/marin-app-shell",
+  "documentNamespace": "https://spdx.org/spdxdocs/protobom/20f950ff-0de6-45db-8b73-a726a5878c0a",
+  "creationInfo": {
+    "creators": [
+      "Tool: protobom-v0.0.0-20261209204901-415b4b753458+dirty",
+      "Tool: GitHub.com-Dependency-Graph"
+    ],
+    "created": "2026-12-10T00:18:13Z"
+  },
+  "packages": [
+    {
+      "name": "com.github.marincountygov/marin-app-shell",
+      "SPDXID": "SPDXRef-github-marincountygov-marin-app-shell-main-c9d27c",
+      "versionInfo": "main",
+      "downloadLocation": "git+https://github.com/marincountygov/marin-app-shell",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/marincountygov/marin-app-shell@main"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relatedSpdxElement": "SPDXRef-github-marincountygov-marin-app-shell-main-c9d27c",
+      "relationshipType": "DESCRIBES"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "com.github.marincountygov/marin-census",
+  "documentNamespace": "https://spdx.org/spdxdocs/protobom/e54d9433-eee1-4749-ac24-6ece94bb4b50",
+  "creationInfo": {
+    "creators": [
+      "Tool: protobom-v0.0.0-20261209204901-415b4b753458+dirty",
+      "Tool: GitHub.com-Dependency-Graph"
+    ],
+    "created": "2026-12-10T00:18:12Z"
+  },
+  "packages": [
+    {
+      "name": "com.github.marincountygov/marin-census",
+      "SPDXID": "SPDXRef-github-marincountygov-marin-census-main-e2628f",
+      "versionInfo": "main",
+      "downloadLocation": "git+https://github.com/marincountygov/marin-census",
+      "filesAnalyzed": false,
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/marincountygov/marin-census@main"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relatedSpdxElement": "SPDXRef-github-marincountygov-marin-census-main-e2628f",
+      "relationshipType": "DESCRIBES"
+    }
+  ]
+}
