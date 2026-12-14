@@ -1,0 +1,108 @@
+name: Update tech data
+
+# Runs scripts/marinos/tech.js: languages, dependency graph SBOMs, bundled components and declared AI use from each
+# MarinOS app's repository. Uses only the built-in GITHUB_TOKEN; every app repository is public.
+#   Weekly + "Run workflow": collect, commit data/tech/ to the data branch, then start publish.yml.
+#   Pull requests: smoke check only. Nothing is written.
+# The data branch is not covered by the rule on main, so this job can commit to it. Nothing on it is code.
+# catalog.json and tech-components.json are read from marin-os, which owns them.
+
+on:
+  schedule:
+    - cron: "43 9 * * 1"
+  workflow_dispatch:
+    inputs:
+      app:
+        description: "Only refresh this app id (leave blank to refresh everything)"
+        required: false
+        default: ""
+  pull_request:
+    branches: [main]
+    paths:
+      - scripts/marinos/tech.js
+      - scripts/marinos/check-tech.js
+      - scripts/marinos/paths.js
+      - .github/workflows/update-tech.yml
+
+concurrency:
+  group: update-tech
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    # Commits to the data branch and starts publish.yml, so only non-PR runs need these.
+    permissions:
+      contents: write
+      actions: write
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      MARINOS_DIR: ${{ github.workspace }}/marin-os
+      DATA_DIR: ${{ github.workspace }}/data-branch/data
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: marincountygov/marin-os
+          path: marin-os
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: data
+          path: data-branch
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24"
+
+      - name: Smoke check (pull request)
+        if: github.event_name == 'pull_request'
+        run: node scripts/marinos/tech.js --dry-run
+
+      - name: Collect
+        if: github.event_name != 'pull_request'
+        env:
+          APP_ID: ${{ inputs.app }}
+        run: |
+          if [ -n "$APP_ID" ]; then
+            node scripts/marinos/tech.js --app "$APP_ID"
+          else
+            node scripts/marinos/tech.js
+          fi
+
+      - name: Validate
+        if: github.event_name != 'pull_request'
+        run: node scripts/marinos/check-tech.js
+
+      - name: Commit to the data branch
+        id: commit
+        if: github.event_name != 'pull_request'
+        working-directory: data-branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/tech
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "Update tech data"
+          # The Lighthouse job commits to the same branch. Put this commit on top of it and try again; where both
+          # changed a file, this run's newer result wins.
+          for attempt in 1 2 3; do
+            if git push origin HEAD:data; then echo "pushed=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+            echo "data moved on (attempt $attempt); rebuilding this commit on top of it."
+            git fetch origin data
+            git rebase -X theirs origin/data
+          done
+          echo "Could not push to data after 3 tries." >&2
+          exit 1
+
+      # A push made with this job's token starts no other workflow, so start the publish by hand.
+      - name: Publish
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish.yml --repo "${{ github.repository }}" --ref main
