@@ -15,7 +15,14 @@ OUT=args.out
 if args.check:
     import tempfile; WANT=OUT; OUT=Path(tempfile.mkdtemp())
 OUT.mkdir(parents=True,exist_ok=True)
-soup=BeautifulSoup(SRC.read_text(encoding='utf-8'),'html.parser')
+# The page read must be the one sources.json lists: its date ("hashed") is the day this copy was last checked against HR's page,
+# and it is written on the manual's source as "Last checked". A newly saved page needs its sha256, bytes and hashed date in sources.json first.
+import sources_lib
+ENTRY=sources_lib.get('personnel-management-regulations')
+raw=SRC.read_bytes()
+if hashlib.sha256(raw).hexdigest()!=ENTRY['sha256']:
+    sys.exit(f'{SRC.name} is not the page sources.json lists. If it is a newly saved copy of HR\'s page, set its sha256, bytes, edition and hashed (the day it was saved) in sources.json, then run this again.')
+soup=BeautifulSoup(raw.decode('utf-8'),'html.parser')
 canonical=(soup.find('link',rel='canonical') or {}).get('href','')
 BASE='https://marincountygov.github.io/marin-data/id/regulation'
 MAN=f'{BASE}/personnel-management-regulations'
@@ -141,7 +148,7 @@ for p in pmrs:
 
 # Add source citation to manual only, plus LegislationObject rendering.
 manual={'@id':MAN,'@type':'Legislation','legislationIdentifier':'PMR','name':'Personnel Management Regulations','codificationLevel':'code','legislationType':'regulation','legislationJurisdiction':ref(JUR),'publisher':ref(HR),'citation':[canonical],'hasPart':[ref(s['@id']) for s in sections]}
-source_obj={'@id':MAN+'/source-html','@type':'LegislationObject','name':'All Personnel Management Regulations | County of Marin Human Resources','encodingFormat':'text/html','url':canonical,'contentUrl':canonical,'legislationLegalValue':'OfficialLegalValue'}
+source_obj={'@id':MAN+'/source-html','@type':'LegislationObject','name':'All Personnel Management Regulations | County of Marin Human Resources','encodingFormat':'text/html','url':canonical,'contentUrl':canonical,'legislationLegalValue':'OfficialLegalValue','identifier':[{'@type':'PropertyValue','propertyID':'local:pmr-last-checked','value':ENTRY['hashed']}]}
 
 # Definitions from PMR 2, section 2.1 text paragraphs pattern letter + term + definition.
 defs=[]; termset_id='https://marincountygov.github.io/marin-data/id/term-set/personnel-management-regulations'
