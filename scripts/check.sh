@@ -37,10 +37,11 @@ python3 check_consumers.py          # every file a consumer copies exists
 python3 check_brand.py              # brand.json files and their assets agree
 python3 check_projects.py           # the shared list of projects is well formed
 python3 check_engage.py             # the Engage campaigns name real projects and organizations
-# The MarinOS Tech and Lighthouse scripts, without the network. Their weekly results are on the data branch.
+# The MarinOS Tech, Lighthouse and Updates scripts, without the network. Their weekly results are on the data branch.
 for script in scripts/marinos/*.js; do node --check "$script"; done
 node scripts/marinos/test-lighthouse.js
 node scripts/marinos/test-scan-health.js
+node scripts/marinos/test-updates.js
 # The results themselves, when a copy is here (bash scripts/get-data.sh) and marin-os, which owns the catalog, is next to this repo.
 if [[ -d "$ROOT/data" && -f "$ROOT/../marin-os/catalog.json" ]]; then
   node scripts/marinos/check-tech.js

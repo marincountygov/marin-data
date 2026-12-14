@@ -1,0 +1,103 @@
+name: Update app updates
+
+# Runs scripts/marinos/updates.js: each MarinOS repository's merged pull requests, saved to data/updates/<repo>.json for
+# the shell's Updates section, so visitors' browsers never call GitHub. Uses only the built-in GITHUB_TOKEN.
+#   Daily + "Run workflow": collect, commit data/updates/ to the data branch, then start publish.yml.
+#   Pull requests: smoke check only. Nothing is written.
+# A repository that cannot be read keeps its last saved file, and the run still ends red so the failure shows.
+# The data branch is not covered by the rule on main, so this job can commit to it. Nothing on it is code.
+
+on:
+  schedule:
+    - cron: "17 13 * * *"
+  workflow_dispatch:
+    inputs:
+      repo:
+        description: "Only refresh this repository, such as marin-qr (leave blank to refresh everything)"
+        required: false
+        default: ""
+  pull_request:
+    branches: [main]
+    paths:
+      - scripts/marinos/updates.js
+      - scripts/marinos/paths.js
+      - .github/workflows/update-updates.yml
+
+concurrency:
+  group: update-updates
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    # Commits to the data branch and starts publish.yml, so only non-PR runs need these.
+    permissions:
+      contents: write
+      actions: write
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      DATA_DIR: ${{ github.workspace }}/data-branch/data
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: data
+          path: data-branch
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24"
+
+      - name: Smoke check (pull request)
+        if: github.event_name == 'pull_request'
+        run: node scripts/marinos/updates.js --dry-run
+
+      - name: Collect
+        id: collect
+        if: github.event_name != 'pull_request'
+        env:
+          REPO: ${{ inputs.repo }}
+        run: |
+          if [ -n "$REPO" ]; then
+            node scripts/marinos/updates.js --repo "$REPO" || echo "failed=true" >> "$GITHUB_OUTPUT"
+          else
+            node scripts/marinos/updates.js || echo "failed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit to the data branch
+        id: commit
+        if: github.event_name != 'pull_request'
+        working-directory: data-branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/updates
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "Update app updates"
+          # The Tech and Lighthouse jobs commit to the same branch. Put this commit on top of theirs and try again.
+          for attempt in 1 2 3; do
+            if git push origin HEAD:data; then echo "pushed=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+            echo "data moved on (attempt $attempt); rebuilding this commit on top of it."
+            git fetch origin data
+            git rebase -X theirs origin/data
+          done
+          echo "Could not push to data after 3 tries." >&2
+          exit 1
+
+      # A push made with this job's token starts no other workflow, so start the publish by hand.
+      - name: Publish
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish.yml --repo "${{ github.repository }}" --ref main
+
+      - name: Report a repository that could not be read
+        if: steps.collect.outputs.failed == 'true'
+        run: |
+          echo "At least one repository could not be read. Its last saved updates stay up. See the Collect step." >&2
+          exit 1
