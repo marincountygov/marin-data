@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "com.github.marincountygov/marin-docs",
-  "documentNamespace": "https://spdx.org/spdxdocs/protobom/41c0513b-ef51-48e7-bd04-947e67c3a49b",
+  "documentNamespace": "https://spdx.org/spdxdocs/protobom/7ef56c35-2ba4-484e-a7ba-0a19faa08a57",
   "creationInfo": {
     "creators": [
-      "Tool: protobom-v0.0.0-20261209204901-415b4b753458+dirty",
+      "Tool: protobom-v0.0.0-20261214215331-855dd4851337+dirty",
       "Tool: GitHub.com-Dependency-Graph",
       "Tool: dependabot"
     ],
-    "created": "2026-12-10T00:18:00Z"
+    "created": "2026-12-14T22:26:48Z"
   },
   "packages": [
     {
@@ -29,44 +29,72 @@
       ]
     },
     {
-      "name": "actions/checkout",
-      "SPDXID": "SPDXRef-githubactions-actions-checkout-7..-c5c952",
-      "versionInfo": "7.*.*",
+      "name": "marincountygov/marin-app-shell/.github/workflows/dependencies.yml",
+      "SPDXID": "SPDXRef-githubactions-marincountygovmarin-app-shell.githubworkflows-dependencies.yml-main-542a75",
+      "versionInfo": "main",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:githubactions/actions/checkout@7.%2A.%2A"
+          "referenceLocator": "pkg:githubactions/marincountygov/marin-app-shell/.github/workflows/dependencies.yml@main"
+        }
+      ]
+    },
+    {
+      "name": "marincountygov/marin-app-shell/.github/workflows/accessibility.yml",
+      "SPDXID": "SPDXRef-githubactions-marincountygovmarin-app-shell.githubworkflows-accessibility.yml-main-997a0e",
+      "versionInfo": "main",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:githubactions/marincountygov/marin-app-shell/.github/workflows/accessibility.yml@main"
+        }
+      ]
+    },
+    {
+      "name": "actions/checkout",
+      "SPDXID": "SPDXRef-githubactions-actions-checkout-3d3c42e5aac5ba805825da76410c181273ba90b1-a75f5c",
+      "versionInfo": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:githubactions/actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1"
         }
       ]
     },
     {
       "name": "actions/setup-node",
-      "SPDXID": "SPDXRef-githubactions-actions-setup-node-7..-123477",
-      "versionInfo": "7.*.*",
+      "SPDXID": "SPDXRef-githubactions-actions-setup-node-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce-9731ff",
+      "versionInfo": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:githubactions/actions/setup-node@7.%2A.%2A"
+          "referenceLocator": "pkg:githubactions/actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce"
         }
       ]
     },
     {
       "name": "actions/setup-python",
-      "SPDXID": "SPDXRef-githubactions-actions-setup-python-7..-900e64",
-      "versionInfo": "7.*.*",
+      "SPDXID": "SPDXRef-githubactions-actions-setup-python-6d4fd22b20465ccc0f7354476588e8df7c9ca0e0-42f512",
+      "versionInfo": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:githubactions/actions/setup-python@7.%2A.%2A"
+          "referenceLocator": "pkg:githubactions/actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0"
         }
       ]
     },
@@ -94,17 +122,27 @@
     },
     {
       "spdxElementId": "SPDXRef-github-marincountygov-marin-docs-main-06d7c4",
-      "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-7..-c5c952",
+      "relatedSpdxElement": "SPDXRef-githubactions-marincountygovmarin-app-shell.githubworkflows-dependencies.yml-main-542a75",
       "relationshipType": "DEPENDS_ON"
     },
     {
       "spdxElementId": "SPDXRef-github-marincountygov-marin-docs-main-06d7c4",
-      "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-node-7..-123477",
+      "relatedSpdxElement": "SPDXRef-githubactions-marincountygovmarin-app-shell.githubworkflows-accessibility.yml-main-997a0e",
       "relationshipType": "DEPENDS_ON"
     },
     {
       "spdxElementId": "SPDXRef-github-marincountygov-marin-docs-main-06d7c4",
-      "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-python-7..-900e64",
+      "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-3d3c42e5aac5ba805825da76410c181273ba90b1-a75f5c",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-github-marincountygov-marin-docs-main-06d7c4",
+      "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-node-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce-9731ff",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-github-marincountygov-marin-docs-main-06d7c4",
+      "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-python-6d4fd22b20465ccc0f7354476588e8df7c9ca0e0-42f512",
       "relationshipType": "DEPENDS_ON"
     },
     {

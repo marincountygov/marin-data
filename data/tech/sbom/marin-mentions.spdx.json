@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "com.github.marincountygov/marin-mentions",
-  "documentNamespace": "https://spdx.org/spdxdocs/protobom/615a979e-2e6f-4f15-9b5e-4ecf53e684d5",
+  "documentNamespace": "https://spdx.org/spdxdocs/protobom/fe8993e1-13ee-436c-a10b-3616ddfa586d",
   "creationInfo": {
     "creators": [
-      "Tool: protobom-v0.0.0-20261209204901-415b4b753458+dirty",
+      "Tool: protobom-v0.0.0-20261214215331-855dd4851337+dirty",
       "Tool: GitHub.com-Dependency-Graph",
       "Tool: dependabot"
     ],
-    "created": "2026-12-10T00:18:01Z"
+    "created": "2026-12-14T22:26:49Z"
   },
   "packages": [
     {
@@ -25,22 +25,6 @@
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
           "referenceLocator": "pkg:pypi/playwright@1.65.2"
-        }
-      ]
-    },
-    {
-      "name": "argparse",
-      "SPDXID": "SPDXRef-npm-argparse-2.0.1-22c4e3",
-      "versionInfo": "2.0.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "Python-2.0",
-      "copyrightText": "Copyright (c) 1991 - 1995, Stichting Mathematisch Centrum Amsterdam, The Netherlands, Copyright (c) 1995-2001 Corporation for National Research Initiatives, Copyright (c) 1999-2001 Gregory P. Ward, Copyright (c) 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020 Python Software Foundation, Copyright (c) 2002, 2003 Python Software Foundation, Copyright (c) 2010-2020 Python Software Foundation, Copyright (c) 2020 argparse.js authors",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/argparse@2.0.1"
         }
       ]
     },
@@ -61,6 +45,36 @@
       ]
     },
     {
+      "name": "is-unsafe",
+      "SPDXID": "SPDXRef-npm-is-unsafe-2.0.3-7cbe63",
+      "versionInfo": "2.0.3",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/is-unsafe@2.0.3"
+        }
+      ]
+    },
+    {
+      "name": "fast-xml-parser",
+      "SPDXID": "SPDXRef-npm-fast-xml-parser-5.12.1-978921",
+      "versionInfo": "5.12.1",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/fast-xml-parser@5.12.1"
+        }
+      ]
+    },
+    {
       "name": "fast-xml-builder",
       "SPDXID": "SPDXRef-npm-fast-xml-builder-1.3.2-bacfcd",
       "versionInfo": "1.3.2",
@@ -72,6 +86,22 @@
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
           "referenceLocator": "pkg:npm/fast-xml-builder@1.3.2"
+        }
+      ]
+    },
+    {
+      "name": "argparse",
+      "SPDXID": "SPDXRef-npm-argparse-2.0.1-22c4e3",
+      "versionInfo": "2.0.1",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Python-2.0",
+      "copyrightText": "Copyright (c) 1991 - 1995, Stichting Mathematisch Centrum Amsterdam, The Netherlands, Copyright (c) 1995-2001 Corporation for National Research Initiatives, Copyright (c) 1999-2001 Gregory P. Ward, Copyright (c) 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020 Python Software Foundation, Copyright (c) 2002, 2003 Python Software Foundation, Copyright (c) 2010-2020 Python Software Foundation, Copyright (c) 2020 argparse.js authors",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/argparse@2.0.1"
         }
       ]
     },
@@ -107,21 +137,6 @@
       ]
     },
     {
-      "name": "is-unsafe",
-      "SPDXID": "SPDXRef-npm-is-unsafe-2.0.3-7cbe63",
-      "versionInfo": "2.0.3",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "MIT",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/is-unsafe@2.0.3"
-        }
-      ]
-    },
-    {
       "name": "@nodable/entities",
       "SPDXID": "SPDXRef-npm-nodable-entities-3.1.0-f36bbc",
       "versionInfo": "3.1.0",
@@ -133,21 +148,6 @@
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
           "referenceLocator": "pkg:npm/%40nodable/entities@3.1.0"
-        }
-      ]
-    },
-    {
-      "name": "fast-xml-parser",
-      "SPDXID": "SPDXRef-npm-fast-xml-parser-5.12.1-978921",
-      "versionInfo": "5.12.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "MIT",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/fast-xml-parser@5.12.1"
         }
       ]
     },
@@ -183,72 +183,100 @@
       ]
     },
     {
-      "name": "actions/checkout",
-      "SPDXID": "SPDXRef-githubactions-actions-checkout-7..-c5c952",
-      "versionInfo": "7.*.*",
+      "name": "actions/upload-pages-artifact",
+      "SPDXID": "SPDXRef-githubactions-actions-upload-pages-artifact-fc324d3547104276b827a68afc52ff2a11cc49c9-e9ba56",
+      "versionInfo": "fc324d3547104276b827a68afc52ff2a11cc49c9",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:githubactions/actions/checkout@7.%2A.%2A"
+          "referenceLocator": "pkg:githubactions/actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9"
+        }
+      ]
+    },
+    {
+      "name": "actions/checkout",
+      "SPDXID": "SPDXRef-githubactions-actions-checkout-3d3c42e5aac5ba805825da76410c181273ba90b1-a75f5c",
+      "versionInfo": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:githubactions/actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1"
         }
       ]
     },
     {
       "name": "actions/deploy-pages",
-      "SPDXID": "SPDXRef-githubactions-actions-deploy-pages-5..-b802ea",
-      "versionInfo": "5.*.*",
+      "SPDXID": "SPDXRef-githubactions-actions-deploy-pages-368f82528645a54fb793d4d04e342629a3f51346-73882c",
+      "versionInfo": "368f82528645a54fb793d4d04e342629a3f51346",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:githubactions/actions/deploy-pages@5.%2A.%2A"
+          "referenceLocator": "pkg:githubactions/actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346"
         }
       ]
     },
     {
       "name": "actions/setup-node",
-      "SPDXID": "SPDXRef-githubactions-actions-setup-node-7..-123477",
-      "versionInfo": "7.*.*",
+      "SPDXID": "SPDXRef-githubactions-actions-setup-node-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce-9731ff",
+      "versionInfo": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:githubactions/actions/setup-node@7.%2A.%2A"
-        }
-      ]
-    },
-    {
-      "name": "actions/upload-pages-artifact",
-      "SPDXID": "SPDXRef-githubactions-actions-upload-pages-artifact-5..-5f799a",
-      "versionInfo": "5.*.*",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:githubactions/actions/upload-pages-artifact@5.%2A.%2A"
+          "referenceLocator": "pkg:githubactions/actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce"
         }
       ]
     },
     {
       "name": "actions/setup-python",
-      "SPDXID": "SPDXRef-githubactions-actions-setup-python-7..-900e64",
-      "versionInfo": "7.*.*",
+      "SPDXID": "SPDXRef-githubactions-actions-setup-python-6d4fd22b20465ccc0f7354476588e8df7c9ca0e0-42f512",
+      "versionInfo": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:githubactions/actions/setup-python@7.%2A.%2A"
+          "referenceLocator": "pkg:githubactions/actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0"
+        }
+      ]
+    },
+    {
+      "name": "marincountygov/marin-app-shell/.github/workflows/dependencies.yml",
+      "SPDXID": "SPDXRef-githubactions-marincountygovmarin-app-shell.githubworkflows-dependencies.yml-main-542a75",
+      "versionInfo": "main",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:githubactions/marincountygov/marin-app-shell/.github/workflows/dependencies.yml@main"
+        }
+      ]
+    },
+    {
+      "name": "marincountygov/marin-app-shell/.github/workflows/accessibility.yml",
+      "SPDXID": "SPDXRef-githubactions-marincountygovmarin-app-shell.githubworkflows-accessibility.yml-main-997a0e",
+      "versionInfo": "main",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:githubactions/marincountygov/marin-app-shell/.github/workflows/accessibility.yml@main"
         }
       ]
     },
@@ -269,21 +297,6 @@
     }
   ],
   "relationships": [
-    {
-      "spdxElementId": "SPDXRef-npm-fast-xml-builder-1.3.2-bacfcd",
-      "relatedSpdxElement": "SPDXRef-npm-path-expression-matcher-1.6.2-bd5113",
-      "relationshipType": "DEPENDS_ON"
-    },
-    {
-      "spdxElementId": "SPDXRef-npm-fast-xml-builder-1.3.2-bacfcd",
-      "relatedSpdxElement": "SPDXRef-npm-xml-naming-0.3.1-c6948f",
-      "relationshipType": "DEPENDS_ON"
-    },
-    {
-      "spdxElementId": "SPDXRef-npm-strnum-2.5.1-33835e",
-      "relatedSpdxElement": "SPDXRef-npm-anynum-1.0.1-327a7c",
-      "relationshipType": "DEPENDS_ON"
-    },
     {
       "spdxElementId": "SPDXRef-npm-fast-xml-parser-5.12.1-978921",
       "relatedSpdxElement": "SPDXRef-npm-path-expression-matcher-1.6.2-bd5113",
@@ -315,6 +328,21 @@
       "relationshipType": "DEPENDS_ON"
     },
     {
+      "spdxElementId": "SPDXRef-npm-fast-xml-builder-1.3.2-bacfcd",
+      "relatedSpdxElement": "SPDXRef-npm-path-expression-matcher-1.6.2-bd5113",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-npm-fast-xml-builder-1.3.2-bacfcd",
+      "relatedSpdxElement": "SPDXRef-npm-xml-naming-0.3.1-c6948f",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-npm-strnum-2.5.1-33835e",
+      "relatedSpdxElement": "SPDXRef-npm-anynum-1.0.1-327a7c",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
       "spdxElementId": "SPDXRef-npm-js-yaml-4.3.2-478a41",
       "relatedSpdxElement": "SPDXRef-npm-argparse-2.0.1-22c4e3",
       "relationshipType": "DEPENDS_ON"
@@ -336,27 +364,37 @@
     },
     {
       "spdxElementId": "SPDXRef-github-marincountygov-marin-mentions-main-784941",
-      "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-python-7..-900e64",
+      "relatedSpdxElement": "SPDXRef-githubactions-actions-upload-pages-artifact-fc324d3547104276b827a68afc52ff2a11cc49c9-e9ba56",
       "relationshipType": "DEPENDS_ON"
     },
     {
       "spdxElementId": "SPDXRef-github-marincountygov-marin-mentions-main-784941",
-      "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-7..-c5c952",
+      "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-3d3c42e5aac5ba805825da76410c181273ba90b1-a75f5c",
       "relationshipType": "DEPENDS_ON"
     },
     {
       "spdxElementId": "SPDXRef-github-marincountygov-marin-mentions-main-784941",
-      "relatedSpdxElement": "SPDXRef-githubactions-actions-deploy-pages-5..-b802ea",
+      "relatedSpdxElement": "SPDXRef-githubactions-actions-deploy-pages-368f82528645a54fb793d4d04e342629a3f51346-73882c",
       "relationshipType": "DEPENDS_ON"
     },
     {
       "spdxElementId": "SPDXRef-github-marincountygov-marin-mentions-main-784941",
-      "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-node-7..-123477",
+      "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-node-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce-9731ff",
       "relationshipType": "DEPENDS_ON"
     },
     {
       "spdxElementId": "SPDXRef-github-marincountygov-marin-mentions-main-784941",
-      "relatedSpdxElement": "SPDXRef-githubactions-actions-upload-pages-artifact-5..-5f799a",
+      "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-python-6d4fd22b20465ccc0f7354476588e8df7c9ca0e0-42f512",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-github-marincountygov-marin-mentions-main-784941",
+      "relatedSpdxElement": "SPDXRef-githubactions-marincountygovmarin-app-shell.githubworkflows-dependencies.yml-main-542a75",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-github-marincountygov-marin-mentions-main-784941",
+      "relatedSpdxElement": "SPDXRef-githubactions-marincountygovmarin-app-shell.githubworkflows-accessibility.yml-main-997a0e",
       "relationshipType": "DEPENDS_ON"
     },
     {
