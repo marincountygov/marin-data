@@ -48,5 +48,13 @@ for s in reg["sources"]:
             urllib.request.urlopen(req, timeout=20)
         except Exception as e:
             errors.append(f"{i}: url check failed ({e})")
+# The regulations' "Last checked" date is the day the HR page they were read from was saved and hashed (extract_pmr.py writes it).
+pmr = next((s for s in reg["sources"] if s["id"] == "personnel-management-regulations"), None)
+manual = ROOT / "output" / "regulations" / "manual.jsonld"
+if pmr and manual.is_file():
+    source = next((n for n in json.loads(manual.read_text())["@graph"] if n.get("@type") == "LegislationObject"), {})
+    checked = [x.get("value") for x in source.get("identifier", []) if x.get("propertyID") == "local:pmr-last-checked"]
+    if checked != [pmr.get("hashed")]:
+        errors.append(f"personnel-management-regulations: output/regulations/manual.jsonld says last checked {checked or 'never'}, sources.json says hashed {pmr.get('hashed')}. Run: python3 extract_pmr.py")
 print("\n".join(errors) if errors else f"ok: {len(reg['sources'])} sources")
 sys.exit(1 if errors else 0)

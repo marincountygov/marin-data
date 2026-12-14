@@ -42,7 +42,14 @@
       "encodingFormat": "text/html",
       "url": "https://www.hr.marincounty.gov/regulations-policies-procedures/personnel-management-regulations/all-personnel-management-regulations",
       "contentUrl": "https://www.hr.marincounty.gov/regulations-policies-procedures/personnel-management-regulations/all-personnel-management-regulations",
-      "legislationLegalValue": "OfficialLegalValue"
+      "legislationLegalValue": "OfficialLegalValue",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "local:pmr-last-checked",
+          "value": "2026-11-23"
+        }
+      ]
     },
     {
       "@id": "https://marincountygov.github.io/marin-data/id/regulation/personnel-management-regulations/part-1",
