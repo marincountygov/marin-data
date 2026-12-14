@@ -1,8 +1,8 @@
 name: Publish
 
 # Deploys the site at https://marincountygov.github.io/marin-data/: everything on main, plus the data/ folder from the
-# data branch, where the weekly Tech and Lighthouse jobs commit. Main is reviewed; the data branch holds only job
-# output. Runs when main changes, and when either job starts it after a commit. Files are served as they are (no Jekyll).
+# data branch, where the Tech, Lighthouse and Updates jobs commit. Main is reviewed; the data branch holds only job
+# output. Runs when main changes, and when any of those jobs starts it after a commit. Files are served as they are (no Jekyll).
 
 on:
   push:

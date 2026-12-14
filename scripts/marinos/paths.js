@@ -1,4 +1,4 @@
-// Where the MarinOS Tech and Lighthouse scripts read and write.
+// Where the MarinOS Tech, Lighthouse and Updates scripts read and write.
 //
 // The inputs, catalog.json and tech-components.json, belong to marin-os, so they are read from a copy of it:
 // MARINOS_DIR, or ../marin-os next to this repo. The results go under DATA_DIR, or data/ in this repo. On GitHub that
@@ -19,4 +19,5 @@ module.exports = {
   techPath: path.join(dataDir, "tech", "tech.json"),
   sbomDir: path.join(dataDir, "tech", "sbom"),
   lighthousePath: path.join(dataDir, "lighthouse", "lighthouse.json"),
+  updatesDir: path.join(dataDir, "updates"),
 };
