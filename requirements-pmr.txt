@@ -1,1 +1,2 @@
 beautifulsoup4==4.12.2
+soupsieve==4.0.0
