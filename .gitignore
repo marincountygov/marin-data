@@ -2,3 +2,6 @@ __pycache__/
 .DS_Store
 # Source PDFs are not stored here. They are listed in sources.json with their public links.
 /source/
+
+# A local copy of the data branch (scripts/get-data.sh). It is never committed here.
+/data/
