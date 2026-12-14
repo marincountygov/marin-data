@@ -1,0 +1,482 @@
+{
+  "repo": "marin-learn",
+  "generatedAt": "2026-12-14T23:38:47.910Z",
+  "updates": [
+    {
+      "number": 68,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Uses the newest shared page code.\n- Reads the weekly Tech and Accessibility data from its new home.",
+      "mergedAt": "2026-12-14T23:04:53Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/68"
+    },
+    {
+      "number": 67,
+      "title": "Use the latest shared design",
+      "body": "## Updates\n\n- Tabs keep the same size when you pick one.\n- Captions and file names are easier to read in dark mode.\n- Long file paths and button names wrap on small screens, so pages no longer scroll sideways",
+      "mergedAt": "2026-12-12T00:39:33Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/67"
+    },
+    {
+      "number": 66,
+      "title": "Check pages and outside code before each update",
+      "body": "## Updates\n\n- Each change is now checked to make sure the pages work for people with disabilities, in light and dark.\n- Outside code must be approved before it can be used here",
+      "mergedAt": "2026-12-11T19:12:31Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/66"
+    },
+    {
+      "number": 65,
+      "title": "List merged changes on the Updates page",
+      "body": "## Updates\n\n- Updates show each merged change once, with its title linked to it.\n- The page shows 10 at first, and a button adds 10 more, up to 100.\n- New changes get a check that flags hard-to-read titles and lists.\n",
+      "mergedAt": "2026-12-10T19:55:00Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/65"
+    },
+    {
+      "number": 64,
+      "title": "Show the same short description everywhere",
+      "body": "## Updates\n\n- The app shows one short description on every page.\n",
+      "mergedAt": "2026-12-10T00:21:00Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/64"
+    },
+    {
+      "number": 63,
+      "title": "Show the same results line above the courses",
+      "body": "## Updates\n\n- The line above the courses says how many match and which themes or words are on.\n",
+      "mergedAt": "2026-12-09T20:45:37Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/63"
+    },
+    {
+      "number": 62,
+      "title": "Offer the same copy choices everywhere",
+      "body": "## Updates\n\n- Copy and Download offer the same choices as other apps.\n- Code samples and web addresses copy as plain text.\n",
+      "mergedAt": "2026-12-09T19:28:46Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/62"
+    },
+    {
+      "number": 61,
+      "title": "Show the app's links first in the footer",
+      "body": "## Updates\n\n- The footer lists the app's own links first, with one MarinOS link below.\n",
+      "mergedAt": "2026-12-09T18:48:46Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/61"
+    },
+    {
+      "number": 60,
+      "title": "Draw course cards the same way",
+      "body": "## Updates\n\n- Courses and their Notes, Slides and Quiz cards use the shared card.\n- Going back returns to the card you opened.\n",
+      "mergedAt": "2026-12-09T17:22:56Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/60"
+    },
+    {
+      "number": 59,
+      "title": "Add courses to MarinOS search",
+      "body": "## Updates\n\n- MarinOS search finds courses, notes, slides, quizzes and key terms.\n",
+      "mergedAt": "2026-12-08T23:00:36Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/59"
+    },
+    {
+      "number": 58,
+      "title": "Put the Reset button beside the filter title",
+      "body": "## Updates\n\n- The Reset button is in one place: the filter column, beside its title.\n",
+      "mergedAt": "2026-12-08T19:48:09Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/58"
+    },
+    {
+      "number": 57,
+      "title": "Put Sort and the page buttons in one toolbar",
+      "body": "## Updates\n\n- A new Sort sits with the page buttons in one row above the courses.\n",
+      "mergedAt": "2026-12-07T21:32:07Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/57"
+    },
+    {
+      "number": 56,
+      "title": "Fix the size of the step buttons",
+      "body": "## Updates\n\n- The Previous and Next buttons are the right size again.\n",
+      "mergedAt": "2026-12-05T03:37:43Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/56"
+    },
+    {
+      "number": 55,
+      "title": "Use the shared Copy and Download buttons",
+      "body": "## Updates\n\n- Copy, Download and Share work the same as in other apps.\n",
+      "mergedAt": "2026-12-05T01:01:42Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/55"
+    },
+    {
+      "number": 54,
+      "title": "Show where each link goes",
+      "body": "## Updates\n\n- Links to other sites show an icon and say they open another site.\n",
+      "mergedAt": "2026-12-04T01:44:40Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/54"
+    },
+    {
+      "number": 53,
+      "title": "Remove editor rules from the guides",
+      "body": "## Updates\n\n- The guides describe only how courses are made from files, since there is no editor.\n",
+      "mergedAt": "2026-12-04T00:28:23Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/53"
+    },
+    {
+      "number": 52,
+      "title": "Stop naming the removed editor",
+      "body": "## Updates\n\n- The guides say an authoring tool, since the Learn editor is gone.\n",
+      "mergedAt": "2026-12-04T00:23:20Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/52"
+    },
+    {
+      "number": 51,
+      "title": "Say Marin County in the browser tab",
+      "body": "## Updates\n\n- The browser tab title ends in Marin County on the home page.\n",
+      "mergedAt": "2026-12-03T16:10:49Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/51"
+    },
+    {
+      "number": 50,
+      "title": "Say Marin County in the browser tab title",
+      "body": "## Updates\n\n- The browser tab title ends in Marin County.\n",
+      "mergedAt": "2026-12-03T01:47:26Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/50"
+    },
+    {
+      "number": 49,
+      "title": "Link each course page to its course",
+      "body": "## Updates\n\n- The breadcrumb is gone.\n- Notes, Slides and Quiz pages link to their course.\n",
+      "mergedAt": "2026-12-02T22:21:14Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/49"
+    },
+    {
+      "number": 48,
+      "title": "Update the page tests for the new footer",
+      "body": "## Updates\n\n- The page tests match the new footer.\n",
+      "mergedAt": "2026-12-02T20:44:47Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/48"
+    },
+    {
+      "number": 47,
+      "title": "Use the same footer as the other apps",
+      "body": "## Updates\n\n- The footer looks the same as in other apps.\n",
+      "mergedAt": "2026-12-02T20:05:38Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/47"
+    },
+    {
+      "number": 46,
+      "title": "Show one feedback link in the footer",
+      "body": "## Updates\n\n- The footer has one feedback link in place of the old floating button.\n",
+      "mergedAt": "2026-12-02T19:10:58Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/46"
+    },
+    {
+      "number": 45,
+      "title": "Find shared settings from any page",
+      "body": "## Updates\n\n- Pages below the home page show the right app status.\n",
+      "mergedAt": "2026-12-02T02:56:19Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/45"
+    },
+    {
+      "number": 44,
+      "title": "Point Engage Marin 101 at the new playbook address",
+      "body": "## Updates\n\n- The Engage Marin 101 course links to the playbook's new address.\n",
+      "mergedAt": "2026-12-02T01:39:16Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/44"
+    },
+    {
+      "number": 43,
+      "title": "Load the courses and filters at once",
+      "body": "## Updates\n\n- The course list and filters start loading at the same time, so the page is ready sooner.\n",
+      "mergedAt": "2026-12-01T21:05:02Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/43"
+    },
+    {
+      "number": 42,
+      "title": "Stop the page from jumping when data loads",
+      "body": "## Updates\n\n- The page stays still while the courses load.\n",
+      "mergedAt": "2026-12-01T17:57:37Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/42"
+    },
+    {
+      "number": 41,
+      "title": "Stop pages from jumping as they load",
+      "body": "## Updates\n\n- Pages no longer jump as they load.\n",
+      "mergedAt": "2026-12-01T17:41:39Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/41"
+    },
+    {
+      "number": 40,
+      "title": "Use the same home page layout as the other apps",
+      "body": "## Updates\n\n- The home page looks like the home pages of the other apps.\n",
+      "mergedAt": "2026-11-26T02:48:59Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/40"
+    },
+    {
+      "number": 39,
+      "title": "Remove the course editor",
+      "body": "## Updates\n\n- The editor is gone.\n- The courses, checks and slide tool work as before.\n",
+      "mergedAt": "2026-11-26T02:13:11Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/39"
+    },
+    {
+      "number": 38,
+      "title": "Make the course filter test follow the page's rules",
+      "body": "## Updates\n\n- The filter test follows the page's security rules.\n",
+      "mergedAt": "2026-11-26T00:29:06Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/38"
+    },
+    {
+      "number": 37,
+      "title": "Use the shared card everywhere",
+      "body": "## Updates\n\n- Quiz and review panels look like the cards in other apps.\n",
+      "mergedAt": "2026-11-25T22:55:39Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/37"
+    },
+    {
+      "number": 36,
+      "title": "Use the shared card look",
+      "body": "## Updates\n\n- Cards have the same sizes as in every other app.\n",
+      "mergedAt": "2026-11-25T22:37:54Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/36"
+    },
+    {
+      "number": 35,
+      "title": "Move About and Updates to the footer",
+      "body": "## Updates\n\n- The header no longer lists About and Updates, since they are in the footer.\n",
+      "mergedAt": "2026-11-25T22:19:05Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/35"
+    },
+    {
+      "number": 34,
+      "title": "Fix a test for the slide download",
+      "body": "## Updates\n\n- A test for the slide download waits for focus to come back.\n",
+      "mergedAt": "2026-11-24T19:39:16Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/34"
+    },
+    {
+      "number": 33,
+      "title": "Fix a test for the slide layout",
+      "body": "## Updates\n\n- A test for the slide layout works in the newest Chrome.\n",
+      "mergedAt": "2026-11-24T19:39:03Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/33"
+    },
+    {
+      "number": 32,
+      "title": "End a list in the right place",
+      "body": "## Updates\n\n- A table, heading or paragraph after a list no longer becomes part of the list.\n",
+      "mergedAt": "2026-11-24T19:10:35Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/32"
+    },
+    {
+      "number": 31,
+      "title": "Make the editor safer with pasted text",
+      "body": "## Updates\n\n- The editor cleans pasted text more safely, after a scan found five problems.\n",
+      "mergedAt": "2026-11-24T18:55:56Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/31"
+    },
+    {
+      "number": 30,
+      "title": "Count results in the filter column",
+      "body": "## Updates\n\n- The filter column finds and counts the courses that match.\n",
+      "mergedAt": "2026-11-20T22:59:00Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/30"
+    },
+    {
+      "number": 29,
+      "title": "Pick more than one theme",
+      "body": "## Updates\n\n- Pick more than one theme with checkboxes.\n- Theme badges above the courses are gone.\n",
+      "mergedAt": "2026-11-20T22:25:06Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/29"
+    },
+    {
+      "number": 28,
+      "title": "Move course search into the filter column",
+      "body": "## Updates\n\n- Search and themes sit in the shared filter column.\n- Pages opened from the courses have no filters.\n",
+      "mergedAt": "2026-11-20T21:54:12Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/28"
+    },
+    {
+      "number": 27,
+      "title": "Remove old course copies",
+      "body": "## Updates\n\n- Old copies of two courses are gone.\n",
+      "mergedAt": "2026-11-17T01:39:01Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/27"
+    },
+    {
+      "number": 26,
+      "title": "Keep the page checks up to date",
+      "body": "## Updates\n\n- The page checks run on newer tools, with no warnings.\n",
+      "mergedAt": "2026-11-16T23:28:39Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/26"
+    },
+    {
+      "number": 25,
+      "title": "Use the newest shared design",
+      "body": "## Updates\n\n- The app uses the newest shared design.\n",
+      "mergedAt": "2026-11-11T00:41:47Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/25"
+    },
+    {
+      "number": 24,
+      "title": "Make the main buttons Marin blue",
+      "body": "## Updates\n\n- Main buttons now use Marin blue.\n",
+      "mergedAt": "2026-11-03T00:07:35Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/24"
+    },
+    {
+      "number": 22,
+      "title": "Make page tests safer",
+      "body": "## Updates\n\n- Test pages are cleaned more safely before they run.\n",
+      "mergedAt": "2026-10-30T02:19:56Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/22"
+    },
+    {
+      "number": 23,
+      "title": "Fix problems found in a security scan",
+      "body": "## Updates\n\n- Problems a security scan found are fixed.\n",
+      "mergedAt": "2026-10-30T02:16:07Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/23"
+    },
+    {
+      "number": 21,
+      "title": "Copy quiz results for Word",
+      "body": "## Updates\n\n- The Copy results menu can copy rich text for Word.\n",
+      "mergedAt": "2026-10-30T00:00:05Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/21"
+    },
+    {
+      "number": 20,
+      "title": "Add the Engage Marin 101 course",
+      "body": "## Updates\n\n- A new course for staff who run community outreach, with notes, slides and a quiz.\n",
+      "mergedAt": "2026-10-29T21:39:36Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/20"
+    },
+    {
+      "number": 19,
+      "title": "Make note and quiz buttons match",
+      "body": "## Updates\n\n- Notes show Copy link, Copy and Print once, above the note.\n- Themes sit in a box below Sources.\n",
+      "mergedAt": "2026-10-29T21:33:21Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/19"
+    },
+    {
+      "number": 18,
+      "title": "Copy and download like other apps",
+      "body": "## Updates\n\n- Copy and Download use the same tools as the other apps.\n",
+      "mergedAt": "2026-10-29T00:27:30Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/18"
+    },
+    {
+      "number": 17,
+      "title": "Add shared Copy and Download tools",
+      "body": "## Updates\n\n- Copy and Download use the same tools as the other apps.\n",
+      "mergedAt": "2026-10-28T23:33:41Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/17"
+    },
+    {
+      "number": 16,
+      "title": "Give buttons on their own a border",
+      "body": "## Updates\n\n- Buttons on their own have a border.\n",
+      "mergedAt": "2026-10-28T21:39:34Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/16"
+    },
+    {
+      "number": 15,
+      "title": "Check the buttons each time the app is checked",
+      "body": "## Updates\n\n- A check makes sure buttons follow the shared design.\n",
+      "mergedAt": "2026-10-22T23:18:28Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/15"
+    },
+    {
+      "number": 14,
+      "title": "Make text on light blue easier to read",
+      "body": "## Updates\n\n- Text on a light blue background is easier to read.\n",
+      "mergedAt": "2026-10-22T23:05:37Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/14"
+    },
+    {
+      "number": 13,
+      "title": "Make the Menu button quieter",
+      "body": "## Updates\n\n- The Menu button on small screens has a border and no fill.\n",
+      "mergedAt": "2026-10-22T21:51:17Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/13"
+    },
+    {
+      "number": 12,
+      "title": "Make Get started the main button",
+      "body": "## Updates\n\n- Get started is the one solid button on its page.\n",
+      "mergedAt": "2026-10-22T21:10:27Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/12"
+    },
+    {
+      "number": 11,
+      "title": "Space out the Previous and Next buttons",
+      "body": "## Updates\n\n- The Previous and Next buttons sit apart, so they are easier to press.\n",
+      "mergedAt": "2026-10-22T00:04:40Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/11"
+    },
+    {
+      "number": 10,
+      "title": "Add a course on how systems share data",
+      "body": "## Updates\n\n- A new 101 course explains how systems share data.\n- Buttons match the new look.\n",
+      "mergedAt": "2026-10-21T23:37:57Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/10"
+    },
+    {
+      "number": 9,
+      "title": "Add new action buttons",
+      "body": "## Updates\n\n- Pages can use the new shared action buttons.\n",
+      "mergedAt": "2026-10-21T19:39:40Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/9"
+    },
+    {
+      "number": 8,
+      "title": "Say Slides instead of Deck",
+      "body": "## Updates\n\n- Courses say Slides instead of Deck.\n",
+      "mergedAt": "2026-10-16T18:32:06Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/8"
+    },
+    {
+      "number": 7,
+      "title": "Remove the PDF download",
+      "body": "## Updates\n\n- The unused PDF download is gone.\n",
+      "mergedAt": "2026-10-16T18:27:02Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/7"
+    },
+    {
+      "number": 6,
+      "title": "Show a description on the first slide",
+      "body": "## Updates\n\n- The first slide of a downloaded deck shows the course description.\n",
+      "mergedAt": "2026-10-16T18:26:52Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/6"
+    },
+    {
+      "number": 5,
+      "title": "Add an On this page list",
+      "body": "## Updates\n\n- Long pages have an On this page list.\n",
+      "mergedAt": "2026-10-16T00:16:42Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/5"
+    },
+    {
+      "number": 4,
+      "title": "Fix the site stuck on Loading Marin Learn",
+      "body": "## Updates\n\n- The live site loads again.\n- A check keeps it from breaking the same way.\n",
+      "mergedAt": "2026-10-15T22:46:41Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/4"
+    },
+    {
+      "number": 3,
+      "title": "Check each course for errors",
+      "body": "## Updates\n\n- A new check lists every error and warning in a course.\n",
+      "mergedAt": "2026-10-15T22:37:32Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/3"
+    },
+    {
+      "number": 2,
+      "title": "Add notes, slides and quizzes",
+      "body": "## Updates\n\n- Each course has notes, slides and a quiz, all made from one set of notes.\n",
+      "mergedAt": "2026-10-15T22:29:30Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/2"
+    },
+    {
+      "number": 1,
+      "title": "Clean up the course list and course pages",
+      "body": "## Updates\n\n- The home page has a search area and a list of courses.\n- Each course shows Notes, Slides and Quiz cards.\n",
+      "mergedAt": "2026-10-14T22:38:59Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/1"
+    }
+  ]
+}

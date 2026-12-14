@@ -1,0 +1,706 @@
+{
+  "repo": "marin-os",
+  "generatedAt": "2026-12-14T23:38:54.964Z",
+  "updates": [
+    {
+      "number": 130,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Uses the newest shared page code.\n- Always reads the weekly Tech and Accessibility data from its new home.\n- Tests answer those data requests at the new home.",
+      "mergedAt": "2026-12-14T23:00:44Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/130"
+    },
+    {
+      "number": 129,
+      "title": "Move the weekly jobs out of MarinOS",
+      "body": "## Updates\n- The weekly accessibility scan and tech facts job now run from the shared data project.\n- MarinOS reads their results from there after the next shared update.\n- Until then it shows the last copies kept here.",
+      "mergedAt": "2026-12-14T22:24:13Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/129"
+    },
+    {
+      "number": 128,
+      "title": "Shorten the weekly check skip list",
+      "body": "## Updates\n- Two retired apps are now archived, so the weekly check leaves them out by itself.",
+      "mergedAt": "2026-12-14T21:50:30Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/128"
+    },
+    {
+      "number": 127,
+      "title": "Run the security checks every week",
+      "body": "## Updates\n- Every Monday, a job checks each app for outside code that is not approved.\n- The same job looks for known security flaws in the approved code.\n- If either check finds a problem, the run fails, and that is the alert.",
+      "mergedAt": "2026-12-14T21:37:56Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/127"
+    },
+    {
+      "number": 126,
+      "title": "Test the arrow keys on the Quality page tabs",
+      "body": "## Updates\n\n- Adds a test that the arrow keys and the Home key move between the Phone and Desktop tabs on the Quality page.\n- The test also checks that the table updates to match.",
+      "mergedAt": "2026-12-14T19:23:43Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/126"
+    },
+    {
+      "number": 125,
+      "title": "Use the latest shared design",
+      "body": "## Updates\n\n- Tabs keep the same size when you pick one.\n- Captions and file names are easier to read in dark mode.\n- Long file paths and button names wrap on small screens, so pages no longer scroll sideways",
+      "mergedAt": "2026-12-12T00:39:08Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/125"
+    },
+    {
+      "number": 124,
+      "title": "Start the checks after a sync",
+      "body": "## Updates\n- After the sync job pushes its branch, it now starts the checks on that branch.\n- This way a pull request from the sync job can pass its checks and be merged.\n- The checks can also be started by hand.\n",
+      "mergedAt": "2026-12-11T20:02:24Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/124"
+    },
+    {
+      "number": 123,
+      "title": "Check pages and outside code before each update",
+      "body": "## Updates\n\n- Each change is now checked to make sure the pages work for people with disabilities, in light and dark.\n- Outside code must be approved before it can be used here",
+      "mergedAt": "2026-12-11T19:13:13Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/123"
+    },
+    {
+      "number": 122,
+      "title": "List merged changes on the Updates page",
+      "body": "## Updates\n\n- Updates show each merged change once, with its title linked to it.\n- The page shows 10 at first, and a button adds 10 more, up to 100.\n- New changes get a check that flags hard-to-read titles and lists.\n",
+      "mergedAt": "2026-12-10T19:56:10Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/122"
+    },
+    {
+      "number": 113,
+      "title": "Show Marin Chat in the MarinOS list of apps",
+      "body": "## Updates\n\n- Marin Chat now shows in the MarinOS list of apps.\n",
+      "mergedAt": "2026-12-08T00:42:57Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/113"
+    },
+    {
+      "number": 112,
+      "title": "Take the page buttons off the search home page",
+      "body": "## Updates\n\n- The search home page no longer shows Copy and Download buttons.\n",
+      "mergedAt": "2026-12-07T21:32:26Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/112"
+    },
+    {
+      "number": 111,
+      "title": "Fix the size of the step buttons",
+      "body": "## Updates\n\n- The Previous and Next buttons are the right size again.\n",
+      "mergedAt": "2026-12-05T03:51:00Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/111"
+    },
+    {
+      "number": 110,
+      "title": "Add Copy and Share to each update",
+      "body": "## Updates\n\n- Each update card has its own Copy and Share buttons.\n",
+      "mergedAt": "2026-12-05T02:43:49Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/110"
+    },
+    {
+      "number": 109,
+      "title": "Add Copy and Share buttons to every MarinOS page",
+      "body": "## Updates\n\n- Every MarinOS page has the same Copy and Share buttons.\n- The first press on a Title column sorts from Z to A.\n",
+      "mergedAt": "2026-12-05T02:16:57Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/109"
+    },
+    {
+      "number": 108,
+      "title": "Remove Marin Reach and Marin Unzipper",
+      "body": "## Updates\n\n- Marin Reach and Marin Unzipper are no longer listed, since they are archived.\n",
+      "mergedAt": "2026-12-05T01:29:06Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/108"
+    },
+    {
+      "number": 107,
+      "title": "Show where each link goes",
+      "body": "## Updates\n\n- Links to other sites show an icon and say they open another site.\n",
+      "mergedAt": "2026-12-04T01:46:03Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/107"
+    },
+    {
+      "number": 106,
+      "title": "Make the page checks faster",
+      "body": "## Updates\n\n- Page checks start faster and stop on their own if they get stuck.\n",
+      "mergedAt": "2026-12-03T23:34:07Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/106"
+    },
+    {
+      "number": 105,
+      "title": "Feature Learn, Docs, Spec and Zipper on the home page",
+      "body": "## Updates\n\n- Marin Learn, Marin Docs, Marin Spec and Marin Zipper show in the Apps section of the home page.\n",
+      "mergedAt": "2026-12-03T19:04:40Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/105"
+    },
+    {
+      "number": 104,
+      "title": "Say Marin County in the browser tab",
+      "body": "## Updates\n\n- The browser tab title ends in Marin County on the home page.\n",
+      "mergedAt": "2026-12-03T16:11:18Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/104"
+    },
+    {
+      "number": 103,
+      "title": "Show what kind of thing each search result is",
+      "body": "## Updates\n\n- Search results use the County's own names for each kind of thing.\n- The browser tab title ends in Marin County.\n- MarinOS calls its own projects MarinOS projects.\n",
+      "mergedAt": "2026-12-03T01:48:45Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/103"
+    },
+    {
+      "number": 102,
+      "title": "Use the same header on every page",
+      "body": "## Updates\n\n- Every MarinOS page has the same header.\n",
+      "mergedAt": "2026-12-02T22:24:56Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/102"
+    },
+    {
+      "number": 101,
+      "title": "Keep the old feedback button from coming back",
+      "body": "## Updates\n\n- A check makes sure the old feedback button stays gone.\n",
+      "mergedAt": "2026-12-02T21:12:29Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/101"
+    },
+    {
+      "number": 100,
+      "title": "Use the same footer on every page",
+      "body": "## Updates\n\n- Every MarinOS page has the same footer.\n",
+      "mergedAt": "2026-12-02T20:06:16Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/100"
+    },
+    {
+      "number": 99,
+      "title": "Show one feedback link in the footer",
+      "body": "## Updates\n\n- The footer has one feedback link in place of the old floating button.\n",
+      "mergedAt": "2026-12-02T19:12:26Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/99"
+    },
+    {
+      "number": 98,
+      "title": "Describe Marin Docs by what it holds now",
+      "body": "## Updates\n\n- The Marin Docs card says what Marin Docs holds today.\n",
+      "mergedAt": "2026-12-02T02:17:11Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/98"
+    },
+    {
+      "number": 97,
+      "title": "Stop three tabs from jumping as they load",
+      "body": "## Updates\n\n- The Projects, Accessibility and Tech tabs stay still while their tables load.\n",
+      "mergedAt": "2026-12-01T23:52:05Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/97"
+    },
+    {
+      "number": 96,
+      "title": "Stop the Quality page from jumping",
+      "body": "## Updates\n\n- The Quality page stays still while its rows load.\n",
+      "mergedAt": "2026-12-01T23:40:58Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/96"
+    },
+    {
+      "number": 95,
+      "title": "Add phone and desktop icons to the Quality tabs",
+      "body": "## Updates\n\n- The Phone and Desktop tabs on the Quality page show an icon.\n",
+      "mergedAt": "2026-12-01T23:22:49Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/95"
+    },
+    {
+      "number": 94,
+      "title": "Show Phone and Desktop as tabs on the Quality page",
+      "body": "## Updates\n\n- The Quality page uses tabs for Phone and Desktop, like the other pages.\n",
+      "mergedAt": "2026-12-01T23:05:41Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/94"
+    },
+    {
+      "number": 93,
+      "title": "Test each app on a desktop too",
+      "body": "## Updates\n\n- The Quality page shows scores for phones and desktops.\n- It flags apps that stop getting a score.\n",
+      "mergedAt": "2026-12-01T22:23:53Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/93"
+    },
+    {
+      "number": 92,
+      "title": "Put the speed score between search and page movement",
+      "body": "## Updates\n\n- The Quality page shows speed between the search score and page movement.\n",
+      "mergedAt": "2026-12-01T20:48:33Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/92"
+    },
+    {
+      "number": 91,
+      "title": "Put page movement last among the Quality scores",
+      "body": "## Updates\n\n- Page movement is the last score on the Quality page.\n",
+      "mergedAt": "2026-12-01T20:22:40Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/91"
+    },
+    {
+      "number": 90,
+      "title": "Add a Quality page",
+      "body": "## Updates\n\n- A new Quality page shows each app's scores for access, speed, page movement, good habits and search.\n- Speed and page movement are measured each week.\n",
+      "mergedAt": "2026-12-01T20:02:55Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/90"
+    },
+    {
+      "number": 89,
+      "title": "Keep the scores and tech facts up to date",
+      "body": "## Updates\n\n- The weekly scores and tech facts save even when other changes came first.\n",
+      "mergedAt": "2026-12-01T19:23:12Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/89"
+    },
+    {
+      "number": 88,
+      "title": "Keep pages still while data loads",
+      "body": "## Updates\n\n- Content that loads with data no longer pushes what is on screen.\n",
+      "mergedAt": "2026-12-01T18:11:00Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/88"
+    },
+    {
+      "number": 87,
+      "title": "Stop pages from jumping as they load",
+      "body": "## Updates\n\n- Pages no longer jump as they load.\n",
+      "mergedAt": "2026-12-01T17:38:15Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/87"
+    },
+    {
+      "number": 86,
+      "title": "Add a security policy to the page",
+      "body": "## Updates\n\n- The browser only loads what MarinOS is allowed to use.\n- A check keeps the policy from going missing.\n",
+      "mergedAt": "2026-11-30T23:53:35Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/86"
+    },
+    {
+      "number": 84,
+      "title": "Use the same home page layout as the other apps",
+      "body": "## Updates\n\n- The MarinOS home page has the same layout as the other apps.\n",
+      "mergedAt": "2026-11-26T02:24:27Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/84"
+    },
+    {
+      "number": 83,
+      "title": "Feature Marin Budget and Marin Anonymizer",
+      "body": "## Updates\n\n- Both apps show in the Apps section on the home page, after Marin Jobs.\n",
+      "mergedAt": "2026-11-26T02:13:04Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/83"
+    },
+    {
+      "number": 82,
+      "title": "Get ready for one shared card",
+      "body": "## Updates\n\n- Nothing changes on screen.\n- Cards are ready to share one look across apps.\n",
+      "mergedAt": "2026-11-25T22:58:06Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/82"
+    },
+    {
+      "number": 81,
+      "title": "Use the shared card look",
+      "body": "## Updates\n\n- Cards have the same sizes as in every other app.\n",
+      "mergedAt": "2026-11-25T22:37:04Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/81"
+    },
+    {
+      "number": 80,
+      "title": "Move About and Updates to the footer",
+      "body": "## Updates\n\n- The header no longer lists About and Updates, since they are in the footer.\n- The MarinOS menu opens as a wide panel on large screens.\n",
+      "mergedAt": "2026-11-25T22:20:55Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/80"
+    },
+    {
+      "number": 79,
+      "title": "Show featured apps on the home page",
+      "body": "## Updates\n\n- The home page shows featured apps and links to a page with every app.\n- Cards show only the status.\n- Meeting Meter is marked Beta.\n",
+      "mergedAt": "2026-11-25T21:50:02Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/79"
+    },
+    {
+      "number": 78,
+      "title": "Feature Marin Census and add it to search",
+      "body": "## Updates\n\n- Marin Census shows on the home page and in MarinOS search.\n- The home page has a new tagline.\n",
+      "mergedAt": "2026-11-25T16:55:54Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/78"
+    },
+    {
+      "number": 77,
+      "title": "Shorten the Marin Census description",
+      "body": "## Updates\n\n- The Marin Census card has a shorter description.\n",
+      "mergedAt": "2026-11-25T03:08:46Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/77"
+    },
+    {
+      "number": 76,
+      "title": "Use the newest County data",
+      "body": "## Updates\n\n- MarinOS uses the newest County data, with new facts from Marin Census.\n",
+      "mergedAt": "2026-11-24T23:18:16Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/76"
+    },
+    {
+      "number": 75,
+      "title": "Update the Marin Census details",
+      "body": "## Updates\n\n- Marin Census shows its real languages and parts on the Tech page.\n",
+      "mergedAt": "2026-11-24T21:12:10Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/75"
+    },
+    {
+      "number": 74,
+      "title": "Add Marin Census to MarinOS",
+      "body": "## Updates\n\n- Marin Census is listed with the apps, projects and tech details.\n- It shares public facts about Marin's people, places and housing.\n",
+      "mergedAt": "2026-11-24T20:32:53Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/74"
+    },
+    {
+      "number": 73,
+      "title": "Show a line of text under each search result",
+      "body": "## Updates\n\n- Each search result shows a line of text with your words marked.\n- The words are marked again on the page that opens.\n",
+      "mergedAt": "2026-11-24T14:57:12Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/73"
+    },
+    {
+      "number": 72,
+      "title": "Search Marin Docs from the home page",
+      "body": "## Updates\n\n- Search finds procedures, guides and personnel rules, down to each section.\n- Each result shows a line of text with your words marked.\n",
+      "mergedAt": "2026-11-24T14:02:39Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/72"
+    },
+    {
+      "number": 71,
+      "title": "Hide Brand Center from MarinOS",
+      "body": "## Updates\n\n- Brand Center is no longer listed in the app list, the MarinOS menu or the projects list.\n",
+      "mergedAt": "2026-11-24T00:03:46Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/71"
+    },
+    {
+      "number": 70,
+      "title": "Add a search box to the home page",
+      "body": "## Updates\n\n- Type a word to find an app, a MarinOS page or a project.\n- You can also find a County group, program, place, service or person in Marin Pulse.\n",
+      "mergedAt": "2026-11-23T23:58:37Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/70"
+    },
+    {
+      "number": 69,
+      "title": "Show featured apps first on the home page",
+      "body": "## Updates\n\n- Featured apps show first.\n- Status badges sit at the bottom of each card.\n",
+      "mergedAt": "2026-11-20T16:36:24Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/69"
+    },
+    {
+      "number": 68,
+      "title": "Add Marin Pulse, Software and Jobs to the app list",
+      "body": "## Updates\n\n- Marin Pulse, Marin Software and Marin Jobs are in the app list.\n",
+      "mergedAt": "2026-11-20T05:38:20Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/68"
+    },
+    {
+      "number": 67,
+      "title": "Copy the County data the same way in every app",
+      "body": "## Updates\n\n- The County data is copied the same way it is in the other apps.\n",
+      "mergedAt": "2026-11-20T01:11:52Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/67"
+    },
+    {
+      "number": 66,
+      "title": "Check for new County data every hour",
+      "body": "## Updates\n\n- New County data reaches MarinOS within an hour, not a day.\n",
+      "mergedAt": "2026-11-17T16:49:36Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/66"
+    },
+    {
+      "number": 65,
+      "title": "Test the pages in a real browser on every change",
+      "body": "## Updates\n\n- Each change is tested in a real browser before it goes live.\n",
+      "mergedAt": "2026-11-17T15:01:36Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/65"
+    },
+    {
+      "number": 64,
+      "title": "Use the County's own names for groups",
+      "body": "## Updates\n\n- Projects use the names from the County's list of groups.\n- A check makes sure each name is real.\n",
+      "mergedAt": "2026-11-17T01:03:42Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/64"
+    },
+    {
+      "number": 63,
+      "title": "Keep the page checks up to date",
+      "body": "## Updates\n\n- The page checks run on newer tools, with no warnings.\n",
+      "mergedAt": "2026-11-16T23:28:26Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/63"
+    },
+    {
+      "number": 62,
+      "title": "Add Marin Budget to the app list",
+      "body": "## Updates\n\n- Marin Budget shows the County budget and the plan for big building projects.\n",
+      "mergedAt": "2026-11-13T23:33:58Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/62"
+    },
+    {
+      "number": 61,
+      "title": "Use the newest shared design",
+      "body": "## Updates\n\n- MarinOS uses the newest shared design.\n",
+      "mergedAt": "2026-11-11T00:22:09Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/61"
+    },
+    {
+      "number": 60,
+      "title": "Make the main buttons Marin blue",
+      "body": "## Updates\n\n- Main buttons now use Marin blue.\n",
+      "mergedAt": "2026-11-03T00:07:10Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/60"
+    },
+    {
+      "number": 59,
+      "title": "Add Marin Spec to the list of apps",
+      "body": "## Updates\n\n- Marin Spec has an app card, a project entry and tech details.\n",
+      "mergedAt": "2026-11-02T23:59:53Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/59"
+    },
+    {
+      "number": 58,
+      "title": "Make page tests safer",
+      "body": "## Updates\n\n- Test pages are cleaned more safely before they run.\n",
+      "mergedAt": "2026-10-30T02:20:07Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/58"
+    },
+    {
+      "number": 57,
+      "title": "Make Copy and Download work the same everywhere",
+      "body": "## Updates\n\n- Copy and Download menus work the same way as in other apps.\n",
+      "mergedAt": "2026-10-29T23:55:50Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/57"
+    },
+    {
+      "number": 56,
+      "title": "Keep the shared design up to date",
+      "body": "## Updates\n\n- Nothing changes on screen.\n",
+      "mergedAt": "2026-10-29T00:35:00Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/56"
+    },
+    {
+      "number": 55,
+      "title": "Add shared Copy and Download tools",
+      "body": "## Updates\n\n- Copy and Download use the same tools as the other apps.\n",
+      "mergedAt": "2026-10-28T23:34:32Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/55"
+    },
+    {
+      "number": 54,
+      "title": "Use the wand icon for Marin Magic",
+      "body": "## Updates\n\n- The Marin Magic card and menu use a wand icon.\n- Buttons on their own have a border.\n",
+      "mergedAt": "2026-10-28T21:36:00Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/54"
+    },
+    {
+      "number": 53,
+      "title": "Check the buttons each time the app is checked",
+      "body": "## Updates\n\n- A check makes sure buttons follow the shared design.\n",
+      "mergedAt": "2026-10-22T23:18:17Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/53"
+    },
+    {
+      "number": 52,
+      "title": "Make text on light blue easier to read",
+      "body": "## Updates\n\n- Text on a light blue background is easier to read.\n",
+      "mergedAt": "2026-10-22T23:05:54Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/52"
+    },
+    {
+      "number": 51,
+      "title": "Make the Menu button quieter",
+      "body": "## Updates\n\n- The Menu button on small screens has a border and no fill.\n",
+      "mergedAt": "2026-10-22T21:51:50Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/51"
+    },
+    {
+      "number": 50,
+      "title": "Make the buttons match the new look",
+      "body": "## Updates\n\n- Buttons match the new shared look.\n",
+      "mergedAt": "2026-10-22T20:17:21Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/50"
+    },
+    {
+      "number": 49,
+      "title": "Add spaced button groups",
+      "body": "## Updates\n\n- Groups of buttons can sit apart, each with its own border.\n",
+      "mergedAt": "2026-10-22T00:28:38Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/49"
+    },
+    {
+      "number": 48,
+      "title": "Add new action buttons",
+      "body": "## Updates\n\n- Pages can use the new shared action buttons.\n",
+      "mergedAt": "2026-10-21T19:39:48Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/48"
+    },
+    {
+      "number": 47,
+      "title": "Add Marin Learn to MarinOS",
+      "body": "## Updates\n\n- Marin Learn shows in the app list and the MarinOS menu.\n",
+      "mergedAt": "2026-10-16T00:17:03Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/47"
+    },
+    {
+      "number": 46,
+      "title": "Say Loading MarinOS while it loads",
+      "body": "## Updates\n\n- Each loading line in MarinOS says Loading MarinOS.\n",
+      "mergedAt": "2026-10-13T23:08:22Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/46"
+    },
+    {
+      "number": 45,
+      "title": "Use the newest shared design",
+      "body": "## Updates\n\n- Nothing looks different.\n",
+      "mergedAt": "2026-10-13T22:40:18Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/45"
+    },
+    {
+      "number": 44,
+      "title": "Make the top bar match the footer",
+      "body": "## Updates\n\n- The MarinOS bar at the top has the same colors as the footer, in light and dark mode.\n",
+      "mergedAt": "2026-10-13T22:15:09Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/44"
+    },
+    {
+      "number": 43,
+      "title": "Link the security and access rules once",
+      "body": "## Updates\n\n- The Security part links the contact file once.\n- The access part links its rules once.\n",
+      "mergedAt": "2026-10-13T18:12:37Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/43"
+    },
+    {
+      "number": 42,
+      "title": "Keep the feedback button off the footer",
+      "body": "## Updates\n\n- The feedback button hides when the footer is on screen, so it no longer covers footer links.\n",
+      "mergedAt": "2026-10-13T18:00:34Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/42"
+    },
+    {
+      "number": 41,
+      "title": "Make the edges of form fields easier to see",
+      "body": "## Updates\n\n- Text boxes, lists, checkboxes and radio buttons have a darker edge in light and dark mode.\n",
+      "mergedAt": "2026-10-13T17:12:43Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/41"
+    },
+    {
+      "number": 40,
+      "title": "Add Marin Reach to MarinOS",
+      "body": "## Updates\n\n- Marin Reach shows in the menu, on the home page and in the projects list.\n- It is marked Alpha.\n",
+      "mergedAt": "2026-10-13T00:33:10Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/40"
+    },
+    {
+      "number": 39,
+      "title": "Add the shared design parts to the Tech page",
+      "body": "## Updates\n\n- The two shared design parts are in the Tech table with their own details.\n- Licenses show their full names.\n",
+      "mergedAt": "2026-10-08T00:15:58Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/39"
+    },
+    {
+      "number": 38,
+      "title": "List the outside services each app uses",
+      "body": "## Updates\n\n- The Tech page lists the outside services each app uses.\n",
+      "mergedAt": "2026-10-07T22:44:16Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/38"
+    },
+    {
+      "number": 37,
+      "title": "Add a Tech page for all apps",
+      "body": "## Updates\n\n- The Tech page lists each app's languages, parts and use of AI.\n- The facts are gathered from GitHub each week.\n",
+      "mergedAt": "2026-10-07T21:41:35Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/37"
+    },
+    {
+      "number": 36,
+      "title": "Remove old shared files",
+      "body": "## Updates\n\n- Old copies of shared files are gone.\n- The security guide explains who each app is for.\n",
+      "mergedAt": "2026-10-06T21:52:04Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/36"
+    },
+    {
+      "number": 35,
+      "title": "Show who each app is for in the Security section",
+      "body": "## Updates\n\n- The Security section says who the app is for.\n- A check makes sure the security level fits.\n",
+      "mergedAt": "2026-10-06T20:47:41Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/35"
+    },
+    {
+      "number": 34,
+      "title": "Make blue text easier to read",
+      "body": "## Updates\n\n- Blue text on light blue is darker.\n- The page background is a little lighter.\n- Tabs work with the arrow keys, Home and End.\n",
+      "mergedAt": "2026-10-06T19:21:39Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/34"
+    },
+    {
+      "number": 33,
+      "title": "Add access scores to MarinOS",
+      "body": "## Updates\n\n- A new page shows how each app scored on Google's access test.\n- Each score is a ring with a number and a word, so color is never the only clue.\n",
+      "mergedAt": "2026-10-05T22:36:23Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/33"
+    },
+    {
+      "number": 32,
+      "title": "Add a Projects page to MarinOS",
+      "body": "## Updates\n\n- One table shows County projects, their status, who leads them and who they are for.\n- Filter by All, Active or Completed.\n",
+      "mergedAt": "2026-10-05T18:34:30Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/32"
+    },
+    {
+      "number": 31,
+      "title": "Add a license and fix two app names",
+      "body": "## Updates\n\n- MarinOS has an open license, like the other apps.\n- MarinMagic is now Marin Magic, and MarinDocs is now Marin Docs.\n",
+      "mergedAt": "2026-10-03T00:15:11Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/31"
+    },
+    {
+      "number": 30,
+      "title": "Add status badges and a Status page",
+      "body": "## Updates\n\n- Each app shows Alpha, Beta or Live on its card, in the menu and on its own page.\n- A Status page explains each one.\n",
+      "mergedAt": "2026-10-02T21:46:38Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/30"
+    },
+    {
+      "number": 29,
+      "title": "List Marin Brand Center",
+      "body": "## Updates\n\n- Marin Brand Center shows in the Docs part of the app list and in every app's menu.\n",
+      "mergedAt": "2026-09-30T22:31:48Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/29"
+    },
+    {
+      "number": 28,
+      "title": "Keep the Security page up to date",
+      "body": "## Updates\n\n- The Security page checks each app when you open it.\n- The security contact file is on the live site.\n",
+      "mergedAt": "2026-09-26T01:52:50Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/28"
+    },
+    {
+      "number": 27,
+      "title": "Add security rules for MarinOS",
+      "body": "## Updates\n\n- MarinOS has shared safety rules that each app can follow.\n- A Security page lists how safe each app is set up to be.\n",
+      "mergedAt": "2026-09-26T00:59:04Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/27"
+    },
+    {
+      "number": 26,
+      "title": "Make the Copy button on Updates look like a button",
+      "body": "## Updates\n\n- The Copy button on the Updates page has a clear border and background.\n",
+      "mergedAt": "2026-09-25T19:15:01Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/26"
+    },
+    {
+      "number": 25,
+      "title": "Copy updates with a link back to the app",
+      "body": "## Updates\n\n- A copied update keeps its link and starts with the app name and date.\n",
+      "mergedAt": "2026-09-25T18:27:12Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/25"
+    },
+    {
+      "number": 24,
+      "title": "Fix the weight of the Marin Zipper icon",
+      "body": "## Updates\n\n- The Marin Zipper icon has the same line weight as the other icons.\n",
+      "mergedAt": "2026-09-25T16:14:12Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/24"
+    },
+    {
+      "number": 23,
+      "title": "Make the app name go to the home page",
+      "body": "## Updates\n\n- Selecting the app name or icon always goes back to the home page.\n",
+      "mergedAt": "2026-09-25T02:25:36Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/23"
+    },
+    {
+      "number": 22,
+      "title": "Rename Media Monitor to Marin Mentions",
+      "body": "## Updates\n\n- Media Monitor is now Marin Mentions, with its own icon.\n- The Home tab is gone.\n",
+      "mergedAt": "2026-09-25T00:55:38Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/22"
+    }
+  ]
+}

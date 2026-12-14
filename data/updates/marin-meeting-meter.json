@@ -1,0 +1,230 @@
+{
+  "repo": "marin-meeting-meter",
+  "generatedAt": "2026-12-14T23:38:52.055Z",
+  "updates": [
+    {
+      "number": 32,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Uses the newest shared page code.\n- Reads the weekly Tech and Accessibility data from its new home.",
+      "mergedAt": "2026-12-14T23:05:06Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/32"
+    },
+    {
+      "number": 31,
+      "title": "Use the latest shared design",
+      "body": "## Updates\n\n- Tabs keep the same size when you pick one.\n- Captions and file names are easier to read in dark mode.\n- Long file paths and button names wrap on small screens, so pages no longer scroll sideways",
+      "mergedAt": "2026-12-12T00:39:18Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/31"
+    },
+    {
+      "number": 30,
+      "title": "Check pages and outside code before each update",
+      "body": "## Updates\n\n- Each change is now checked to make sure the pages work for people with disabilities, in light and dark.\n- Outside code must be approved before it can be used here",
+      "mergedAt": "2026-12-11T19:12:58Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/30"
+    },
+    {
+      "number": 29,
+      "title": "List merged changes on the Updates page",
+      "body": "## Updates\n\n- Updates show each merged change once, with its title linked to it.\n- The page shows 10 at first, and a button adds 10 more, up to 100.\n- New changes get a check that flags hard-to-read titles and lists.\n",
+      "mergedAt": "2026-12-10T19:55:19Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/29"
+    },
+    {
+      "number": 28,
+      "title": "Show the same short description everywhere",
+      "body": "## Updates\n\n- The app shows one short description on every page.\n",
+      "mergedAt": "2026-12-10T00:21:16Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/28"
+    },
+    {
+      "number": 27,
+      "title": "Copy the meeting summary for Word",
+      "body": "## Updates\n\n- The meeting summary copies as plain text, rich text or Markdown.\n",
+      "mergedAt": "2026-12-09T19:28:40Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/27"
+    },
+    {
+      "number": 26,
+      "title": "Show the app's links first in the footer",
+      "body": "## Updates\n\n- The footer lists the app's own links first, with one MarinOS link below.\n",
+      "mergedAt": "2026-12-09T18:48:03Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/26"
+    },
+    {
+      "number": 25,
+      "title": "Fit pages on small screens with large text",
+      "body": "## Updates\n\n- Pages fit narrow screens with large text.\n",
+      "mergedAt": "2026-12-09T17:24:04Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/25"
+    },
+    {
+      "number": 24,
+      "title": "Put the Reset button beside the filter title",
+      "body": "## Updates\n\n- The Reset button is in one place, beside the filter title.\n",
+      "mergedAt": "2026-12-08T19:48:58Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/24"
+    },
+    {
+      "number": 23,
+      "title": "Put the page buttons in one toolbar",
+      "body": "## Updates\n\n- The page buttons sit in one row with the other tools.\n",
+      "mergedAt": "2026-12-07T21:55:29Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/23"
+    },
+    {
+      "number": 22,
+      "title": "Fix the size of the step buttons",
+      "body": "## Updates\n\n- The Previous and Next buttons are the right size again.\n",
+      "mergedAt": "2026-12-05T03:38:21Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/22"
+    },
+    {
+      "number": 21,
+      "title": "Use the shared Copy and Download buttons",
+      "body": "## Updates\n\n- The page and the summary use the shared buttons.\n",
+      "mergedAt": "2026-12-05T00:29:59Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/21"
+    },
+    {
+      "number": 20,
+      "title": "Show where each link goes",
+      "body": "## Updates\n\n- Links to other sites show an icon and say they open another site.\n",
+      "mergedAt": "2026-12-04T01:45:53Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/20"
+    },
+    {
+      "number": 19,
+      "title": "Say Marin County in the browser tab",
+      "body": "## Updates\n\n- The browser tab title ends in Marin County on the home page.\n",
+      "mergedAt": "2026-12-03T16:11:03Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/19"
+    },
+    {
+      "number": 18,
+      "title": "Say Marin County in the browser tab title",
+      "body": "## Updates\n\n- The browser tab title ends in Marin County.\n",
+      "mergedAt": "2026-12-03T01:47:44Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/18"
+    },
+    {
+      "number": 17,
+      "title": "Use the same header as the other apps",
+      "body": "## Updates\n\n- The header looks the same as in other apps.\n",
+      "mergedAt": "2026-12-02T22:22:53Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/17"
+    },
+    {
+      "number": 16,
+      "title": "Update the page tests for the new footer",
+      "body": "## Updates\n\n- The page tests match the new footer.\n",
+      "mergedAt": "2026-12-02T20:44:55Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/16"
+    },
+    {
+      "number": 15,
+      "title": "Use the same footer as the other apps",
+      "body": "## Updates\n\n- The footer looks the same as in other apps.\n",
+      "mergedAt": "2026-12-02T20:03:45Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/15"
+    },
+    {
+      "number": 14,
+      "title": "Show one feedback link in the footer",
+      "body": "## Updates\n\n- The footer has one feedback link in place of the old floating button.\n",
+      "mergedAt": "2026-12-02T19:11:29Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/14"
+    },
+    {
+      "number": 13,
+      "title": "Find shared settings from any page",
+      "body": "## Updates\n\n- Pages below the home page show the right app status.\n",
+      "mergedAt": "2026-12-02T02:55:14Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/13"
+    },
+    {
+      "number": 12,
+      "title": "Keep button icons when their words change",
+      "body": "## Updates\n\n- Buttons keep their icons when their words change.\n",
+      "mergedAt": "2026-12-01T19:07:38Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/12"
+    },
+    {
+      "number": 11,
+      "title": "Show the calculator while pay rates load",
+      "body": "## Updates\n\n- The calculator shows right away while pay rates load.\n",
+      "mergedAt": "2026-12-01T18:40:33Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/11"
+    },
+    {
+      "number": 10,
+      "title": "Keep pages still while data loads",
+      "body": "## Updates\n\n- Content that loads with data no longer pushes what is on screen.\n",
+      "mergedAt": "2026-12-01T18:13:23Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/10"
+    },
+    {
+      "number": 9,
+      "title": "Stop pages from jumping as they load",
+      "body": "## Updates\n\n- Pages no longer jump as they load.\n",
+      "mergedAt": "2026-12-01T17:39:45Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/9"
+    },
+    {
+      "number": 8,
+      "title": "Fix page jumps and heading order",
+      "body": "## Updates\n\n- Pages no longer jump as they load.\n- Headings are in the right order.\n",
+      "mergedAt": "2026-12-01T17:21:56Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/8"
+    },
+    {
+      "number": 7,
+      "title": "Use the same home page layout as the other apps",
+      "body": "## Updates\n\n- The home page looks like the home pages of the other apps.\n",
+      "mergedAt": "2026-11-26T02:49:51Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/7"
+    },
+    {
+      "number": 6,
+      "title": "Test Meeting Meter in a real browser",
+      "body": "## Updates\n\n- A browser test checks the cost as people join and the summary card.\n",
+      "mergedAt": "2026-11-26T00:29:12Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/6"
+    },
+    {
+      "number": 5,
+      "title": "Use the shared card everywhere",
+      "body": "## Updates\n\n- The summary card looks like the cards in other apps.\n",
+      "mergedAt": "2026-11-25T22:55:44Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/5"
+    },
+    {
+      "number": 4,
+      "title": "Use the shared card look",
+      "body": "## Updates\n\n- Cards have the same sizes as in every other app.\n",
+      "mergedAt": "2026-11-25T22:36:52Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/4"
+    },
+    {
+      "number": 3,
+      "title": "Move About and Updates to the footer",
+      "body": "## Updates\n\n- The header no longer lists About and Updates, since they are in the footer.\n",
+      "mergedAt": "2026-11-25T22:19:30Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/3"
+    },
+    {
+      "number": 2,
+      "title": "Show the app as Beta",
+      "body": "## Updates\n\n- The app shows Beta beside its name, as it does on MarinOS.\n",
+      "mergedAt": "2026-11-25T21:50:44Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/2"
+    },
+    {
+      "number": 1,
+      "title": "Use the newest shared design",
+      "body": "## Updates\n\n- The filter list scrolls on its own, with its title kept at the top.\n",
+      "mergedAt": "2026-11-20T05:30:14Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/1"
+    }
+  ]
+}

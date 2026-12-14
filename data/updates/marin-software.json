@@ -1,0 +1,230 @@
+{
+  "repo": "marin-software",
+  "generatedAt": "2026-12-14T23:39:00.507Z",
+  "updates": [
+    {
+      "number": 32,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Uses the newest shared page code.\n- Reads the weekly Tech and Accessibility data from its new home.",
+      "mergedAt": "2026-12-14T23:05:39Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/32"
+    },
+    {
+      "number": 31,
+      "title": "Use the latest shared design",
+      "body": "## Updates\n\n- Tabs keep the same size when you pick one.\n- Captions and file names are easier to read in dark mode.\n- Long file paths and button names wrap on small screens, so pages no longer scroll sideways",
+      "mergedAt": "2026-12-12T00:38:55Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/31"
+    },
+    {
+      "number": 30,
+      "title": "Check pages and outside code before each update",
+      "body": "## Updates\n\n- Each change is now checked to make sure the pages work for people with disabilities, in light and dark.\n- Outside code must be approved before it can be used here",
+      "mergedAt": "2026-12-11T19:13:46Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/30"
+    },
+    {
+      "number": 29,
+      "title": "List merged changes on the Updates page",
+      "body": "## Updates\n\n- Updates show each merged change once, with its title linked to it.\n- The page shows 10 at first, and a button adds 10 more, up to 100.\n- New changes get a check that flags hard-to-read titles and lists.\n",
+      "mergedAt": "2026-12-10T19:56:28Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/29"
+    },
+    {
+      "number": 28,
+      "title": "Show the same short description everywhere",
+      "body": "## Updates\n\n- The app shows one short description on every page.\n",
+      "mergedAt": "2026-12-10T00:21:45Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/28"
+    },
+    {
+      "number": 27,
+      "title": "Show the same results line above the software list",
+      "body": "## Updates\n\n- The line above the list says how many systems match and which filters are on.\n",
+      "mergedAt": "2026-12-09T20:45:30Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/27"
+    },
+    {
+      "number": 26,
+      "title": "Show the app's links first in the footer",
+      "body": "## Updates\n\n- The footer lists the app's own links first, with one MarinOS link below.\n",
+      "mergedAt": "2026-12-09T18:48:28Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/26"
+    },
+    {
+      "number": 25,
+      "title": "Fit pages on small screens with large text",
+      "body": "## Updates\n\n- Pages fit narrow screens with large text.\n- Going back returns you to the card you opened.\n",
+      "mergedAt": "2026-12-09T17:23:27Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/25"
+    },
+    {
+      "number": 24,
+      "title": "Give each software system its own page",
+      "body": "## Updates\n\n- Each system card links to its own page.\n- The page shows all its details and where the data comes from.\n",
+      "mergedAt": "2026-12-09T02:46:53Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/24"
+    },
+    {
+      "number": 23,
+      "title": "Add software to MarinOS search",
+      "body": "## Updates\n\n- MarinOS search finds the County's software systems.\n",
+      "mergedAt": "2026-12-08T23:00:44Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/23"
+    },
+    {
+      "number": 22,
+      "title": "Put the Reset button beside the filter title",
+      "body": "## Updates\n\n- The Reset button is in one place: the filter column, beside its title.\n",
+      "mergedAt": "2026-12-08T19:50:02Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/22"
+    },
+    {
+      "number": 21,
+      "title": "Put Sort and the page buttons in one toolbar",
+      "body": "## Updates\n\n- A new Sort sits with the page buttons in one row above the list.\n",
+      "mergedAt": "2026-12-07T21:31:57Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/21"
+    },
+    {
+      "number": 20,
+      "title": "Fix the size of the step buttons",
+      "body": "## Updates\n\n- The Previous and Next buttons are the right size again.\n",
+      "mergedAt": "2026-12-05T03:39:12Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/20"
+    },
+    {
+      "number": 19,
+      "title": "Use the shared Copy and Download buttons",
+      "body": "## Updates\n\n- The page and each system use the shared buttons.\n",
+      "mergedAt": "2026-12-05T00:30:14Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/19"
+    },
+    {
+      "number": 18,
+      "title": "Show where each link goes",
+      "body": "## Updates\n\n- Links to other sites show an icon and say they open another site.\n",
+      "mergedAt": "2026-12-04T01:46:30Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/18"
+    },
+    {
+      "number": 17,
+      "title": "Make the page checks faster",
+      "body": "## Updates\n\n- Page checks start faster and stop on their own if they get stuck.\n",
+      "mergedAt": "2026-12-03T23:34:25Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/17"
+    },
+    {
+      "number": 16,
+      "title": "Say Marin County in the browser tab",
+      "body": "## Updates\n\n- The browser tab title ends in Marin County on the home page.\n",
+      "mergedAt": "2026-12-03T16:11:45Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/16"
+    },
+    {
+      "number": 15,
+      "title": "Say Marin County in the browser tab title",
+      "body": "## Updates\n\n- The browser tab title ends in Marin County.\n",
+      "mergedAt": "2026-12-03T01:48:07Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/15"
+    },
+    {
+      "number": 14,
+      "title": "Use the same header as the other apps",
+      "body": "## Updates\n\n- The header looks the same as in other apps.\n",
+      "mergedAt": "2026-12-02T22:22:39Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/14"
+    },
+    {
+      "number": 13,
+      "title": "Use the same footer as the other apps",
+      "body": "## Updates\n\n- The footer looks the same as in other apps.\n",
+      "mergedAt": "2026-12-02T20:10:50Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/13"
+    },
+    {
+      "number": 12,
+      "title": "Show one feedback link in the footer",
+      "body": "## Updates\n\n- The footer has one feedback link in place of the old floating button.\n",
+      "mergedAt": "2026-12-02T19:13:10Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/12"
+    },
+    {
+      "number": 11,
+      "title": "Find shared settings from any page",
+      "body": "## Updates\n\n- Pages below the home page show the right app status.\n",
+      "mergedAt": "2026-12-02T02:57:04Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/11"
+    },
+    {
+      "number": 10,
+      "title": "Load the County data sooner",
+      "body": "## Updates\n\n- The app starts loading County data sooner.\n",
+      "mergedAt": "2026-12-01T20:23:04Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/10"
+    },
+    {
+      "number": 9,
+      "title": "Add a heading above the software list",
+      "body": "## Updates\n\n- The software list has a heading for screen readers.\n",
+      "mergedAt": "2026-12-01T19:43:11Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/9"
+    },
+    {
+      "number": 8,
+      "title": "Keep pages still while data loads",
+      "body": "## Updates\n\n- Content that loads with data no longer pushes what is on screen.\n",
+      "mergedAt": "2026-12-01T18:17:27Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/8"
+    },
+    {
+      "number": 7,
+      "title": "Stop pages from jumping as they load",
+      "body": "## Updates\n\n- Pages no longer jump as they load.\n",
+      "mergedAt": "2026-12-01T17:40:15Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/7"
+    },
+    {
+      "number": 6,
+      "title": "Use the same home page layout as the other apps",
+      "body": "## Updates\n\n- The home page looks like the home pages of the other apps.\n",
+      "mergedAt": "2026-11-26T02:51:29Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/6"
+    },
+    {
+      "number": 5,
+      "title": "Get ready for one shared card",
+      "body": "## Updates\n\n- Nothing changes on screen.\n- Cards are ready to share one look across apps.\n",
+      "mergedAt": "2026-11-25T22:58:24Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/5"
+    },
+    {
+      "number": 4,
+      "title": "Use the shared card look",
+      "body": "## Updates\n\n- Cards have the same sizes as in every other app.\n",
+      "mergedAt": "2026-11-25T22:37:24Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/4"
+    },
+    {
+      "number": 3,
+      "title": "Move About and Updates to the footer",
+      "body": "## Updates\n\n- The header no longer lists About and Updates, since they are in the footer.\n",
+      "mergedAt": "2026-11-25T22:21:07Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/3"
+    },
+    {
+      "number": 2,
+      "title": "Count results in the filter column",
+      "body": "## Updates\n\n- The filter column finds and counts the systems that match.\n",
+      "mergedAt": "2026-11-20T22:58:54Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/2"
+    },
+    {
+      "number": 1,
+      "title": "Draw the filter column from one list",
+      "body": "## Updates\n\n- The filter column is drawn from a list.\n- A test checks search and filters.\n",
+      "mergedAt": "2026-11-20T20:23:04Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/1"
+    }
+  ]
+}

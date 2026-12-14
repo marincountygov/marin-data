@@ -1,0 +1,706 @@
+{
+  "repo": "marin-skills",
+  "generatedAt": "2026-12-14T23:38:59.128Z",
+  "updates": [
+    {
+      "number": 117,
+      "title": "Update the local testing note",
+      "body": "## Updates\n- Testing notes now point to the new home of the weekly Tech and Accessibility data.",
+      "mergedAt": "2026-12-14T23:05:52Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/117"
+    },
+    {
+      "number": 116,
+      "title": "Point the guides to the new home of the weekly scores",
+      "body": "## Updates\n- The guides now say where the weekly accessibility scores are published and how to run the scan again.\n- They explain how an app updates its security settings for the new address.",
+      "mergedAt": "2026-12-14T22:24:21Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/116"
+    },
+    {
+      "number": 115,
+      "title": "Add the weekly security check to the review guide",
+      "body": "## Updates\n- The security review guide now says to look for known flaws in approved code.",
+      "mergedAt": "2026-12-14T21:39:02Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/115"
+    },
+    {
+      "number": 114,
+      "title": "Add lessons from the first new project to the new project guide",
+      "body": "The new project guide now says what setup can happen before approval, how to use a draft spec, what a build plan holds, how to record a spec change, and the GitHub and shared steps at launch. The finished plan is removed.",
+      "mergedAt": "2026-12-14T20:12:14Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/114"
+    },
+    {
+      "number": 113,
+      "title": "Ask before adding outside code",
+      "body": "## Updates\n\n- The guides for building and checking apps say to ask first before adding outside code.\n- The steps for testing an app now include a scan of its pages for people with disabilities",
+      "mergedAt": "2026-12-11T19:13:38Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/113"
+    },
+    {
+      "number": 112,
+      "title": "Say how to check a Lighthouse timing gap",
+      "body": "Lighthouse's phone timings can jump between two values for the same page. The guide now says to confirm a gap with real timings before acting on it.",
+      "mergedAt": "2026-12-11T00:31:03Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/112"
+    },
+    {
+      "number": 111,
+      "title": "Explain how to write updates people can read",
+      "body": "## Updates\n\n- The guides say how to write titles and lists for the Updates page.\n- They point to the check that flags hard-to-read text",
+      "mergedAt": "2026-12-10T19:33:50Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/111"
+    },
+    {
+      "number": 110,
+      "title": "Point the skills to the new description standard",
+      "body": "",
+      "mergedAt": "2026-12-10T00:16:55Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/110"
+    },
+    {
+      "number": 109,
+      "title": "Point the app skills to the shared results line",
+      "body": "The app builder and map skills now describe the one results line the app shell draws above every list, instead of the line each app built itself.",
+      "mergedAt": "2026-12-09T20:45:02Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/109"
+    },
+    {
+      "number": 108,
+      "title": "Copy and Download offer the same formats everywhere: Markdown whereve…",
+      "body": "…r there are words, JSON wherever there is data, and a chart's data next to its picture.",
+      "mergedAt": "2026-12-09T19:29:41Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/108"
+    },
+    {
+      "number": 107,
+      "title": "Describe the footer as the app's links first with one MarinOS link below",
+      "body": "",
+      "mergedAt": "2026-12-09T18:46:31Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/107"
+    },
+    {
+      "number": 106,
+      "title": "Say how to add an app's card to MarinOS",
+      "body": "Adding an app to MarinOS now means running the script that writes its card.",
+      "mergedAt": "2026-12-09T17:24:23Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/106"
+    },
+    {
+      "number": 105,
+      "title": "Card accessibility",
+      "body": "",
+      "mergedAt": "2026-12-09T01:31:48Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/105"
+    },
+    {
+      "number": 104,
+      "title": "Use the shared card in new app work",
+      "body": "The app guides now say how to use the shared card, the page it opens, and Compare.",
+      "mergedAt": "2026-12-09T00:51:42Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/104"
+    },
+    {
+      "number": 103,
+      "title": "Use the shared search when building apps",
+      "body": "New work uses one search and does not build its own.",
+      "mergedAt": "2026-12-08T20:49:48Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/103"
+    },
+    {
+      "number": 102,
+      "title": "Add tips for finding slow hidden tabs",
+      "body": "",
+      "mergedAt": "2026-12-08T19:23:17Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/102"
+    },
+    {
+      "number": 101,
+      "title": "Add a tip for toolbars that move the page as it loads",
+      "body": "",
+      "mergedAt": "2026-12-08T18:48:57Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/101"
+    },
+    {
+      "number": 100,
+      "title": "Toolbar buttons only",
+      "body": "",
+      "mergedAt": "2026-12-08T18:10:34Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/100"
+    },
+    {
+      "number": 99,
+      "title": "Point to Marin Chat by its new name",
+      "body": "",
+      "mergedAt": "2026-12-08T00:43:04Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/99"
+    },
+    {
+      "number": 98,
+      "title": "Approve the Project spec guide",
+      "body": "Records the owner's test in ChatGPT and marks the guide approved.",
+      "mergedAt": "2026-12-08T00:16:32Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/98"
+    },
+    {
+      "number": 97,
+      "title": "Approve guides",
+      "body": "",
+      "mergedAt": "2026-12-08T00:13:23Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/97"
+    },
+    {
+      "number": 96,
+      "title": "Add the Project spec guide",
+      "body": "The spec prompts, templates, interview questions, and example projects now live here, with a guide for the six steps. The spec skill reads them from here.",
+      "mergedAt": "2026-12-08T00:09:38Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/96"
+    },
+    {
+      "number": 95,
+      "title": "Rename Marin Prompt to Marin Chat and turn its prompts into guides",
+      "body": "Each guide has its own steps, prompt, and settings file. A new check makes sure every guide is complete. The prompt wording is the same as before.",
+      "mergedAt": "2026-12-07T23:55:25Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/95"
+    },
+    {
+      "number": 94,
+      "title": "Say to draw a long list once when the page loads",
+      "body": "",
+      "mergedAt": "2026-12-07T23:12:42Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/94"
+    },
+    {
+      "number": 84,
+      "title": "Add marin-prompt and marin-brief skills",
+      "body": "## What this adds\n\n**`marin-prompt/`** - the Marin Prompt library: copy-and-paste prompts staff can use in Microsoft 365 Copilot to apply our digital standards to their own work. Each prompt carries the key rules inline, since Copilot can't read this repo. The `text` block in each prompt file is what a Marin Prompt picker in MarinOS would show.\n\n- `prompts/documents.md` - rewrites memos, letters, notices, emails, and web copy (plain language, voice, inclusive language, accessibility), then lists changes and a short \"Before you share\" checklist.\n- `prompts/decks.md` - turns notes or a deck into an accessible slide plan with takeaway titles, alt text, and speaker notes.\n- `prompts/images.md` - Part A creates an on-brand image with no text or logos in it; Part B writes alt text, a caption, and a long description for an image or chart.\n- `tests/test-log.md` - 12 runs in M365 Copilot (Dec 4), what failed each round, and what changed.\n\n**`marin-brief/`** - a workflow for short, factual, sourced briefing notes for County leaders on a topic (a technology, a law, a program type). It replaces the earlier `marin-explainer/` draft.\n\n- Neutral by design: facts only, government and primary sources first, Marin context only from official County documents, no recommendations. The only framing section is \"Questions to ask.\"\n- Same format as a Marin Learn Note (topic-only title, short description, Overview, Key terms, Questions to ask, Sources, with the Learn limits), so a note can later become a Learn course through `marin-learn-content`.\n- The default deliverable is an editable Word working draft that readers comment on. Diagrams (steps, cards, allowed and not allowed) become editable Word tables. There is no County logo or seal, and the status line says it is not an official County document.\n- `scripts/check_brief.py` checks word count, reading grade, the Learn limits, dashes, quotes, banned words, acronyms, and source types. `templates/fact-check-prompt.md` sets up two independent fact-checkers.\n- `scripts/build_brief.py` makes an optional fixed PDF copy using Open Sans and Jost from `marin-ui`.\n- All scripts use the Python standard library only. Topic content itself (for example ALPR) stays out of the repo.\n\n## Things worth a look\n\n- Copilot misread pasted notes as instructions until a divider line was added before the user's material (deck run 1 in the test log).\n- Copilot's image generation filled half the image with a blank panel when asked to \"leave space for text\"; the prompt now asks for a calm natural background instead.\n- Not yet tested: attached .docx/.pptx files, Copilot inside Word and PowerPoint, Spanish content.\n- The Word builder was checked for valid structure and in a Mac preview, not yet opened in Word itself.\n\nAll test inputs are made up.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
+      "mergedAt": "2026-12-07T22:18:11Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/84"
+    },
+    {
+      "number": 93,
+      "title": "Keep Share, Bookmark and Print when another view replaces a list of r…",
+      "body": "…esults",
+      "mergedAt": "2026-12-07T21:48:04Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/93"
+    },
+    {
+      "number": 92,
+      "title": "Tell app builders how to make an app work offline",
+      "body": "",
+      "mergedAt": "2026-12-07T19:56:49Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/92"
+    },
+    {
+      "number": 91,
+      "title": "Put action buttons with Sort above results, and leave them off search…",
+      "body": "… home pages",
+      "mergedAt": "2026-12-07T19:44:29Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/91"
+    },
+    {
+      "number": 90,
+      "title": "Add one guide for starting a new project",
+      "body": "",
+      "mergedAt": "2026-12-07T17:54:00Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/90"
+    },
+    {
+      "number": 89,
+      "title": "Add how to time a tab that draws after the page loads",
+      "body": "",
+      "mergedAt": "2026-12-05T02:56:46Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/89"
+    },
+    {
+      "number": 88,
+      "title": "Tell app builders the old Copy buttons are gone and how to copy a lin…",
+      "body": "…k the app made",
+      "mergedAt": "2026-12-05T02:36:58Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/88"
+    },
+    {
+      "number": 87,
+      "title": "Point the skills to the shared Sort buttons",
+      "body": "",
+      "mergedAt": "2026-12-04T22:50:25Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/87"
+    },
+    {
+      "number": 86,
+      "title": "Teach named action formats, format messages and tool page groups",
+      "body": "",
+      "mergedAt": "2026-12-04T22:15:20Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/86"
+    },
+    {
+      "number": 85,
+      "title": "Action buttons",
+      "body": "",
+      "mergedAt": "2026-12-04T21:42:38Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/85"
+    },
+    {
+      "number": 83,
+      "title": "Link context compare",
+      "body": "",
+      "mergedAt": "2026-12-04T01:55:38Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/83"
+    },
+    {
+      "number": 82,
+      "title": "Teach the skills that links say what they do and outside links open i…",
+      "body": "…n the same tab",
+      "mergedAt": "2026-12-04T01:28:54Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/82"
+    },
+    {
+      "number": 81,
+      "title": "Wait for the library itself in on-use loading tests",
+      "body": "",
+      "mergedAt": "2026-12-04T00:05:22Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/81"
+    },
+    {
+      "number": 80,
+      "title": "Use the Mentions PageSpeed score",
+      "body": "",
+      "mergedAt": "2026-12-03T23:49:42Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/80"
+    },
+    {
+      "number": 79,
+      "title": "Date saved test data to today for recent time filters, and update the…",
+      "body": "… Mentions score",
+      "mergedAt": "2026-12-03T23:45:46Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/79"
+    },
+    {
+      "number": 78,
+      "title": "Run browser checks in the Playwright container",
+      "body": "The browser checks now run in a ready-made image that already has the browser and everything it needs. They no longer wait on a slow download, and a stuck check stops after 20 minutes.",
+      "mergedAt": "2026-12-03T23:34:57Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/78"
+    },
+    {
+      "number": 77,
+      "title": "Add the steps check to the app maintainer's list",
+      "body": "The maintainer's list of checks now includes the steps check, and says the sweep across apps runs it too.",
+      "mergedAt": "2026-12-03T18:06:50Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/77"
+    },
+    {
+      "number": 76,
+      "title": "Teach the app builder how a step waits for a file",
+      "body": "Tool apps now mark their own steps done, and a step that needs a file shows a short message with a link back.",
+      "mergedAt": "2026-12-03T17:26:45Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/76"
+    },
+    {
+      "number": 75,
+      "title": "Home cards",
+      "body": "",
+      "mergedAt": "2026-12-03T01:38:36Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/75"
+    },
+    {
+      "number": 74,
+      "title": "Tell maintainers to run the sweep before and after a replacement",
+      "body": "",
+      "mergedAt": "2026-12-02T22:31:52Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/74"
+    },
+    {
+      "number": 73,
+      "title": "Replace the breadcrumb header rule with the shared header rule",
+      "body": "",
+      "mergedAt": "2026-12-02T21:53:52Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/73"
+    },
+    {
+      "number": 72,
+      "title": "Tell page generators to write the shared footer",
+      "body": "",
+      "mergedAt": "2026-12-02T21:18:51Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/72"
+    },
+    {
+      "number": 71,
+      "title": "Add steps for replacing a shared component to the app maintainer skill",
+      "body": "",
+      "mergedAt": "2026-12-02T21:12:34Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/71"
+    },
+    {
+      "number": 70,
+      "title": "Add the footer check to the maintenance steps and say how an app gets…",
+      "body": "… its own feedback form",
+      "mergedAt": "2026-12-02T20:32:14Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/70"
+    },
+    {
+      "number": 69,
+      "title": "Describe the footer check and the in-flow feedback link",
+      "body": "",
+      "mergedAt": "2026-12-02T19:39:18Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/69"
+    },
+    {
+      "number": 68,
+      "title": "Describe the footer feedback link and the app-url and feedback-url se…",
+      "body": "…ttings",
+      "mergedAt": "2026-12-02T19:09:08Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/68"
+    },
+    {
+      "number": 67,
+      "title": "Say that redrawing the first items makes a late largest paint",
+      "body": "",
+      "mergedAt": "2026-12-02T00:21:32Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/67"
+    },
+    {
+      "number": 66,
+      "title": "Name the loading block fix for tab pages with tables",
+      "body": "",
+      "mergedAt": "2026-12-01T23:52:18Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/66"
+    },
+    {
+      "number": 65,
+      "title": "Say that tab pages are not scanned and need their own check",
+      "body": "",
+      "mergedAt": "2026-12-01T23:41:05Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/65"
+    },
+    {
+      "number": 64,
+      "title": "Add the marinos-optimization skill",
+      "body": "",
+      "mergedAt": "2026-12-01T22:09:30Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/64"
+    },
+    {
+      "number": 63,
+      "title": "Describe putting the first items of large data in the page",
+      "body": "",
+      "mergedAt": "2026-12-01T22:05:34Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/63"
+    },
+    {
+      "number": 62,
+      "title": "Add rules for large data and loading libraries when used",
+      "body": "",
+      "mergedAt": "2026-12-01T21:47:30Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/62"
+    },
+    {
+      "number": 61,
+      "title": "Add rules for long lists and slow data",
+      "body": "",
+      "mergedAt": "2026-12-01T19:43:52Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/61"
+    },
+    {
+      "number": 60,
+      "title": "Describe the current way apps get shared updates",
+      "body": "",
+      "mergedAt": "2026-12-01T18:25:04Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/60"
+    },
+    {
+      "number": 59,
+      "title": "Add rules for page loading and accessible page structure",
+      "body": "",
+      "mergedAt": "2026-12-01T18:22:10Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/59"
+    },
+    {
+      "number": 58,
+      "title": "Tell builders where plans go",
+      "body": "Plans go in a plans folder and are deleted once built. Links that pointed to old plan files now point to the current pages.",
+      "mergedAt": "2026-12-01T01:23:37Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/58"
+    },
+    {
+      "number": 57,
+      "title": "Tell app builders how to lay out a home page",
+      "body": "",
+      "mergedAt": "2026-11-26T02:59:14Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/57"
+    },
+    {
+      "number": 56,
+      "title": "Drop the notes about the Marin Learn editor",
+      "body": "The editor was removed from Marin Learn, so the to-do item for it and the mention in the app builder skill are gone.",
+      "mergedAt": "2026-11-26T02:13:26Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/56"
+    },
+    {
+      "number": 55,
+      "title": "Say that a page with its own title has one heading",
+      "body": "",
+      "mergedAt": "2026-11-25T23:29:25Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/55"
+    },
+    {
+      "number": 54,
+      "title": "Say how a card changes its colors and when it may have more padding",
+      "body": "",
+      "mergedAt": "2026-11-25T22:59:20Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/54"
+    },
+    {
+      "number": 53,
+      "title": "Describe cards: one surface, three sizes, and one record card",
+      "body": "",
+      "mergedAt": "2026-11-25T22:38:53Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/53"
+    },
+    {
+      "number": 52,
+      "title": "Describe the app header, heading sizes, MarinOS menu and room below t…",
+      "body": "…he page",
+      "mergedAt": "2026-11-25T21:55:05Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/52"
+    },
+    {
+      "number": 51,
+      "title": "Steps layout",
+      "body": "",
+      "mergedAt": "2026-11-25T20:49:30Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/51"
+    },
+    {
+      "number": 50,
+      "title": "Add the facts list and same-data rules to the app builder skill",
+      "body": "",
+      "mergedAt": "2026-11-25T19:27:26Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/50"
+    },
+    {
+      "number": 49,
+      "title": "Reuse existing patterns",
+      "body": "",
+      "mergedAt": "2026-11-25T03:11:04Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/49"
+    },
+    {
+      "number": 48,
+      "title": "Update the app builder rules for tabs, tables and lists",
+      "body": "Data is always the last tab. Tables have a border on each cell, are grouped with a table for each group, and sort only comparable columns. Lists of choices do not scroll inside the page. A list stays a simple directory.",
+      "mergedAt": "2026-11-25T00:49:56Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/48"
+    },
+    {
+      "number": 47,
+      "title": "Update the app builder rules for lists",
+      "body": "A list stays a simple directory. Choosing measures and comparing places belongs in the compare and reports tool. Adds rules for the results line, the cards and table choice, the buttons above a table, and where the source goes.",
+      "mergedAt": "2026-11-24T23:13:36Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/47"
+    },
+    {
+      "number": 46,
+      "title": "Say copy and download functions belong in the menus",
+      "body": "The app builder skill and its review checklist now say every copy and download function is an item in the standard menu, never a separate button, and that a section gets the same group scoped to it.\n\nMerge after the Marin UI change",
+      "mergedAt": "2026-11-24T16:42:06Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/46"
+    },
+    {
+      "number": 45,
+      "title": "Say a copy function should not hide in a menu",
+      "body": "The app builder skill now says a document people quote has Copy citation and Copy text at the end of each section, not only a menu at the top.\n\nMerge after the Marin UI change",
+      "mergedAt": "2026-11-24T16:34:19Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/45"
+    },
+    {
+      "number": 44,
+      "title": "Point the skills at the glossary rules",
+      "body": "The app builder skill now says a set that defines terms gets one glossary page built from its own data. The app maintainer skill checks for it.\n\nMerge after the Marin UI change",
+      "mergedAt": "2026-11-24T16:15:35Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/44"
+    },
+    {
+      "number": 43,
+      "title": "Point the skills at the document and search rules",
+      "body": "The app builder skill now says how to build a set of documents: one left navigation, previous and next links, a list page of cards, and search that shows a line of text with the matched words marked.\n\nThe app maintainer skill checks for them.\n\nA breadcrumb is now only for pages with nothing else showing where you are, such as the Marin Learn course viewer.\n\nMerge after the Marin UI change",
+      "mergedAt": "2026-11-24T14:10:01Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/43"
+    },
+    {
+      "number": 42,
+      "title": "Add the card, table, chart and results line rules to the app builder skill",
+      "body": "- The skill says how a card, a table, a chart and a search box should look.\n- New apps start from the same rules",
+      "mergedAt": "2026-11-23T15:56:36Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/42"
+    },
+    {
+      "number": 41,
+      "title": "Tell the app builder to make filters combinable unless the choices ex…",
+      "body": "…clude each other",
+      "mergedAt": "2026-11-20T22:27:21Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/41"
+    },
+    {
+      "number": 40,
+      "title": "Tell the app builder to draw a filter column from a file, and only wh…",
+      "body": "…en the app has a list to filter",
+      "mergedAt": "2026-11-20T22:07:54Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/40"
+    },
+    {
+      "number": 39,
+      "title": "Add the A to Z and Stats rules to the app builder skill",
+      "body": "Service areas, departments and agencies run A to Z. Stats shows a summary of the whole only when nothing is filtered.",
+      "mergedAt": "2026-11-13T23:32:08Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/39"
+    },
+    {
+      "number": 38,
+      "title": "Add card, filter, reset and test notice rules to the app builder",
+      "body": "Writes down how cards show tags and amounts, how a choice of one is a dropdown in the filter column, what the reset button does, how the Showing line reads, and when a yellow test notice is shown",
+      "mergedAt": "2026-11-10T19:41:03Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/38"
+    },
+    {
+      "number": 37,
+      "title": "Build from a finished spec when there is one",
+      "body": "The app builder skill now starts from a finished spec when the owner has one. It also notes that the shell now sizes the step arrow.",
+      "mergedAt": "2026-11-03T00:05:15Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/37"
+    },
+    {
+      "number": 36,
+      "title": "Add a skill for writing project specs",
+      "body": "A new skill turns interview notes into a spec and a short brief, then checks them. The app builder skill now explains how to build step flows.",
+      "mergedAt": "2026-11-02T23:40:09Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/36"
+    },
+    {
+      "number": 35,
+      "title": "Tell app builders about Copy link, the Copy menu and the Previous and Next arrows",
+      "body": "The app builder notes now cover Copy link, the Copy menu with its three formats, the standard order of page buttons, and the Previous and Next arrows",
+      "mergedAt": "2026-10-29T21:33:06Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/35"
+    },
+    {
+      "number": 34,
+      "title": "Tell app builders to use the shared copy, download and upload helpers",
+      "body": "The app builder notes now point to the shared helpers and add a review check for them",
+      "mergedAt": "2026-10-28T23:24:37Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/34"
+    },
+    {
+      "number": 33,
+      "title": "Say that a lone action button has a border and the on-this-page list is a box",
+      "body": "The app builder notes now say that a button on its own has a border. They also describe the new on-this-page box and the plain bordered content",
+      "mergedAt": "2026-10-28T21:21:55Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/33"
+    },
+    {
+      "number": 32,
+      "title": "Update the app builder guidance for the filter column",
+      "body": "Search is now the first field in the filter panel, with the reset button beside the panel title. Filters are named with plural nouns and start closed. Builders compare the finished app with Marin Mentions before they finish.\n",
+      "mergedAt": "2026-10-28T00:33:37Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/32"
+    },
+    {
+      "number": 31,
+      "title": "Tell app builders how to make every kind of button",
+      "body": "",
+      "mergedAt": "2026-10-22T18:36:52Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/31"
+    },
+    {
+      "number": 30,
+      "title": "Update the app builder notes for the new buttons",
+      "body": "",
+      "mergedAt": "2026-10-22T00:05:01Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/30"
+    },
+    {
+      "number": 29,
+      "title": "Add two writing rules to the Marin Learn content notes",
+      "body": "",
+      "mergedAt": "2026-10-21T23:37:05Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/29"
+    },
+    {
+      "number": 28,
+      "title": "Update the app builder notes for the new buttons and forms",
+      "body": "",
+      "mergedAt": "2026-10-21T18:51:33Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/28"
+    },
+    {
+      "number": 27,
+      "title": "Point the app skill at the shared filter button",
+      "body": "The app builder skill now tells builders to use the shared button for hiding the filter panel instead of writing their own. The to-do list marks the move to the shared design system as done.",
+      "mergedAt": "2026-10-20T00:04:07Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/27"
+    },
+    {
+      "number": 26,
+      "title": "Update the app skills for the filter button",
+      "body": "The app builder skill now describes the button that hides the filter panel, including its icons, its name, and what to check. The to-do list tracks moving it into the shared design system.",
+      "mergedAt": "2026-10-19T23:21:15Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/26"
+    },
+    {
+      "number": 25,
+      "title": "Update the map and app skills",
+      "body": "The map skill now describes the Get directions button under the address and the Locations dropdown. The app builder skill describes the current calendar and the icon buttons on each card.\n\nThe app maintainer skill has a checklist for apps that collect news and feeds. The quality assurance skill has tips for testing an app in a browser.",
+      "mergedAt": "2026-10-19T21:55:08Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/25"
+    },
+    {
+      "number": 24,
+      "title": "Add clusters and the full window view to the map skills",
+      "body": "The map skill now explains how to group nearby pins into clusters and how to build the full window view. It lists what to check for each, including keyboard use, where focus lands, and testing.\n\nThe accessibility review skill has matching checks for clusters and the full window.",
+      "mergedAt": "2026-10-19T20:14:51Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/24"
+    },
+    {
+      "number": 23,
+      "title": "Add a skill for building and reviewing maps",
+      "body": "There is a new skill for adding a map of places to a Marin app and for reviewing one. It lists the build steps, the checks to run, and the common problems to look for.\n\nThe accessibility review skill has a new part for maps. The app builder, security review, app maintainer, and data visualization skills now point to the map guidance, and the app builder explains how to build an app from a JSON data file.",
+      "mergedAt": "2026-10-19T19:07:28Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/23"
+    },
+    {
+      "number": 22,
+      "title": "Add a skill for Marin Learn content",
+      "body": "The skill helps write, build, and check notes, decks, and quizzes. It points to the written standards instead of copying them.",
+      "mergedAt": "2026-10-15T22:36:22Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/22"
+    },
+    {
+      "number": 21,
+      "title": "Add simple rules for long pages with sections",
+      "body": "Long pages get an On this page list, sections can sit in boxes, and a group of supporting cards can use a quieter card.",
+      "mergedAt": "2026-10-15T22:31:38Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/21"
+    },
+    {
+      "number": 20,
+      "title": "Add simple rules for links, cards, and back links",
+      "body": "Apps should not use the word view in button or link text. A card with one place to go should make its title the link. Show the way back as a trail of links, not a back button.",
+      "mergedAt": "2026-10-14T22:39:05Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/20"
+    },
+    {
+      "number": 19,
+      "title": "Write down the loading message rule and the lessons from Reports",
+      "body": "The app builder notes now say every loading message reads \"Loading\" followed by the app's name.\n\nThey also gain a section on apps that make reports: keep the report as data and make it in one place, copy it so Word keeps the tables and links, work out days in Pacific time, treat opened files as untrusted, and keep drafts safe.",
+      "mergedAt": "2026-10-13T23:09:05Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/19"
+    },
+    {
+      "number": 18,
+      "title": "Bring the app builder notes up to date with what shipped",
+      "body": "The app builder notes now cover the calendar, the detail window, tables for screen readers that are always filled in, larger checkboxes, and the Feedback button that hides near the footer.",
+      "mergedAt": "2026-10-13T18:13:04Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/18"
+    }
+  ]
+}

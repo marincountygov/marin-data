@@ -1,0 +1,664 @@
+{
+  "repo": "marin-app-template",
+  "generatedAt": "2026-12-14T23:38:32.576Z",
+  "updates": [
+    {
+      "number": 95,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Uses the newest shared page code.\n- Reads the weekly Tech and Accessibility data from its new home.",
+      "mergedAt": "2026-12-14T23:03:55Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/95"
+    },
+    {
+      "number": 94,
+      "title": "Use the latest shared design",
+      "body": "## Updates\n\n- Tabs keep the same size when you pick one.\n- Captions and file names are easier to read in dark mode.\n- Long file paths and button names wrap on small screens, so pages no longer scroll sideways",
+      "mergedAt": "2026-12-12T00:33:56Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/94"
+    },
+    {
+      "number": 93,
+      "title": "Check pages and outside code before each update",
+      "body": "## Updates\n\n- New apps are scanned for accessibility problems, in light and dark, before each change goes live.\n- New apps use outside code only after it is approved",
+      "mergedAt": "2026-12-11T19:07:16Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/93"
+    },
+    {
+      "number": 92,
+      "title": "Start new apps with plain-language updates",
+      "body": "## Updates\n\n- New apps list merged changes on their Updates page, 10 at a time.\n- Each change has a short list of what changed for readers.\n- A check flags titles and lists that are hard to read",
+      "mergedAt": "2026-12-10T19:33:43Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/92"
+    },
+    {
+      "number": 91,
+      "title": "Start new apps with their description in marin.yml and the descriptio…",
+      "body": "…n check\n\n## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-10T00:17:16Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/91"
+    },
+    {
+      "number": 90,
+      "title": "Start new apps on the shared results line",
+      "body": "New apps get the latest app shell, which draws the line above a list of results. The guide shows where to put it, and the check now lists any results line an app writes itself.\n\n## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-09T20:44:12Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/90"
+    },
+    {
+      "number": 89,
+      "title": "New apps start on App Shell 3.5.0, where Copy and Download offer the …",
+      "body": "…same formats everywhere.\n\n## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-09T19:29:16Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/89"
+    },
+    {
+      "number": 88,
+      "title": "Start new apps on the shell with the app's footer links first and one…",
+      "body": "… MarinOS link below\n\n## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-09T18:46:18Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/88"
+    },
+    {
+      "number": 87,
+      "title": "Start new apps on the newest shared shell",
+      "body": "New apps start with the newest shared shell.\n\n## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-09T17:24:18Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/87"
+    },
+    {
+      "number": 86,
+      "title": "Card accessibility",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-09T01:31:30Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/86"
+    },
+    {
+      "number": 85,
+      "title": "Shared cards",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-09T00:51:22Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/85"
+    },
+    {
+      "number": 84,
+      "title": "Point new apps to the shared search",
+      "body": "The guide shows how to add it.\n\n## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-08T20:49:59Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/84"
+    },
+    {
+      "number": 83,
+      "title": "Use the newest shared app shell",
+      "body": "The Reset button is in one place: the filter column, beside its title.\n\n## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-08T19:47:06Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/83"
+    },
+    {
+      "number": 82,
+      "title": "Toolbar buttons only",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-08T18:10:45Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/82"
+    },
+    {
+      "number": 81,
+      "title": "Point to Marin Chat as the steps example",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-08T00:43:28Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/81"
+    },
+    {
+      "number": 80,
+      "title": "Say to draw a long list once when the page loads",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-07T23:12:48Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/80"
+    },
+    {
+      "number": 79,
+      "title": "Use the newest shared app shell",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-07T21:54:40Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/79"
+    },
+    {
+      "number": 78,
+      "title": "Explain where action buttons go on results pages and search home pages",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-07T19:44:09Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/78"
+    },
+    {
+      "number": 77,
+      "title": "Add a private folder for new project documents",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-07T17:54:12Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/77"
+    },
+    {
+      "number": 76,
+      "title": "Update the app shell to 2.23.1",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-05T03:26:45Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/76"
+    },
+    {
+      "number": 75,
+      "title": "Move the starter to App Shell 2.22.0",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-04T22:50:29Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/75"
+    },
+    {
+      "number": 74,
+      "title": "Update the starter to App Shell 2.21.2",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-04T22:15:26Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/74"
+    },
+    {
+      "number": 73,
+      "title": "Update the starter to the shell with shared action buttons, and check…",
+      "body": "… them\n\n## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-04T21:42:45Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/73"
+    },
+    {
+      "number": 72,
+      "title": "Update the starter to the shell that shows what each link does, and c…",
+      "body": "…heck its links\n\n## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-04T01:28:41Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/72"
+    },
+    {
+      "number": 71,
+      "title": "Run browser checks in the Playwright container",
+      "body": "The browser checks now run in a ready-made image that already has the browser and everything it needs. They no longer wait on a slow download, and a stuck check stops after 20 minutes.",
+      "mergedAt": "2026-12-03T23:34:48Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/71"
+    },
+    {
+      "number": 70,
+      "title": "Explain steps that wait for a file, and update the shared app shell",
+      "body": "The guide now shows how an app marks its own steps done and writes a short message, with a link back, for a step that needs a file.\n\n## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-03T17:26:40Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/70"
+    },
+    {
+      "number": 69,
+      "title": "Update the shared app shell",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-03T16:10:12Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/69"
+    },
+    {
+      "number": 68,
+      "title": "Home cards",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-03T01:46:35Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/68"
+    },
+    {
+      "number": 67,
+      "title": "Update the MarinOS shell and check the shared header",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-02T22:20:19Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/67"
+    },
+    {
+      "number": 66,
+      "title": "Update the browser tests for the new footer layout",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-02T20:44:29Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/66"
+    },
+    {
+      "number": 65,
+      "title": "Show the feedback form and app address settings in the starter",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-02T20:32:35Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/65"
+    },
+    {
+      "number": 64,
+      "title": "Update the shared shell and check every page for the shared footer",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-02T20:02:17Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/64"
+    },
+    {
+      "number": 63,
+      "title": "Use the new footer in the starter and drop the old feedback tag",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-02T19:09:16Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/63"
+    },
+    {
+      "number": 62,
+      "title": "Update to the latest shared shell",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-02T02:54:06Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/62"
+    },
+    {
+      "number": 61,
+      "title": "Describe putting the first items of large data in the page",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-01T22:05:39Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/61"
+    },
+    {
+      "number": 60,
+      "title": "Add rules for large data and loading libraries when used",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-01T21:47:10Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/60"
+    },
+    {
+      "number": 59,
+      "title": "Add rules for long lists and slow data",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-01T19:43:34Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/59"
+    },
+    {
+      "number": 58,
+      "title": "Stop the page jumping when data loads",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-01T17:56:51Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/58"
+    },
+    {
+      "number": 57,
+      "title": "Update to the latest shared shell",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-01T17:34:21Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/57"
+    },
+    {
+      "number": 56,
+      "title": "Start new apps with the latest shell and a page markup check",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-12-01T17:07:11Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/56"
+    },
+    {
+      "number": 55,
+      "title": "Show new apps how to lay out a home page",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-11-26T03:00:06Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/55"
+    },
+    {
+      "number": 54,
+      "title": "Update the shared page frame to the newest release",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-11-26T02:44:30Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/54"
+    },
+    {
+      "number": 53,
+      "title": "Cards shared",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-11-25T22:55:56Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/53"
+    },
+    {
+      "number": 52,
+      "title": "Cards",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-11-25T22:34:45Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/52"
+    },
+    {
+      "number": 51,
+      "title": "Update to the newest MarinOS shell",
+      "body": "The header no longer lists About and Updates, because they are in the footer of every app. An app with no tabs of its own has no Menu button. The MarinOS menu opens as a wide panel on large screens. There is more room below the page content. The app's check now looks for headings that set their own size.\n\n## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-11-25T22:17:56Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/51"
+    },
+    {
+      "number": 50,
+      "title": "Steps layout",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-11-25T20:49:24Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/50"
+    },
+    {
+      "number": 49,
+      "title": "Point new apps at the menu rule for copy and download",
+      "body": "The development guide now says the actions at the end of a section are the standard Copy link and Copy menu scoped to it, and that every copy and download function is a menu item.\n\nThe starter itself does not change.\n\nMerge after the Marin UI change",
+      "mergedAt": "2026-11-24T16:42:13Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/49"
+    },
+    {
+      "number": 48,
+      "title": "Point new apps at the section copy buttons",
+      "body": "The development guide now says a document people quote has Copy citation and Copy text at the end of each numbered section.\n\nThe starter itself does not change.\n\nMerge after the Marin UI change",
+      "mergedAt": "2026-11-24T16:34:27Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/48"
+    },
+    {
+      "number": 47,
+      "title": "Point new apps at the glossary rules",
+      "body": "The development guide now says a set of documents that defines terms has one glossary page for the set, built from its own data.\n\nThe starter itself does not change.\n\nMerge after the Marin UI change",
+      "mergedAt": "2026-11-24T16:15:42Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/47"
+    },
+    {
+      "number": 46,
+      "title": "Point new apps at the document and search rules",
+      "body": "The development guide has a new section for apps with guides, regulations or procedures, or with search that reads text. It points to the rules and to Marin Docs as the example.\n\nThe starter itself does not change.\n\nMerge after the Marin UI change",
+      "mergedAt": "2026-11-24T14:10:10Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/46"
+    },
+    {
+      "number": 45,
+      "title": "Tell new apps to make filters combinable unless the choices exclude e…",
+      "body": "…ach other\n\n## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-11-20T22:27:56Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/45"
+    },
+    {
+      "number": 44,
+      "title": "Update the starter's shell and explain how an app adds a filter colum…",
+      "body": "…n when it needs one\n\n## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-11-20T22:09:00Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/44"
+    },
+    {
+      "number": 43,
+      "title": "Update the app shell",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-11-11T00:41:18Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/43"
+    },
+    {
+      "number": 42,
+      "title": "Start new apps on the new shell",
+      "body": "New apps now get Marin blue main buttons and a sized arrow on step buttons.",
+      "mergedAt": "2026-11-03T00:05:11Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/42"
+    },
+    {
+      "number": 41,
+      "title": "Match upper case script tags in the test page filter",
+      "body": "The test page filter now removes script tags written in any letter case. This only changes a test helper",
+      "mergedAt": "2026-10-30T02:19:47Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/41"
+    },
+    {
+      "number": 40,
+      "title": "Update to the latest shared app shell",
+      "body": "This app now uses the newest shared app shell, so Copy and Download menus work the same way everywhere",
+      "mergedAt": "2026-10-29T23:55:12Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/40"
+    },
+    {
+      "number": 39,
+      "title": "Update the shared page frame to the latest version",
+      "body": "This brings in the newest shared page frame. Nothing changes on screen",
+      "mergedAt": "2026-10-29T00:35:05Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/39"
+    },
+    {
+      "number": 38,
+      "title": "Update the shared page frame to the latest version",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-10-28T23:33:22Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/38"
+    },
+    {
+      "number": 37,
+      "title": "Update the shared page frame to the latest version",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-10-28T21:39:21Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/37"
+    },
+    {
+      "number": 36,
+      "title": "Run the button check that comes with the shell",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-10-22T22:43:26Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/36"
+    },
+    {
+      "number": 35,
+      "title": "Update the shared page frame to the latest version",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-10-22T21:48:38Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/35"
+    },
+    {
+      "number": 34,
+      "title": "Start new apps with the new buttons and check them",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-10-22T21:10:36Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/34"
+    },
+    {
+      "number": 33,
+      "title": "Update the shared page frame to the latest version",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-10-22T00:26:59Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/33"
+    },
+    {
+      "number": 32,
+      "title": "Update the shared page frame to the latest version",
+      "body": "## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-10-21T19:39:22Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/32"
+    },
+    {
+      "number": 31,
+      "title": "Start new apps with app-named loading messages",
+      "body": "New apps start with the newest shared page frame. While the sections load, they say \"Loading\" followed by the app's name, and the notes explain how an app can use the same wording for its own loading text.\n\n## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-10-13T23:08:37Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/31"
+    },
+    {
+      "number": 30,
+      "title": "Start new apps with the newest shared page frame",
+      "body": "New apps start with the newest shared page frame, which takes its look straight from the latest design system. Nothing looks different.\n\n## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-10-13T22:40:34Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/30"
+    },
+    {
+      "number": 29,
+      "title": "Start new apps with the MarinOS bar matching the footer",
+      "body": "New apps start with the newest shared page frame. The MarinOS bar at the top has the same background and text colors as the footer, in light and dark mode, instead of solid black.\n\n## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-10-13T22:15:25Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/29"
+    },
+    {
+      "number": 28,
+      "title": "Start new apps with the newest shared page frame",
+      "body": "New apps start with the newest shared page frame. The Security section links security.txt once, and the Accessibility section links the accessibility standard once.\n\n## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-10-13T18:12:47Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/28"
+    },
+    {
+      "number": 27,
+      "title": "Start new apps with the latest shared page frame",
+      "body": "New apps start with the latest shared page frame. The Feedback button hides when the footer is on screen, so it never covers footer links. The starter notes match the page frame.\n\n## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-10-13T18:00:44Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/27"
+    },
+    {
+      "number": 26,
+      "title": "Give new apps darker form field edges",
+      "body": "New apps start with the latest shared page frame. Text boxes, date boxes, drop-down lists, checkboxes, and radio buttons have a darker edge in light and dark mode.\n\nThe starter notes now match the page frame.\n\n## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-10-13T17:12:53Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/26"
+    },
+    {
+      "number": 25,
+      "title": "Let new apps load their accessibility score and technology details",
+      "body": "New apps can now load the accessibility score and the technology details shown in their own Accessibility and Tech sections.\n\nThe browser test now matches the current App Shell, so it passes again. The notes explain that these two sections cannot load while an app runs on your own computer, and that this is expected.\n\n## Summary\n\nDescribe the change.\n\n## Marin App Shell and design\n\n- [ ] Uses the pinned shell components and existing design patterns.\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\n- [ ] Keyboard interaction tested.\n- [ ] Responsive behavior tested.\n\n## Content and accessibility\n\n- [ ] Content reviewed for plain language.\n- [ ] Accessibility checks completed.\n\n## Validation and documentation\n\n- [ ] `bash scripts/check.sh` passes.\n- [ ] Browser testing completed, or limitations recorded.\n- [ ] App-specific documentation updated.\n\n## Security configuration\n\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\n",
+      "mergedAt": "2026-10-13T00:32:12Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/25"
+    },
+    {
+      "number": 24,
+      "title": "Update the shared page parts so Tech links and license names work",
+      "body": "The app now includes the latest shared page parts. Its Tech page links to the App Shell and Marin UI details and shows full license names.\r\n\r\n## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin App Shell and design\r\n\r\n- [ ] Uses the pinned shell components and existing design patterns.\r\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\r\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Validation and documentation\r\n\r\n- [ ] `bash scripts/check.sh` passes.\r\n- [ ] Browser testing completed, or limitations recorded.\r\n- [ ] App-specific documentation updated.\r\n\r\n## Security configuration\r\n\r\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\r\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\r\n",
+      "mergedAt": "2026-10-08T00:17:43Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/24"
+    },
+    {
+      "number": 23,
+      "title": "Ask new apps to list their outside services",
+      "body": "The starter settings file now explains how to list outside services, so every new app tells us what it uses.\r\n\r\n## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin App Shell and design\r\n\r\n- [ ] Uses the pinned shell components and existing design patterns.\r\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\r\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Validation and documentation\r\n\r\n- [ ] `bash scripts/check.sh` passes.\r\n- [ ] Browser testing completed, or limitations recorded.\r\n- [ ] App-specific documentation updated.\r\n\r\n## Security configuration\r\n\r\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\r\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\r\n",
+      "mergedAt": "2026-10-07T22:45:15Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/23"
+    },
+    {
+      "number": 22,
+      "title": "Add the Tech page to new apps and check that icons are in place",
+      "body": "New apps get the Tech page automatically. The template check now makes sure the shared icons are present and unchanged, and no longer treats them as old files.\r\n\r\n## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin App Shell and design\r\n\r\n- [ ] Uses the pinned shell components and existing design patterns.\r\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\r\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Validation and documentation\r\n\r\n- [ ] `bash scripts/check.sh` passes.\r\n- [ ] Browser testing completed, or limitations recorded.\r\n- [ ] App-specific documentation updated.\r\n\r\n## Security configuration\r\n\r\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\r\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\r\n",
+      "mergedAt": "2026-10-07T21:43:25Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/22"
+    },
+    {
+      "number": 21,
+      "title": "Show who each app is for in the Security section",
+      "body": "The Security section now says who the app is for, such as County staff. It gets this from the app's own settings file, so it always matches the app.\r\n\r\n## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin App Shell and design\r\n\r\n- [ ] Uses the pinned shell components and existing design patterns.\r\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\r\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Validation and documentation\r\n\r\n- [ ] `bash scripts/check.sh` passes.\r\n- [ ] Browser testing completed, or limitations recorded.\r\n- [ ] App-specific documentation updated.\r\n\r\n## Security configuration\r\n\r\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\r\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\r\n",
+      "mergedAt": "2026-10-06T20:47:51Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/21"
+    },
+    {
+      "number": 20,
+      "title": "Update to Marin App Shell 1.1.2",
+      "body": "Picks up a fix in the shared app menu, where two other apps' names were wrong (MarinMagic/MarinDocs instead of Marin Magic/Marin Docs). No change to the template's own behavior.\r\n\r\n## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin App Shell and design\r\n\r\n- [ ] Uses the pinned shell components and existing design patterns.\r\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\r\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Validation and documentation\r\n\r\n- [ ] `bash scripts/check.sh` passes.\r\n- [ ] Browser testing completed, or limitations recorded.\r\n- [ ] App-specific documentation updated.\r\n\r\n## Security configuration\r\n\r\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\r\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\r\n",
+      "mergedAt": "2026-10-03T00:40:00Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/20"
+    },
+    {
+      "number": 19,
+      "title": "Default new apps to Alpha status",
+      "body": "A new app's status now starts as Alpha instead of the old 'prototype' value, matching the Alpha, Beta, Live scale used across MarinOS.\r\n\r\n## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin App Shell and design\r\n\r\n- [ ] Uses the pinned shell components and existing design patterns.\r\n- [ ] Vendored shell files are unmodified and match `platform.shell`.\r\n- [ ] No copied shell markup or unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Validation and documentation\r\n\r\n- [ ] `bash scripts/check.sh` passes.\r\n- [ ] Browser testing completed, or limitations recorded.\r\n- [ ] App-specific documentation updated.\r\n\r\n## Security configuration\r\n\r\n- [ ] CSP/referrer meta tags match `security.json` and precede resource loading.\r\n- [ ] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\r\n",
+      "mergedAt": "2026-10-02T21:47:20Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/19"
+    },
+    {
+      "number": 18,
+      "title": "Update Marin App Shell to 1.1.1",
+      "body": "## Summary\r\n\r\nUpdate `marin-app-template` to Marin App Shell 1.1.1.\r\n\r\nThis maintenance release:\r\n\r\n- updates the vendored Marin App Shell from 1.0.1 to 1.1.1;\r\n- updates `marin.yml` to `platform.shell: 1.1.1`;\r\n- synchronizes the shell-managed local font and Lucide icon assets using the App Shell installer;\r\n- updates template documentation for the current shell installation and upgrade workflow;\r\n- preserves the existing App Shell component structure, starter placeholders, CSP/referrer-policy metadata, security tooling, and app-specific CSS/JavaScript.\r\n\r\nThe template version is updated to 2.0.1. Existing applications do not automatically inherit this template update and continue to upgrade their pinned Marin App Shell independently.\r\n\r\n## Marin App Shell and design\r\n\r\n- [x] Uses the pinned shell components and existing design patterns.\r\n- [x] Vendored shell files are unmodified and match `platform.shell`.\r\n- [x] No copied shell markup or unnecessary new UI patterns introduced.\r\n- [x] Keyboard interaction tested.\r\n- [x] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [x] Content reviewed for plain language.\r\n- [x] Accessibility checks completed.\r\n\r\n## Validation and documentation\r\n\r\n- [x] `bash scripts/check.sh` passes.\r\n- [x] Browser testing completed, or limitations recorded.\r\n- [x] App-specific documentation updated.\r\n\r\n## Security configuration\r\n\r\n- [x] CSP/referrer meta tags match `security.json` and precede resource loading.\r\n- [x] New network destinations or CSP allowances have been reviewed; no unsupported meta-delivered controls are claimed.\r\n",
+      "mergedAt": "2026-10-02T18:53:29Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/18"
+    },
+    {
+      "number": 17,
+      "title": "Pull in the latest shared style update",
+      "body": "Brings in two fixes from the shared MarinOS style: the black top bar now lines up with the page content on pages that use the plain breadcrumb-style header, and the app footer keeps its one-line layout instead of falling back to stacked, bold text.\r\n\r\n## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin UI and design\r\n\r\n- [ ] Uses existing marin-ui components and patterns where available.\r\n- [ ] No unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Documentation\r\n\r\n- [ ] App-specific documentation updated.\r\n",
+      "mergedAt": "2026-09-30T22:31:29Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/17"
+    },
+    {
+      "number": 16,
+      "title": "Add local app navigation to footer.",
+      "body": "## Summary\r\n\r\nAdds standardized local app navigation to the MarinOS footer.\r\n\r\nThe footer now includes the local app name plus links to About, Security, Accessibility, and Updates. These links use the existing anchor-based sections within index.html.\r\n\r\nThe top navigation retains About and Updates, while Start has been removed from the navigation. The app name in the footer is plain text rather than a link, and local footer navigation uses regular font weight.\r\n\r\nThis change also updates the shared footer styles in shared/app-brand.css and related template documentation/version metadata.\r\n\r\n## Marin UI and design\r\n\r\n- [X] Uses existing marin-ui components and patterns where available.\r\n- [X] No unnecessary new UI patterns introduced.\r\n- [X] Keyboard interaction tested.\r\n- [X] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [X] Content reviewed for plain language.\r\n- [X] Accessibility checks completed.\r\n\r\n## Documentation\r\n\r\n- [X] App-specific documentation updated.\r\n",
+      "mergedAt": "2026-09-28T17:52:35Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/16"
+    },
+    {
+      "number": 15,
+      "title": "Make new apps publish their security files",
+      "body": "New apps now share their security contact file on the live site, and the links to it on the Security page work.\r\n\r\n## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin UI and design\r\n\r\n- [ ] Uses existing marin-ui components and patterns where available.\r\n- [ ] No unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Documentation\r\n\r\n- [ ] App-specific documentation updated.\r\n",
+      "mergedAt": "2026-09-26T01:58:23Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/15"
+    },
+    {
+      "number": 14,
+      "title": "Add security setup to the new-app starter kit",
+      "body": "New apps built from this starter kit now come with a Security page, security settings, and a way to report a security issue, so every new app starts out secure.\r\n\r\n## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin UI and design\r\n\r\n- [ ] Uses existing marin-ui components and patterns where available.\r\n- [ ] No unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Documentation\r\n\r\n- [ ] App-specific documentation updated.\r\n",
+      "mergedAt": "2026-09-26T00:58:06Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/14"
+    },
+    {
+      "number": 13,
+      "title": "Sync marin-ui 1.16.2",
+      "body": "Nav-dropdown catalog cache now revalidates in the background instead of skipping the network for up to 6 hours.\r\n\r\n## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin UI and design\r\n\r\n- [ ] Uses existing marin-ui components and patterns where available.\r\n- [ ] No unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Documentation\r\n\r\n- [ ] App-specific documentation updated.\r\n",
+      "mergedAt": "2026-09-19T02:38:31Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/13"
+    },
+    {
+      "number": 12,
+      "title": "Sync marin-ui 1.16.1",
+      "body": "Body text now actually renders in Open Sans instead of silently falling back to the browser default font.\r\n\r\n## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin UI and design\r\n\r\n- [ ] Uses existing marin-ui components and patterns where available.\r\n- [ ] No unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Documentation\r\n\r\n- [ ] App-specific documentation updated.\r\n",
+      "mergedAt": "2026-09-19T02:17:50Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/12"
+    },
+    {
+      "number": 11,
+      "title": "Replace hand drawn marinos logo",
+      "body": "## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin UI and design\r\n\r\n- [ ] Uses existing marin-ui components and patterns where available.\r\n- [ ] No unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Documentation\r\n\r\n- [ ] App-specific documentation updated.\r\n",
+      "mergedAt": "2026-09-19T01:53:12Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/11"
+    },
+    {
+      "number": 10,
+      "title": "Finish Open Sans wiring, add vendored Lucide icons",
+      "body": "Adds the missing @font-face/--app-font-body token for the Open Sans file already vendored by a previous commit, and vendors the Lucide icon set (marin-ui 1.16.0) so new apps scaffolded from this template get both by default.\r\n\r\n## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin UI and design\r\n\r\n- [ ] Uses existing marin-ui components and patterns where available.\r\n- [ ] No unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Documentation\r\n\r\n- [ ] App-specific documentation updated.\r\n",
+      "mergedAt": "2026-09-18T20:07:14Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/10"
+    },
+    {
+      "number": 9,
+      "title": "Sync marin-ui bundle 1.15.0 (sticky nav, alignment, contrast, feedbac…",
+      "body": "…k weight)\r\n\r\n## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin UI and design\r\n\r\n- [ ] Uses existing marin-ui components and patterns where available.\r\n- [ ] No unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Documentation\r\n\r\n- [ ] App-specific documentation updated.\r\n",
+      "mergedAt": "2026-08-27T23:31:28Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/9"
+    },
+    {
+      "number": 8,
+      "title": "Update MarinOS banner fallback link for marin-waymaker rename",
+      "body": "## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin UI and design\r\n\r\n- [ ] Uses existing marin-ui components and patterns where available.\r\n- [ ] No unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Documentation\r\n\r\n- [ ] App-specific documentation updated.\r\n",
+      "mergedAt": "2026-08-21T19:24:55Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/8"
+    },
+    {
+      "number": 7,
+      "title": "Sync marin-ui bundle 1.14.0 (doc-updated convention docs)",
+      "body": "## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin UI and design\r\n\r\n- [ ] Uses existing marin-ui components and patterns where available.\r\n- [ ] No unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Documentation\r\n\r\n- [ ] App-specific documentation updated.\r\n",
+      "mergedAt": "2026-08-19T00:23:23Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/7"
+    },
+    {
+      "number": 6,
+      "title": "Sync marin-ui bundle 1.13.0 (inspector panel pattern)",
+      "body": "## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin UI and design\r\n\r\n- [ ] Uses existing marin-ui components and patterns where available.\r\n- [ ] No unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Documentation\r\n\r\n- [ ] App-specific documentation updated.\r\n",
+      "mergedAt": "2026-08-14T21:34:28Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/6"
+    },
+    {
+      "number": 5,
+      "title": "Add marin.yml manifest and AGENTS.md, bump to 1.1.0",
+      "body": "marin.yml follows the same APP_NAME/APP_DESCRIPTION/APP_OWNER/APP_REPO placeholder convention as index.html and README.md. AGENTS.md documents the template repo itself; new apps get their own app-shaped version as part of the build workflow rather than a copy of this one.\r\n\r\n## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin UI and design\r\n\r\n- [ ] Uses existing marin-ui components and patterns where available.\r\n- [ ] No unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Documentation\r\n\r\n- [ ] App-specific documentation updated.\r\n",
+      "mergedAt": "2026-08-14T21:08:19Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/5"
+    },
+    {
+      "number": 4,
+      "title": "Rename Help to About, single-line Updates status",
+      "body": "The starter's About tab replaces Help (label, heading, README). Updates status settles on \"APP_NAME release notes.\" once loaded instead of a separate line, and README/data-updates-repo docs mention the new data-app-name attribute this depends on.\r\n\r\n## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin UI and design\r\n\r\n- [ ] Uses existing marin-ui components and patterns where available.\r\n- [ ] No unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Documentation\r\n\r\n- [ ] App-specific documentation updated.\r\n",
+      "mergedAt": "2026-08-14T19:09:26Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/4"
+    },
+    {
+      "number": 3,
+      "title": "Update URLs for marinos/marindocs/marinmagic/marinwaymaker repo renames",
+      "body": "Update the MarinOS-banner links and vendored app-shell.js bundle to the new marin-os/marin-docs/marin-magic/marin-waymaker URLs. GitHub does not redirect Pages URLs on rename, so the old URLs are already dead.\r\n\r\n## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin UI and design\r\n\r\n- [ ] Uses existing marin-ui components and patterns where available.\r\n- [ ] No unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Documentation\r\n\r\n- [ ] App-specific documentation updated.\r\n",
+      "mergedAt": "2026-08-14T16:33:20Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/3"
+    },
+    {
+      "number": 2,
+      "title": "Sync marin-ui bundle 1.7.2 (dynamic MarinOS banner menu, Docs shell v2)",
+      "body": "## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin UI and design\r\n\r\n- [ ] Uses existing marin-ui components and patterns where available.\r\n- [ ] No unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Documentation\r\n\r\n- [ ] App-specific documentation updated.\r\n",
+      "mergedAt": "2026-08-14T00:09:07Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/2"
+    }
+  ]
+}

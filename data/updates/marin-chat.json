@@ -1,0 +1,265 @@
+{
+  "repo": "marin-chat",
+  "generatedAt": "2026-12-14T23:38:38.044Z",
+  "updates": [
+    {
+      "number": 37,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Uses the newest shared page code.\n- Reads the weekly Tech and Accessibility data from its new home.",
+      "mergedAt": "2026-12-14T23:04:15Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/37"
+    },
+    {
+      "number": 36,
+      "title": "Use the latest shared design",
+      "body": "## Updates\n\n- Tabs keep the same size when you pick one.\n- Captions and file names are easier to read in dark mode.\n- Long file paths and button names wrap on small screens, so pages no longer scroll sideways",
+      "mergedAt": "2026-12-12T00:35:01Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/36"
+    },
+    {
+      "number": 35,
+      "title": "Start the checks after a sync",
+      "body": "## Updates\n- After the sync job pushes its branch, it now starts the checks on that branch.\n- This way a pull request from the sync job can pass its checks and be merged.\n- The checks can also be started by hand.\n\n## Updates\n\n- \n",
+      "mergedAt": "2026-12-11T19:51:42Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/35"
+    },
+    {
+      "number": 34,
+      "title": "Check pages and outside code before each update",
+      "body": "## Updates\n\n- Each change is now checked to make sure the pages work for people with disabilities, in light and dark.\n- Outside code must be approved before it can be used here",
+      "mergedAt": "2026-12-11T19:07:34Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/34"
+    },
+    {
+      "number": 33,
+      "title": "List merged changes on the Updates page",
+      "body": "## Updates\n\n- Updates show each merged change once, with its title linked to it.\n- The page shows 10 at first, and a button adds 10 more, up to 100.\n- New changes get a check that flags hard-to-read titles and lists.\n",
+      "mergedAt": "2026-12-10T19:53:14Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/33"
+    },
+    {
+      "number": 32,
+      "title": "Show the same short description everywhere",
+      "body": "## Updates\n\n- The app shows one short description on every page.\n",
+      "mergedAt": "2026-12-10T00:20:24Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/32"
+    },
+    {
+      "number": 31,
+      "title": "Show the app's links first in the footer",
+      "body": "## Updates\n\n- The footer lists the app's own links first, with one MarinOS link below.\n",
+      "mergedAt": "2026-12-09T18:47:41Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/31"
+    },
+    {
+      "number": 30,
+      "title": "Use the shared cards on the home page",
+      "body": "## Updates\n\n- The home page cards look like the cards in other apps.\n",
+      "mergedAt": "2026-12-09T17:23:05Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/30"
+    },
+    {
+      "number": 29,
+      "title": "Put the Reset button beside the filter title",
+      "body": "## Updates\n\n- The Reset button is in one place, beside the filter title.\n",
+      "mergedAt": "2026-12-08T19:47:35Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/29"
+    },
+    {
+      "number": 28,
+      "title": "Fix the On this page links in the guides",
+      "body": "## Updates\n\n- A link in On this page scrolls to its part and moves focus to its heading.\n",
+      "mergedAt": "2026-12-08T01:05:40Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/28"
+    },
+    {
+      "number": 27,
+      "title": "Use the new Marin Chat name and address",
+      "body": "## Updates\n\n- The app uses the Marin Chat name and its new web address.\n",
+      "mergedAt": "2026-12-08T00:42:47Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/27"
+    },
+    {
+      "number": 26,
+      "title": "Turn Marin Spec into Marin Chat",
+      "body": "## Updates\n\n- The home page shows a card for each guide.\n- Each guide has its own page of steps and prompts.\n",
+      "mergedAt": "2026-12-08T00:33:00Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/26"
+    },
+    {
+      "number": 25,
+      "title": "Put the page buttons in one toolbar",
+      "body": "## Updates\n\n- The page buttons sit in one row with the other tools.\n",
+      "mergedAt": "2026-12-07T21:56:53Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/25"
+    },
+    {
+      "number": 24,
+      "title": "Fix the size of the step buttons",
+      "body": "## Updates\n\n- The Previous and Next buttons are the right size again.\n",
+      "mergedAt": "2026-12-05T03:39:18Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/24"
+    },
+    {
+      "number": 23,
+      "title": "Use the shared button to copy a prompt",
+      "body": "## Updates\n\n- Copy prompt uses the shared Copy button.\n- Every page has the same page buttons.\n",
+      "mergedAt": "2026-12-05T01:53:43Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/23"
+    },
+    {
+      "number": 22,
+      "title": "Show where each link goes",
+      "body": "## Updates\n\n- Links to other sites show an icon and say they open another site.\n",
+      "mergedAt": "2026-12-04T01:46:37Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/22"
+    },
+    {
+      "number": 21,
+      "title": "Make the page checks faster",
+      "body": "## Updates\n\n- Page checks start faster and stop on their own if they get stuck.\n",
+      "mergedAt": "2026-12-03T23:34:30Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/21"
+    },
+    {
+      "number": 20,
+      "title": "Let other apps mark their steps done",
+      "body": "## Updates\n\n- Nothing changes in this app.\n- Other apps can now mark their own steps done.\n",
+      "mergedAt": "2026-12-03T17:19:47Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/20"
+    },
+    {
+      "number": 19,
+      "title": "Say Marin County in the browser tab",
+      "body": "## Updates\n\n- The browser tab title ends in Marin County on the home page.\n",
+      "mergedAt": "2026-12-03T16:28:01Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/19"
+    },
+    {
+      "number": 18,
+      "title": "Say Marin County in the browser tab title",
+      "body": "## Updates\n\n- The browser tab title ends in Marin County.\n",
+      "mergedAt": "2026-12-03T01:48:12Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/18"
+    },
+    {
+      "number": 17,
+      "title": "Use the same header as the other apps",
+      "body": "## Updates\n\n- The header looks the same as in other apps.\n",
+      "mergedAt": "2026-12-02T22:23:54Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/17"
+    },
+    {
+      "number": 16,
+      "title": "Use the same footer as the other apps",
+      "body": "## Updates\n\n- The footer looks the same as in other apps.\n",
+      "mergedAt": "2026-12-02T20:10:54Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/16"
+    },
+    {
+      "number": 15,
+      "title": "Show one feedback link in the footer",
+      "body": "## Updates\n\n- The footer has one feedback link in place of the old floating button.\n",
+      "mergedAt": "2026-12-02T19:15:17Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/15"
+    },
+    {
+      "number": 14,
+      "title": "Find shared settings from any page",
+      "body": "## Updates\n\n- Pages below the home page show the right app status.\n",
+      "mergedAt": "2026-12-02T02:57:09Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/14"
+    },
+    {
+      "number": 13,
+      "title": "Keep pages still while data loads",
+      "body": "## Updates\n\n- Content that loads with data no longer pushes what is on screen.\n",
+      "mergedAt": "2026-12-01T18:14:48Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/13"
+    },
+    {
+      "number": 12,
+      "title": "Stop pages from jumping as they load",
+      "body": "## Updates\n\n- Pages no longer jump as they load.\n",
+      "mergedAt": "2026-12-01T17:41:05Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/12"
+    },
+    {
+      "number": 11,
+      "title": "Keep the page tests steady",
+      "body": "## Updates\n\n- The page tests use a fixed tool version, so they do not break on their own.\n",
+      "mergedAt": "2026-12-01T00:40:26Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/11"
+    },
+    {
+      "number": 10,
+      "title": "Use the same home page layout as the other apps",
+      "body": "## Updates\n\n- The home page looks like the home pages of the other apps.\n",
+      "mergedAt": "2026-11-26T02:51:35Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/10"
+    },
+    {
+      "number": 9,
+      "title": "Get ready for one shared card",
+      "body": "## Updates\n\n- Nothing changes on screen.\n- Cards are ready to share one look across apps.\n",
+      "mergedAt": "2026-11-25T22:57:40Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/9"
+    },
+    {
+      "number": 8,
+      "title": "Use the shared card look",
+      "body": "## Updates\n\n- Cards have the same sizes as in every other app.\n",
+      "mergedAt": "2026-11-25T22:38:19Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/8"
+    },
+    {
+      "number": 7,
+      "title": "Move About and Updates to the footer",
+      "body": "## Updates\n\n- The header no longer lists About and Updates, since they are in the footer.\n",
+      "mergedAt": "2026-11-25T22:21:11Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/7"
+    },
+    {
+      "number": 6,
+      "title": "Show each prompt in full",
+      "body": "## Updates\n\n- Each prompt shows in full on the page, with no scroll box.\n",
+      "mergedAt": "2026-11-25T20:49:17Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/6"
+    },
+    {
+      "number": 5,
+      "title": "Let the side list scroll on its own",
+      "body": "## Updates\n\n- A long steps list scrolls by itself, with its title kept at the top.\n",
+      "mergedAt": "2026-11-18T01:21:24Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/5"
+    },
+    {
+      "number": 4,
+      "title": "Keep the page checks up to date",
+      "body": "## Updates\n\n- The page checks run on newer tools, with no warnings.\n",
+      "mergedAt": "2026-11-16T23:28:36Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/4"
+    },
+    {
+      "number": 3,
+      "title": "Use the newest shared design",
+      "body": "## Updates\n\n- The app uses the newest shared design.\n",
+      "mergedAt": "2026-11-11T00:42:24Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/3"
+    },
+    {
+      "number": 2,
+      "title": "Make the main buttons Marin blue",
+      "body": "## Updates\n\n- Main buttons now use Marin blue.\n",
+      "mergedAt": "2026-11-03T00:03:33Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/2"
+    },
+    {
+      "number": 1,
+      "title": "Add Marin Spec",
+      "body": "## Updates\n\n- Marin Spec guides staff from interview notes to a finished project plan.\n- It has prompts and templates for each step.\n",
+      "mergedAt": "2026-11-02T23:40:12Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/1"
+    }
+  ]
+}

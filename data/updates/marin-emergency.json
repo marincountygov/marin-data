@@ -1,0 +1,118 @@
+{
+  "repo": "marin-emergency",
+  "generatedAt": "2026-12-14T23:38:45.171Z",
+  "updates": [
+    {
+      "number": 17,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Uses the newest shared page code.\n- Reads the weekly Tech and Accessibility data from its new home.",
+      "mergedAt": "2026-12-14T23:04:40Z",
+      "url": "https://github.com/marincountygov/marin-emergency/pull/17"
+    },
+    {
+      "number": 16,
+      "title": "Finish the build plan",
+      "body": "## Updates\n\n- The app was checked in Safari, at large text sizes, with high contrast and with screen readers, and it passed.\n- It was also tested on County phones and tablets.\n- The build plan is done, so it was removed.",
+      "mergedAt": "2026-12-14T21:14:00Z",
+      "url": "https://github.com/marincountygov/marin-emergency/pull/16"
+    },
+    {
+      "number": 15,
+      "title": "Use the latest shared design",
+      "body": "## Updates\n\n- Tabs keep the same size when you pick one.\n- Captions and file names are easier to read in dark mode.\n- Long file paths and button names wrap on small screens, so pages no longer scroll sideways",
+      "mergedAt": "2026-12-12T00:38:12Z",
+      "url": "https://github.com/marincountygov/marin-emergency/pull/15"
+    },
+    {
+      "number": 14,
+      "title": "Check pages and outside code before each update",
+      "body": "## Updates\n\n- Each change is now checked to make sure the pages work for people with disabilities, in light and dark.\n- Outside code must be approved before it can be used here",
+      "mergedAt": "2026-12-11T19:11:25Z",
+      "url": "https://github.com/marincountygov/marin-emergency/pull/14"
+    },
+    {
+      "number": 13,
+      "title": "List merged changes on the Updates page",
+      "body": "## Updates\n\n- Updates show each merged change once, with its title linked to it.\n- The page shows 10 at first, and a button adds 10 more, up to 100.\n- New changes get a check that flags hard-to-read titles and lists.\n",
+      "mergedAt": "2026-12-10T20:01:00Z",
+      "url": "https://github.com/marincountygov/marin-emergency/pull/13"
+    },
+    {
+      "number": 12,
+      "title": "Show the same short description everywhere",
+      "body": "## Updates\n\n- The app shows one short description on every page.\n",
+      "mergedAt": "2026-12-10T00:20:49Z",
+      "url": "https://github.com/marincountygov/marin-emergency/pull/12"
+    },
+    {
+      "number": 11,
+      "title": "Show the same results line above the vendors",
+      "body": "## Updates\n\n- The line above the list shows when it was last updated, the count and the categories you picked.\n",
+      "mergedAt": "2026-12-09T20:45:19Z",
+      "url": "https://github.com/marincountygov/marin-emergency/pull/11"
+    },
+    {
+      "number": 10,
+      "title": "Show the app's links first in the footer",
+      "body": "## Updates\n\n- The footer lists the app's own links first, with one MarinOS link below.\n",
+      "mergedAt": "2026-12-09T18:47:23Z",
+      "url": "https://github.com/marincountygov/marin-emergency/pull/10"
+    },
+    {
+      "number": 9,
+      "title": "Fit pages on small screens with large text",
+      "body": "## Updates\n\n- Pages fit narrow screens with large text.\n- Going back returns you to the card you opened.\n",
+      "mergedAt": "2026-12-09T17:23:31Z",
+      "url": "https://github.com/marincountygov/marin-emergency/pull/9"
+    },
+    {
+      "number": 8,
+      "title": "Use the shared cards and pages for vendors",
+      "body": "## Updates\n\n- Vendor cards and pages look and work like the ones in other apps.\n- Vendor pages have a new address.\n",
+      "mergedAt": "2026-12-09T02:47:34Z",
+      "url": "https://github.com/marincountygov/marin-emergency/pull/8"
+    },
+    {
+      "number": 7,
+      "title": "Put the Reset button beside the filter title",
+      "body": "## Updates\n\n- The Reset button is in one place: the filter column, beside its title.\n",
+      "mergedAt": "2026-12-08T19:47:55Z",
+      "url": "https://github.com/marincountygov/marin-emergency/pull/7"
+    },
+    {
+      "number": 6,
+      "title": "Put the page buttons in one toolbar",
+      "body": "## Updates\n\n- The page buttons sit in one row above the vendors.\n",
+      "mergedAt": "2026-12-07T22:03:39Z",
+      "url": "https://github.com/marincountygov/marin-emergency/pull/6"
+    },
+    {
+      "number": 4,
+      "title": "Use the saved files right away on a slow connection",
+      "body": "## Updates\n\n- On a slow connection, the app shows its saved copy right away.\n",
+      "mergedAt": "2026-12-07T21:13:03Z",
+      "url": "https://github.com/marincountygov/marin-emergency/pull/4"
+    },
+    {
+      "number": 3,
+      "title": "Test the app on a slow connection",
+      "body": "## Updates\n\n- Tests check that the app works offline and on a slow connection.\n",
+      "mergedAt": "2026-12-07T20:11:56Z",
+      "url": "https://github.com/marincountygov/marin-emergency/pull/3"
+    },
+    {
+      "number": 2,
+      "title": "Add a home page with a Vendors card",
+      "body": "## Updates\n\n- The home page has a Vendors card.\n- The guides describe this app.\n",
+      "mergedAt": "2026-12-07T19:46:21Z",
+      "url": "https://github.com/marincountygov/marin-emergency/pull/2"
+    },
+    {
+      "number": 1,
+      "title": "Add a demo vendor lookup",
+      "body": "## Updates\n\n- Look up vendors in a demo with made-up data.\n- It has a password screen and works offline.\n",
+      "mergedAt": "2026-12-07T19:30:50Z",
+      "url": "https://github.com/marincountygov/marin-emergency/pull/1"
+    }
+  ]
+}

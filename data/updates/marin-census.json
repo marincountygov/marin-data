@@ -1,0 +1,321 @@
+{
+  "repo": "marin-census",
+  "generatedAt": "2026-12-14T23:38:36.661Z",
+  "updates": [
+    {
+      "number": 45,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Uses the newest shared page code.\n- Reads the weekly Tech and Accessibility data from its new home.",
+      "mergedAt": "2026-12-14T23:04:08Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/45"
+    },
+    {
+      "number": 44,
+      "title": "Use the latest shared design",
+      "body": "## Updates\n\n- Tabs keep the same size when you pick one.\n- Captions and file names are easier to read in dark mode.\n- Long file paths and button names wrap on small screens, so pages no longer scroll sideways",
+      "mergedAt": "2026-12-12T00:34:20Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/44"
+    },
+    {
+      "number": 43,
+      "title": "Check pages and outside code before each update",
+      "body": "## Updates\n\n- Each change is now checked to make sure the pages work for people with disabilities, in light and dark.\n- Outside code must be approved before it can be used here",
+      "mergedAt": "2026-12-11T19:07:28Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/43"
+    },
+    {
+      "number": 42,
+      "title": "List merged changes on the Updates page",
+      "body": "## Updates\n\n- Updates show each merged change once, with its title linked to it.\n- The page shows 10 at first, and a button adds 10 more, up to 100.\n- New changes get a check that flags hard-to-read titles and lists.\n",
+      "mergedAt": "2026-12-10T19:53:10Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/42"
+    },
+    {
+      "number": 41,
+      "title": "Show the same short description everywhere",
+      "body": "## Updates\n\n- The app shows one short description on every page.\n",
+      "mergedAt": "2026-12-10T00:20:34Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/41"
+    },
+    {
+      "number": 40,
+      "title": "Show the same results line above the places",
+      "body": "## Updates\n\n- The line above the list says results and names the area types you picked.\n",
+      "mergedAt": "2026-12-09T20:45:15Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/40"
+    },
+    {
+      "number": 39,
+      "title": "Copy and download chart data in reports",
+      "body": "## Updates\n\n- Report charts copy and download their data as a table, a list or plain text.\n",
+      "mergedAt": "2026-12-09T19:28:32Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/39"
+    },
+    {
+      "number": 38,
+      "title": "Show the app's links first in the footer",
+      "body": "## Updates\n\n- The footer lists the app's own links first, with one MarinOS link below.\n",
+      "mergedAt": "2026-12-09T18:48:42Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/38"
+    },
+    {
+      "number": 37,
+      "title": "Fit pages on small screens with large text",
+      "body": "## Updates\n\n- Pages fit narrow screens with large text.\n- Going back returns you to the card you opened.\n",
+      "mergedAt": "2026-12-09T17:23:23Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/37"
+    },
+    {
+      "number": 36,
+      "title": "Give every tab one main heading",
+      "body": "## Updates\n\n- Every tab has one main heading.\n- The MarinOS banner fits narrow screens with large text.\n",
+      "mergedAt": "2026-12-09T02:05:38Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/36"
+    },
+    {
+      "number": 35,
+      "title": "Compare places side by side",
+      "body": "## Updates\n\n- Each place card has Compare and Share buttons.\n- Pick up to three places to see side by side.\n",
+      "mergedAt": "2026-12-09T01:41:56Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/35"
+    },
+    {
+      "number": 34,
+      "title": "Name places and measures in search",
+      "body": "## Updates\n\n- MarinOS search says if a result is a city, a town or a measure.\n",
+      "mergedAt": "2026-12-08T21:50:24Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/34"
+    },
+    {
+      "number": 33,
+      "title": "Put the Reset button beside the filter title",
+      "body": "## Updates\n\n- The Reset button is in one place: the filter column, beside its title.\n",
+      "mergedAt": "2026-12-08T19:47:29Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/33"
+    },
+    {
+      "number": 32,
+      "title": "Draw the list of places once",
+      "body": "## Updates\n\n- The list of places is drawn once when the page opens, so it shows sooner.\n",
+      "mergedAt": "2026-12-07T23:39:21Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/32"
+    },
+    {
+      "number": 31,
+      "title": "Put Sort and the page buttons in one toolbar",
+      "body": "## Updates\n\n- Sort and the page buttons sit in one row above the places.\n",
+      "mergedAt": "2026-12-07T21:31:51Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/31"
+    },
+    {
+      "number": 30,
+      "title": "Fix the size of the step buttons",
+      "body": "## Updates\n\n- The Previous and Next buttons are the right size again.\n",
+      "mergedAt": "2026-12-05T03:29:41Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/30"
+    },
+    {
+      "number": 29,
+      "title": "Use the shared Copy and Download buttons",
+      "body": "## Updates\n\n- Copy, Download, Share and Sort work the same as in other apps.\n",
+      "mergedAt": "2026-12-05T01:01:38Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/29"
+    },
+    {
+      "number": 28,
+      "title": "Show where each link goes",
+      "body": "## Updates\n\n- Links to other sites show an icon and say they open another site.\n",
+      "mergedAt": "2026-12-04T01:43:17Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/28"
+    },
+    {
+      "number": 27,
+      "title": "Say Marin County in the browser tab",
+      "body": "## Updates\n\n- The browser tab title ends in Marin County on the home page.\n",
+      "mergedAt": "2026-12-03T16:10:27Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/27"
+    },
+    {
+      "number": 26,
+      "title": "Call it the Census tab in Marin Pulse",
+      "body": "## Updates\n\n- Marin Pulse calls the place facts its Census tab.\n- The browser tab title ends in Marin County.\n",
+      "mergedAt": "2026-12-03T01:46:30Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/26"
+    },
+    {
+      "number": 25,
+      "title": "Use the same header as the other apps",
+      "body": "## Updates\n\n- The header looks the same as in other apps.\n",
+      "mergedAt": "2026-12-02T22:23:15Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/25"
+    },
+    {
+      "number": 24,
+      "title": "Update the page tests for the new footer",
+      "body": "## Updates\n\n- The page tests match the new footer.\n",
+      "mergedAt": "2026-12-02T20:44:35Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/24"
+    },
+    {
+      "number": 23,
+      "title": "Use the same footer as the other apps",
+      "body": "## Updates\n\n- The footer looks the same as in other apps.\n",
+      "mergedAt": "2026-12-02T20:02:48Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/23"
+    },
+    {
+      "number": 22,
+      "title": "Show one feedback link in the footer",
+      "body": "## Updates\n\n- The footer has one feedback link in place of the old floating button.\n",
+      "mergedAt": "2026-12-02T18:57:03Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/22"
+    },
+    {
+      "number": 21,
+      "title": "Find shared settings from any page",
+      "body": "## Updates\n\n- Pages below the home page show the right app status.\n",
+      "mergedAt": "2026-12-02T02:54:39Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/21"
+    },
+    {
+      "number": 20,
+      "title": "Stop the Data tab from jumping",
+      "body": "## Updates\n\n- The Data tab stays still while its facts load.\n",
+      "mergedAt": "2026-12-02T00:06:18Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/20"
+    },
+    {
+      "number": 19,
+      "title": "Stop the page from jumping when data loads",
+      "body": "## Updates\n\n- The page stays still while the places load.\n",
+      "mergedAt": "2026-12-01T17:57:18Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/19"
+    },
+    {
+      "number": 18,
+      "title": "Stop pages from jumping as they load",
+      "body": "## Updates\n\n- Pages no longer jump as they load.\n",
+      "mergedAt": "2026-12-01T17:38:43Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/18"
+    },
+    {
+      "number": 17,
+      "title": "Point to the reports page",
+      "body": "## Updates\n\n- The guide points to the page that explains reports.\n",
+      "mergedAt": "2026-12-01T01:25:11Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/17"
+    },
+    {
+      "number": 16,
+      "title": "Use the same home page layout as the other apps",
+      "body": "## Updates\n\n- The home page looks like the home pages of the other apps.\n",
+      "mergedAt": "2026-11-26T02:44:58Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/16"
+    },
+    {
+      "number": 15,
+      "title": "Get ready for one shared card",
+      "body": "## Updates\n\n- Nothing changes on screen.\n- Cards are ready to share one look across apps.\n",
+      "mergedAt": "2026-11-25T22:56:04Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/15"
+    },
+    {
+      "number": 14,
+      "title": "Use the shared card look",
+      "body": "## Updates\n\n- Cards have the same sizes as in every other app.\n",
+      "mergedAt": "2026-11-25T22:36:05Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/14"
+    },
+    {
+      "number": 13,
+      "title": "Move About and Updates to the footer",
+      "body": "## Updates\n\n- The header no longer lists About and Updates, since they are in the footer.\n",
+      "mergedAt": "2026-11-25T22:18:17Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/13"
+    },
+    {
+      "number": 12,
+      "title": "Use the newest County data",
+      "body": "## Updates\n\n- The app uses the newest County data.\n",
+      "mergedAt": "2026-11-25T19:31:58Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/12"
+    },
+    {
+      "number": 11,
+      "title": "Take topics from the County data",
+      "body": "## Updates\n\n- Topics come from the County data.\n- The Data tab shows its facts as a list.\n",
+      "mergedAt": "2026-11-25T19:27:07Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/11"
+    },
+    {
+      "number": 10,
+      "title": "Open the app to everyone",
+      "body": "## Updates\n\n- The login is gone.\n- MarinOS search can find places and measures.\n",
+      "mergedAt": "2026-11-25T16:55:50Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/10"
+    },
+    {
+      "number": 9,
+      "title": "Note which County data the app uses",
+      "body": "## Updates\n\n- The app notes which copy of the County data it uses, so later changes do not break it.\n",
+      "mergedAt": "2026-11-25T03:38:06Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/9"
+    },
+    {
+      "number": 8,
+      "title": "Add chart cards",
+      "body": "## Updates\n\n- Places run A to Z.\n- Margins of error sit at the bottom of each part.\n- The app has a shorter description.\n",
+      "mergedAt": "2026-11-25T03:08:38Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/8"
+    },
+    {
+      "number": 7,
+      "title": "Add 8 more measures",
+      "body": "## Updates\n\n- Place pages, the Data tab, reports and downloads have 41 measures.\n- New ones include language at home and education.\n",
+      "mergedAt": "2026-11-25T02:00:46Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/7"
+    },
+    {
+      "number": 6,
+      "title": "Show checked boxes in high contrast mode",
+      "body": "## Updates\n\n- Checked boxes show in Windows high contrast mode.\n",
+      "mergedAt": "2026-11-25T01:11:05Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/6"
+    },
+    {
+      "number": 5,
+      "title": "Add the Reports tab",
+      "body": "## Updates\n\n- Build a report from parts.\n- Each part is a table of the places and measures you pick.\n",
+      "mergedAt": "2026-11-25T00:57:41Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/5"
+    },
+    {
+      "number": 4,
+      "title": "Make the Places tab go back to the list",
+      "body": "## Updates\n\n- The Places tab goes back to the main list and clears the filters.\n",
+      "mergedAt": "2026-11-24T23:34:33Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/4"
+    },
+    {
+      "number": 3,
+      "title": "Add more measures",
+      "body": "## Updates\n\n- More measures are shown.\n- Copied tables keep their marks right.\n",
+      "mergedAt": "2026-11-24T23:15:32Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/3"
+    },
+    {
+      "number": 2,
+      "title": "Add a page for each place",
+      "body": "## Updates\n\n- The main page is a table of places.\n- Each place has its own page of numbers.\n",
+      "mergedAt": "2026-11-24T21:42:52Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/2"
+    },
+    {
+      "number": 1,
+      "title": "Write down how to read the numbers",
+      "body": "## Updates\n\n- Open-ended values read as or more.\n- Margins of error show only when they exist.\n",
+      "mergedAt": "2026-11-24T21:02:54Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/1"
+    }
+  ]
+}

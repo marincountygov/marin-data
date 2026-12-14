@@ -1,0 +1,503 @@
+{
+  "repo": "marin-brand",
+  "generatedAt": "2026-12-14T23:38:33.969Z",
+  "updates": [
+    {
+      "number": 71,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Uses the newest shared page code.\n- Reads the weekly Tech and Accessibility data from its new home.",
+      "mergedAt": "2026-12-14T23:04:02Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/71"
+    },
+    {
+      "number": 70,
+      "title": "Use the latest shared design",
+      "body": "## Updates\n\n- Tabs keep the same size when you pick one.\n- Captions and file names are easier to read in dark mode.\n- Long file paths and button names wrap on small screens, so pages no longer scroll sideways",
+      "mergedAt": "2026-12-12T00:34:53Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/70"
+    },
+    {
+      "number": 69,
+      "title": "Start the checks after a sync",
+      "body": "## Updates\n- After the sync job pushes its branch, it now starts the checks on that branch.\n- This way a pull request from the sync job can pass its checks and be merged.\n- The checks can also be started by hand.\n\n## Updates\n\n- \n",
+      "mergedAt": "2026-12-11T19:51:37Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/69"
+    },
+    {
+      "number": 68,
+      "title": "Check pages and outside code before each update",
+      "body": "## Updates\n\n- Each change is now checked to make sure the pages work for people with disabilities, in light and dark.\n- Outside code must be approved before it can be used here",
+      "mergedAt": "2026-12-11T19:07:21Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/68"
+    },
+    {
+      "number": 67,
+      "title": "List merged changes on the Updates page",
+      "body": "## Updates\n\n- Updates show each merged change once, with its title linked to it.\n- The page shows 10 at first, and a button adds 10 more, up to 100.\n- New changes get a check that flags hard-to-read titles and lists.\n",
+      "mergedAt": "2026-12-10T19:53:06Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/67"
+    },
+    {
+      "number": 66,
+      "title": "Show the same short description everywhere",
+      "body": "## Updates\n\n- The app shows one short description on every page.\n",
+      "mergedAt": "2026-12-10T00:20:30Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/66"
+    },
+    {
+      "number": 65,
+      "title": "Show the app's links first in the footer",
+      "body": "## Updates\n\n- The footer lists the app's own links first, with one MarinOS link below.\n",
+      "mergedAt": "2026-12-09T18:46:43Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/65"
+    },
+    {
+      "number": 64,
+      "title": "Show each brand as a shared card",
+      "body": "## Updates\n\n- Each brand on the home page is a shared card with its logo.\n",
+      "mergedAt": "2026-12-09T17:23:15Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/64"
+    },
+    {
+      "number": 63,
+      "title": "Put the Reset button beside the filter title",
+      "body": "## Updates\n\n- The Reset button is in one place, beside the filter title.\n",
+      "mergedAt": "2026-12-08T19:47:15Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/63"
+    },
+    {
+      "number": 62,
+      "title": "Put the page buttons in one toolbar",
+      "body": "## Updates\n\n- The page buttons sit in one row with the other tools.\n",
+      "mergedAt": "2026-12-07T21:54:50Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/62"
+    },
+    {
+      "number": 61,
+      "title": "Fix the size of the step buttons",
+      "body": "## Updates\n\n- The Previous and Next buttons are the right size again.\n",
+      "mergedAt": "2026-12-05T03:29:26Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/61"
+    },
+    {
+      "number": 60,
+      "title": "Use the shared Download buttons on logo cards",
+      "body": "## Updates\n\n- Each logo card uses the shared Download button.\n",
+      "mergedAt": "2026-12-05T02:06:10Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/60"
+    },
+    {
+      "number": 59,
+      "title": "Show page buttons as icons only",
+      "body": "## Updates\n\n- Copy, Download and Share show as icons, with their names for screen readers.\n",
+      "mergedAt": "2026-12-04T22:55:18Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/59"
+    },
+    {
+      "number": 58,
+      "title": "Use the shared Copy and Download buttons",
+      "body": "## Updates\n\n- Every page has the same Copy, Download and Share buttons as other apps.\n",
+      "mergedAt": "2026-12-04T22:15:14Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/58"
+    },
+    {
+      "number": 57,
+      "title": "Show where each link goes",
+      "body": "## Updates\n\n- Links to other sites show an icon and say they open another site.\n",
+      "mergedAt": "2026-12-04T01:40:47Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/57"
+    },
+    {
+      "number": 56,
+      "title": "Make the page checks faster",
+      "body": "## Updates\n\n- Page checks start faster and stop on their own if they get stuck.\n",
+      "mergedAt": "2026-12-03T23:33:38Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/56"
+    },
+    {
+      "number": 55,
+      "title": "Say Marin County in the browser tab",
+      "body": "## Updates\n\n- The browser tab title ends in Marin County on the home page.\n",
+      "mergedAt": "2026-12-03T16:10:21Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/55"
+    },
+    {
+      "number": 54,
+      "title": "Say Marin County in the browser tab title",
+      "body": "## Updates\n\n- The browser tab title ends in Marin County.\n",
+      "mergedAt": "2026-12-03T01:46:58Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/54"
+    },
+    {
+      "number": 53,
+      "title": "Use the same header as the other apps",
+      "body": "## Updates\n\n- The header looks the same as in other apps.\n",
+      "mergedAt": "2026-12-02T22:24:21Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/53"
+    },
+    {
+      "number": 52,
+      "title": "Show the shared header on every brand page",
+      "body": "## Updates\n\n- Every brand page has the shared header.\n- The breadcrumb is gone.\n",
+      "mergedAt": "2026-12-02T21:46:45Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/52"
+    },
+    {
+      "number": 51,
+      "title": "Use the same footer as the other apps",
+      "body": "## Updates\n\n- The footer looks the same as in other apps.\n",
+      "mergedAt": "2026-12-02T20:02:28Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/51"
+    },
+    {
+      "number": 50,
+      "title": "Show the shared footer on every brand page",
+      "body": "## Updates\n\n- Every brand page has the shared footer.\n",
+      "mergedAt": "2026-12-02T19:39:23Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/50"
+    },
+    {
+      "number": 49,
+      "title": "Show one feedback link in the footer",
+      "body": "## Updates\n\n- The footer has one feedback link in place of the old floating button.\n",
+      "mergedAt": "2026-12-02T19:09:59Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/49"
+    },
+    {
+      "number": 48,
+      "title": "Find shared settings from any page",
+      "body": "## Updates\n\n- Pages below the home page show the right app status.\n",
+      "mergedAt": "2026-12-02T02:54:12Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/48"
+    },
+    {
+      "number": 47,
+      "title": "Keep pages still while data loads",
+      "body": "## Updates\n\n- Content that loads with data no longer pushes what is on screen.\n",
+      "mergedAt": "2026-12-01T18:12:30Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/47"
+    },
+    {
+      "number": 46,
+      "title": "Stop pages from jumping as they load",
+      "body": "## Updates\n\n- Pages no longer jump as they load.\n",
+      "mergedAt": "2026-12-01T17:38:33Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/46"
+    },
+    {
+      "number": 45,
+      "title": "Add a security policy to the page",
+      "body": "## Updates\n\n- The browser only loads what the app is allowed to use.\n- A check keeps the policy from going missing.\n",
+      "mergedAt": "2026-11-30T23:55:57Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/45"
+    },
+    {
+      "number": 44,
+      "title": "Use the same home page layout as the other apps",
+      "body": "## Updates\n\n- The home page looks like the home pages of the other apps.\n",
+      "mergedAt": "2026-11-26T02:44:39Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/44"
+    },
+    {
+      "number": 43,
+      "title": "Use the shared card everywhere",
+      "body": "## Updates\n\n- Logo cards look like the cards in other apps.\n",
+      "mergedAt": "2026-11-25T22:55:35Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/43"
+    },
+    {
+      "number": 42,
+      "title": "Use the shared card look",
+      "body": "## Updates\n\n- Cards have the same sizes as in every other app.\n",
+      "mergedAt": "2026-11-25T22:34:51Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/42"
+    },
+    {
+      "number": 41,
+      "title": "Move About and Updates to the footer",
+      "body": "## Updates\n\n- The header no longer lists About and Updates, since they are in the footer.\n",
+      "mergedAt": "2026-11-25T22:18:02Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/41"
+    },
+    {
+      "number": 40,
+      "title": "Copy the brand data the same way as other apps",
+      "body": "## Updates\n\n- Brand data is copied the same way the other apps copy shared data.\n",
+      "mergedAt": "2026-11-20T01:11:45Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/40"
+    },
+    {
+      "number": 39,
+      "title": "Check for new County data every hour",
+      "body": "## Updates\n\n- New County data reaches the app within an hour, not a day.\n",
+      "mergedAt": "2026-11-17T16:49:30Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/39"
+    },
+    {
+      "number": 38,
+      "title": "Test the pages in a real browser on every change",
+      "body": "## Updates\n\n- Each change is tested in a real browser before it goes live.\n",
+      "mergedAt": "2026-11-17T15:01:30Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/38"
+    },
+    {
+      "number": 37,
+      "title": "Keep brand logos with the County data",
+      "body": "## Updates\n\n- Brand files and logos are kept with the County data.\n- Download links stay the same.\n",
+      "mergedAt": "2026-11-16T23:07:02Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/37"
+    },
+    {
+      "number": 36,
+      "title": "Keep the daily update up to date",
+      "body": "## Updates\n\n- The checks and the daily update run on newer tools, with no warnings.\n",
+      "mergedAt": "2026-11-16T22:13:10Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/36"
+    },
+    {
+      "number": 35,
+      "title": "Link to the County's posted style guide",
+      "body": "## Updates\n\n- The style guide page links to the County's posted copy.\n- Private files are no longer kept here.\n",
+      "mergedAt": "2026-11-16T21:27:35Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/35"
+    },
+    {
+      "number": 34,
+      "title": "Use the newest shared design",
+      "body": "## Updates\n\n- The app uses the newest shared design.\n",
+      "mergedAt": "2026-11-11T00:41:26Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/34"
+    },
+    {
+      "number": 33,
+      "title": "Make the main buttons Marin blue",
+      "body": "## Updates\n\n- Main buttons now use Marin blue.\n",
+      "mergedAt": "2026-11-03T00:07:23Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/33"
+    },
+    {
+      "number": 32,
+      "title": "Make Copy and Download work the same everywhere",
+      "body": "## Updates\n\n- Copy and Download menus work the same way as in other apps.\n",
+      "mergedAt": "2026-10-29T23:55:26Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/32"
+    },
+    {
+      "number": 31,
+      "title": "Name the button that copies a page address Copy link",
+      "body": "## Updates\n\n- The button is called Copy link and shows a link icon.\n",
+      "mergedAt": "2026-10-29T21:33:10Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/31"
+    },
+    {
+      "number": 30,
+      "title": "Keep the shared design up to date",
+      "body": "## Updates\n\n- Nothing changes on screen.\n",
+      "mergedAt": "2026-10-29T00:34:54Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/30"
+    },
+    {
+      "number": 29,
+      "title": "Add shared Copy and Download tools",
+      "body": "## Updates\n\n- Copy and Download use the same tools as the other apps.\n",
+      "mergedAt": "2026-10-28T23:33:31Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/29"
+    },
+    {
+      "number": 28,
+      "title": "Give buttons on their own a border",
+      "body": "## Updates\n\n- Buttons on their own have a border.\n",
+      "mergedAt": "2026-10-28T21:39:25Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/28"
+    },
+    {
+      "number": 27,
+      "title": "Add a list of brands with QR code logos",
+      "body": "## Updates\n\n- A list of brands with a QR code logo runs A to Z.\n- Marin Links uses it.\n",
+      "mergedAt": "2026-10-23T21:26:52Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/27"
+    },
+    {
+      "number": 26,
+      "title": "Add Holiday Light Spectacular and Weather Together",
+      "body": "## Updates\n\n- Two new brands have their own pages and logos.\n",
+      "mergedAt": "2026-10-23T21:10:36Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/26"
+    },
+    {
+      "number": 25,
+      "title": "Add QR code logos to each brand",
+      "body": "## Updates\n\n- Each brand has a square logo for the middle of a QR code.\n- Each logo has a download button.\n",
+      "mergedAt": "2026-10-23T20:45:46Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/25"
+    },
+    {
+      "number": 24,
+      "title": "Check the buttons each time the app is checked",
+      "body": "## Updates\n\n- A check makes sure buttons follow the shared design.\n",
+      "mergedAt": "2026-10-22T22:43:38Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/24"
+    },
+    {
+      "number": 23,
+      "title": "Add tests and a check",
+      "body": "## Updates\n\n- New tests check the app before it goes live.\n",
+      "mergedAt": "2026-10-22T22:06:09Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/23"
+    },
+    {
+      "number": 22,
+      "title": "Make the Menu button quieter",
+      "body": "## Updates\n\n- The Menu button on small screens has a border and no fill.\n",
+      "mergedAt": "2026-10-22T21:50:48Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/22"
+    },
+    {
+      "number": 21,
+      "title": "Add filter chips",
+      "body": "## Updates\n\n- Buttons match the new look.\n- Filters can show as a row of chips.\n",
+      "mergedAt": "2026-10-22T20:42:53Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/21"
+    },
+    {
+      "number": 20,
+      "title": "Add spaced button groups",
+      "body": "## Updates\n\n- Groups of buttons can sit apart, each with its own border.\n",
+      "mergedAt": "2026-10-22T00:27:33Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/20"
+    },
+    {
+      "number": 19,
+      "title": "Add new action buttons",
+      "body": "## Updates\n\n- Pages can use the new shared action buttons.\n",
+      "mergedAt": "2026-10-21T19:39:27Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/19"
+    },
+    {
+      "number": 18,
+      "title": "Add Engage Marin to the Brand Center",
+      "body": "## Updates\n\n- Engage Marin has its own page with logos, colors and fonts.\n- Download each logo as a picture.\n",
+      "mergedAt": "2026-10-13T23:37:52Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/18"
+    },
+    {
+      "number": 17,
+      "title": "Name the app while it loads",
+      "body": "## Updates\n\n- While a section loads it says Loading and the app's name.\n",
+      "mergedAt": "2026-10-13T23:08:17Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/17"
+    },
+    {
+      "number": 16,
+      "title": "Use the newest shared design",
+      "body": "## Updates\n\n- Nothing looks different.\n",
+      "mergedAt": "2026-10-13T22:40:13Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/16"
+    },
+    {
+      "number": 15,
+      "title": "Make the top bar match the footer",
+      "body": "## Updates\n\n- The MarinOS bar at the top has the same colors as the footer, in light and dark mode.\n",
+      "mergedAt": "2026-10-13T22:15:05Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/15"
+    },
+    {
+      "number": 14,
+      "title": "Link the security and access rules once",
+      "body": "## Updates\n\n- The Security part links the contact file once.\n- The access part links its rules once.\n",
+      "mergedAt": "2026-10-13T18:12:31Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/14"
+    },
+    {
+      "number": 13,
+      "title": "Keep the feedback button off the footer",
+      "body": "## Updates\n\n- The feedback button no longer covers footer links.\n- The Beta badge is easier to read in dark mode.\n",
+      "mergedAt": "2026-10-13T18:00:29Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/13"
+    },
+    {
+      "number": 12,
+      "title": "Make the edges of form fields easier to see",
+      "body": "## Updates\n\n- Text boxes, lists, checkboxes and radio buttons have a darker edge in light and dark mode.\n",
+      "mergedAt": "2026-10-13T17:12:38Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/12"
+    },
+    {
+      "number": 11,
+      "title": "Fix Tech links and license names",
+      "body": "## Updates\n\n- The Tech page links to the shared design details and shows full license names.\n",
+      "mergedAt": "2026-10-08T00:17:20Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/11"
+    },
+    {
+      "number": 10,
+      "title": "Say this app uses no outside services",
+      "body": "## Updates\n\n- The Tech page says the app uses no outside services.\n",
+      "mergedAt": "2026-10-07T22:46:08Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/10"
+    },
+    {
+      "number": 9,
+      "title": "Add a Tech page",
+      "body": "## Updates\n\n- The app has a Tech page.\n- It says the app does not use AI.\n",
+      "mergedAt": "2026-10-07T21:44:17Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/9"
+    },
+    {
+      "number": 8,
+      "title": "Use the shared MarinOS look",
+      "body": "## Updates\n\n- The app has the same header, footer and tabs as the other apps.\n- The Security tab says the app is for the public.\n",
+      "mergedAt": "2026-10-06T21:43:12Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/8"
+    },
+    {
+      "number": 7,
+      "title": "Make blue text easier to read",
+      "body": "## Updates\n\n- Blue text on light blue is darker.\n- Tabs work with the arrow keys, Home and End.\n",
+      "mergedAt": "2026-10-06T19:21:51Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/7"
+    },
+    {
+      "number": 6,
+      "title": "Show the app's access score",
+      "body": "## Updates\n\n- The Accessibility part shows the app's score on Google's access test.\n",
+      "mergedAt": "2026-10-05T22:37:01Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/6"
+    },
+    {
+      "number": 5,
+      "title": "Add a Projects link to the footer",
+      "body": "## Updates\n\n- The footer links to the MarinOS projects list.\n",
+      "mergedAt": "2026-10-05T18:34:20Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/5"
+    },
+    {
+      "number": 4,
+      "title": "Fix two app names and show Alpha",
+      "body": "## Updates\n\n- The menu spells Marin Magic and Marin Docs the right way.\n- The app shows Alpha.\n",
+      "mergedAt": "2026-10-03T00:14:42Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/4"
+    },
+    {
+      "number": 3,
+      "title": "Show a status badge",
+      "body": "## Updates\n\n- The app shows Alpha beside its name.\n",
+      "mergedAt": "2026-10-02T21:47:01Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/3"
+    },
+    {
+      "number": 2,
+      "title": "Fix the app's name after a rename",
+      "body": "## Updates\n\n- Links and settings use the app's new name.\n",
+      "mergedAt": "2026-09-30T22:31:38Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/2"
+    },
+    {
+      "number": 1,
+      "title": "Add the Marin Brand Center",
+      "body": "## Updates\n\n- A new home for Marin brand logos, colors and fonts.\n- It starts with the County of Marin brand.\n",
+      "mergedAt": "2026-09-30T22:03:45Z",
+      "url": "https://github.com/marincountygov/marin-brand/pull/1"
+    }
+  ]
+}

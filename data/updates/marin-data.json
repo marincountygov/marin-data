@@ -1,0 +1,426 @@
+{
+  "repo": "marin-data",
+  "generatedAt": "2026-12-14T23:38:40.946Z",
+  "updates": [
+    {
+      "number": 60,
+      "title": "Save each app's updates every day",
+      "body": "## Updates\n- Every day, a new job saves each app's latest updates.\n- Apps will read their updates from this saved list.\n- If the job fails, the last saved updates stay up.",
+      "mergedAt": "2026-12-14T23:37:42Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/60"
+    },
+    {
+      "number": 59,
+      "title": "Publish the weekly MarinOS scores and tech facts",
+      "body": "## Updates\n- The weekly accessibility scan and tech facts job now run here.\n- Their results are saved on a separate data branch, not on the main branch.\n- A new step publishes the site together with those results each time either changes.\n- One command copies the results to your computer for testing.",
+      "mergedAt": "2026-12-14T22:20:55Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/59"
+    },
+    {
+      "number": 58,
+      "title": "Pin a fixed package for the page reader",
+      "body": "## Updates\n- The policy page reader now always gets the package version with no known flaws.",
+      "mergedAt": "2026-12-14T21:52:02Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/58"
+    },
+    {
+      "number": 57,
+      "title": "Remove the budget plans",
+      "body": "This deletes the two budget plans. We no longer need them.",
+      "mergedAt": "2026-12-14T20:21:33Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/57"
+    },
+    {
+      "number": 56,
+      "title": "Add the Last checked date to the personnel regulations",
+      "body": "## Updates\n\n- Each regulation now carries the day the HR page was saved and checked (November 23, 2026).\n- The extraction stops if the saved page is not the one listed in sources.json.\n- A check keeps the date the same as sources.json.",
+      "mergedAt": "2026-12-14T20:05:58Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/56"
+    },
+    {
+      "number": 55,
+      "title": "Explain that sync jobs start the checks",
+      "body": "## Updates\n- The guide now says each app's sync job starts its checks after it pushes a branch.",
+      "mergedAt": "2026-12-11T19:53:51Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/55"
+    },
+    {
+      "number": 54,
+      "title": "Check outside code before each update",
+      "body": "## Updates\n\n- Outside code must be approved before it can be used here.\n- The tools for reading budget books name the exact version they need",
+      "mergedAt": "2026-12-11T19:22:03Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/54"
+    },
+    {
+      "number": 53,
+      "title": "Send search list updates to Pulse and Docs",
+      "body": "Pulse now gets a fresh search list and engagement data each time the shared data changes. Docs now rebuilds its own search list too. The update no longer saves temporary files.",
+      "mergedAt": "2026-12-08T22:22:09Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/53"
+    },
+    {
+      "number": 52,
+      "title": "Say what each search result is",
+      "body": "Search results now say what something is and what it is part of, apart from its description. This helps tell apart two results with the same name.",
+      "mergedAt": "2026-12-08T21:51:51Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/52"
+    },
+    {
+      "number": 51,
+      "title": "Open the right page for each service area in search",
+      "body": "Search results for the County's five service areas open their pages.",
+      "mergedAt": "2026-12-08T21:11:53Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/51"
+    },
+    {
+      "number": 50,
+      "title": "Pulse hub",
+      "body": "",
+      "mergedAt": "2026-12-03T01:45:35Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/50"
+    },
+    {
+      "number": 49,
+      "title": "Move plans into a plans folder",
+      "body": "The two budget plans moved into the plans folder. The capital plan is built, so it is removed. Its open question is now in the README.",
+      "mergedAt": "2026-12-01T01:26:23Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/49"
+    },
+    {
+      "number": 48,
+      "title": "Check the data against the newest schemaGov",
+      "body": "",
+      "mergedAt": "2026-11-30T18:44:33Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/48"
+    },
+    {
+      "number": 47,
+      "title": "Add category and cost estimate to capital projects, move short links …",
+      "body": "…to sameAs, and update notes",
+      "mergedAt": "2026-11-27T20:09:58Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/47"
+    },
+    {
+      "number": 46,
+      "title": "Fix the HR source page record and check against the newest schemaGov",
+      "body": "",
+      "mergedAt": "2026-11-27T20:09:36Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/46"
+    },
+    {
+      "number": 45,
+      "title": "Give Marin Pulse the search list for its home page",
+      "body": "Marin Pulse now receives the list of organizations, programs, places and people so its home page can search them. The note about Marin Pulse no longer mentions Reach, which is hidden.",
+      "mergedAt": "2026-11-26T02:12:47Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/45"
+    },
+    {
+      "number": 44,
+      "title": "Share the Census topic list so places show the same tables everywhere",
+      "body": "",
+      "mergedAt": "2026-11-25T19:27:00Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/44"
+    },
+    {
+      "number": 43,
+      "title": "Note that Marin Pulse reads the statistics for a place's Census section",
+      "body": "",
+      "mergedAt": "2026-11-25T16:56:01Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/43"
+    },
+    {
+      "number": 42,
+      "title": "Add 8 more measures from the Census survey",
+      "body": "Adds language at home, English proficiency, education, Hispanic and White non-Hispanic shares, people living alone, and health insurance. Each keeps its margin of error.\n\nA value built only from figures the Census sets itself no longer shows a margin of plus or minus zero, which read as certain. It now shows none, like the county's total population.",
+      "mergedAt": "2026-11-25T02:00:39Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/42"
+    },
+    {
+      "number": 41,
+      "title": "Add 23 more measures from the Census survey",
+      "body": "Adds measures about households, housing, jobs, getting to work, language, income and poverty by age, and more. Each one keeps its margin of error. Homes and rents the Census only gives as 'or more' are stored as a lower bound.\n\nAlso keeps the Census table names and the date the files were retrieved, so people can see where each number comes from.",
+      "mergedAt": "2026-11-24T23:10:30Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/41"
+    },
+    {
+      "number": 40,
+      "title": "Let Marin Census read the statistics",
+      "body": "Adds Marin Census to the list of apps that copy data from marin-data. It takes the statistics, the places and the list of values the Census did not give.",
+      "mergedAt": "2026-11-24T21:39:29Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/40"
+    },
+    {
+      "number": 39,
+      "title": "Show open-ended medians as bounds and use the fixed schemaGov check",
+      "body": "Median household income and median rent in the wealthiest places are published by the Census as \"or more\". These 33 values were left out. They are now stored as a lower bound of 250,000 for income and 3,500 for rent, with no exact number and no margin of error.\n\nThe schemaGov check now uses a newer version that accepts the six facilities, so the exception for them is removed. The rent burden share counts all renter households, as the schemaGov guide says.",
+      "mergedAt": "2026-11-24T21:00:31Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/39"
+    },
+    {
+      "number": 38,
+      "title": "Add Marin statistics from the Census American Community Survey",
+      "body": "Adds the numbers for ten measures about Marin's people and housing, for the county, its cities and towns, its census-designated places and its census tracts. Each number keeps its margin of error and a link to where it came from. Values the Census does not publish as a real number are left out and listed, not turned into zero.\n\nExisting places now carry their Census area code. Census tracts and four combined Census places are added as new areas. The schemaGov check now uses a version that knows about statistics.",
+      "mergedAt": "2026-11-24T20:25:39Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/38"
+    },
+    {
+      "number": 37,
+      "title": "Share the search list with Marin Docs",
+      "body": "Marin Docs now gets the list of offices, programs, places and services from marin-data, so its search box can find them.\n\nMerge this first",
+      "mergedAt": "2026-11-24T13:56:19Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/37"
+    },
+    {
+      "number": 36,
+      "title": "Stop storing the saved Human Resources page",
+      "body": "The page is now listed in the source list with its address and fingerprint, like the budget books. The data script still reads a saved copy from source/pmr/, which is not committed. The check that rebuilds the data from the page is removed from the automatic checks because the page is no longer in the repo.",
+      "mergedAt": "2026-11-24T05:12:24Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/36"
+    },
+    {
+      "number": 35,
+      "title": "Add the Personnel Management Regulations",
+      "body": "Adds the County's Personnel Management Regulations as data: the manual, each regulation with its numbered sections, and the defined terms. The saved Human Resources page they come from is kept, and a script rebuilds the data from it. The data passes the schemaGov checks.",
+      "mergedAt": "2026-11-24T05:04:32Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/35"
+    },
+    {
+      "number": 34,
+      "title": "Add one list of what people can look up, for a search box",
+      "body": "- One list holds the County's organizations, programs, places, services and the people who hold a post.\n- Each one has the Marin Pulse page it opens.\n- Marin OS copies the list for the search on its home page",
+      "mergedAt": "2026-11-23T23:56:30Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/34"
+    },
+    {
+      "number": 33,
+      "title": "Add the department codes for Marin Transit and Zero Waste Marin",
+      "body": "- Marin Transit and Zero Waste Marin are budget departments too.\n- Each now has its department code, so the budget pages can find it by code",
+      "mergedAt": "2026-11-23T16:34:01Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/33"
+    },
+    {
+      "number": 32,
+      "title": "Add Pulse, projects and Engage campaigns to the shared data",
+      "body": "",
+      "mergedAt": "2026-11-20T05:29:53Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/32"
+    },
+    {
+      "number": 31,
+      "title": "Add one script that copies the shared data into every app",
+      "body": "One script now copies, and checks, every file the apps take from the shared data. It reads the list of what each app copies, so an app no longer needs a sync script of its own. It also handles the brand folders, and has tests.",
+      "mergedAt": "2026-11-20T01:06:51Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/31"
+    },
+    {
+      "number": 30,
+      "title": "Say who runs the Tam Valley and Homestead Valley community centers an…",
+      "body": "…d St. Vincent's\n\nThe Tamalpais Community Services District runs the Tam Valley Community Center. A nonprofit, the Homestead Valley Community Association, runs the Homestead Valley Community Center, which the County owns. Catholic Charities owns St. Vincent's. No facility is left marked as not confirmed.",
+      "mergedAt": "2026-11-20T00:58:07Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/30"
+    },
+    {
+      "number": 29,
+      "title": "Add the list of past budget books to the sources",
+      "body": "The source list now includes the County's final adopted budget books from 2017-18 to 2025-26, each with its title and link to the Finance page.",
+      "mergedAt": "2026-11-20T00:44:50Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/29"
+    },
+    {
+      "number": 28,
+      "title": "Give the last three places a district, and add Zero Waste Marin's ful…",
+      "body": "…l name\n\nLas Gallinas is in District 1, Seadrift in District 4 and Ignacio in District 5, so every place now has a district. Black Point and Green Point share their Wikidata ID, because Wikidata lists them as one place. Zero Waste Marin has its full name, the Marin County Hazardous and Solid Waste Joint Powers Authority, and its website.",
+      "mergedAt": "2026-11-20T00:36:29Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/28"
+    },
+    {
+      "number": 27,
+      "title": "Keep every watched name in the shared data, with facets and divisions…",
+      "body": "… under departments\n\nDepartments, divisions, the Board and other organizations now list their other names and search hints here. Organizations outside the County, the employee associations, services and topics have records too. One list names each kind and the type it belongs to, such as Place or Organization. Each division says which department it is part of.",
+      "mergedAt": "2026-11-20T00:14:18Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/27"
+    },
+    {
+      "number": 26,
+      "title": "Add areas and regions, and keep each district's areas and supervisor",
+      "body": "Ten named areas and regions now have their own records, each in its district, such as Oak Manor, Chileno Valley and West Marin. Each district lists its supervisor and the areas in it. The district phrases that were typed in the monitors file now live here.",
+      "mergedAt": "2026-11-19T23:12:13Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/26"
+    },
+    {
+      "number": 25,
+      "title": "Keep names and search hints for places, facilities, events and people",
+      "body": "Each record can now list its other names and how to look for it, such as a name that needs the word Marin beside it. Three theaters and halls inside Marin Center have their own records. Staff have records too. A check makes sure the hints match the names.",
+      "mergedAt": "2026-11-19T22:52:29Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/25"
+    },
+    {
+      "number": 24,
+      "title": "Give every place, facility, event and person its own code",
+      "body": "Each record now has a short code that belongs to no one app. Other apps use it for page names and for links. A check makes sure every record has one code and no two records share one.",
+      "mergedAt": "2026-11-19T22:11:17Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/24"
+    },
+    {
+      "number": 23,
+      "title": "Add districts and shared names for places",
+      "body": "Each city, town and community now says which supervisorial district or districts it is in. One list gives the name every app uses for a kind of place, such as Districts, Cities and towns and Communities. Each place, facility, event and person has the name apps should show.",
+      "mergedAt": "2026-11-19T21:05:50Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/23"
+    },
+    {
+      "number": 22,
+      "title": "Add places, facilities, events and people to the shared data",
+      "body": "Adds every city, town, community and supervisorial district in Marin County, and the County's facilities and events. Each facility says who runs it. Each supervisor is linked to their district. The apps can now take place names, venues, links and watched names from one list. Envision Marin is added to the projects Mentions watches.",
+      "mergedAt": "2026-11-19T20:04:35Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/22"
+    },
+    {
+      "number": 21,
+      "title": "Say that the apps check for new data every hour",
+      "body": "The README now says each app checks for new shared data every hour, and why: GitHub often starts scheduled runs late or skips them.",
+      "mergedAt": "2026-11-17T16:49:40Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/21"
+    },
+    {
+      "number": 20,
+      "title": "Keep the projects up to date in the three apps each day",
+      "body": "Marin Links, Marin Reach, and Marin Mentions now copy the shared list of projects each day, along with their other data, and rebuild what depends on it. Adding a project is one change here.\n\nThe README says how to add a project, and now lists marin-os among the apps that update each day.",
+      "mergedAt": "2026-11-17T04:50:24Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/20"
+    },
+    {
+      "number": 19,
+      "title": "Stop project codes and ids from being removed or changed",
+      "body": "Past links and records depend on a project's id and its link code. A new check compares the list of projects with the version on main. It fails if a project is removed, a link code is changed, or an older link value is dropped. Renaming a project and adding new ones are still fine.\n\nIn GitHub the check cannot be skipped. The README explains it.",
+      "mergedAt": "2026-11-17T04:48:59Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/19"
+    },
+    {
+      "number": 18,
+      "title": "Add one shared list of projects",
+      "body": "The projects and campaigns that the apps show are now kept in one list here. Each project says which apps show it: Marin Links as a campaign, Marin Reach in its project filter, and Marin Mentions as a watched name.\n\nIt has the current projects and two new ones, Tam Junction Placemaking and West Marin Visioning. A check keeps the list tidy, and the campaign codes in Marin Links stay as they are.",
+      "mergedAt": "2026-11-17T01:56:27Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/18"
+    },
+    {
+      "number": 17,
+      "title": "Add the Digital, Innovation and Transformation unit",
+      "body": "The unit that runs the MarinOS apps is now in the organization list, under the Office of the County Executive. The Executive also has the shorter name County Executive.\n\nA new short list of all organizations lets other apps look one up. The list of apps now includes marin-os, which will use it.",
+      "mergedAt": "2026-11-17T00:59:10Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/17"
+    },
+    {
+      "number": 16,
+      "title": "Make the schemaGov check pass only when there are no problems",
+      "body": "The schemaGov rules now allow the budget phase 'planned', so the one problem the check tolerated is gone. The check now moves to the newer schemaGov and fails on any problem at all.",
+      "mergedAt": "2026-11-17T00:39:45Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/16"
+    },
+    {
+      "number": 15,
+      "title": "Make the schemaGov check stop passing when it skips checks",
+      "body": "The schemaGov check needs four extra packages. Without them, the tools skip their checks and still say they passed. The check now installs the packages, and it fails if any tool says it skipped something.\n\nThe README explains how to run it.",
+      "mergedAt": "2026-11-17T00:26:39Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/15"
+    },
+    {
+      "number": 14,
+      "title": "Schemagov check",
+      "body": "",
+      "mergedAt": "2026-11-17T00:15:03Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/14"
+    },
+    {
+      "number": 13,
+      "title": "Note that the style guide fingerprint was checked",
+      "body": "The fingerprint for the County style guide was checked against the file the County posts, and it matched. The note on that source now says so.",
+      "mergedAt": "2026-11-17T00:05:28Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/13"
+    },
+    {
+      "number": 12,
+      "title": "Update the note about how marin-docs is built",
+      "body": "The note no longer mentions a step that was removed. It now says the pages need nothing from marin-reach.",
+      "mergedAt": "2026-11-16T23:56:45Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/12"
+    },
+    {
+      "number": 11,
+      "title": "Say in the agency list where it is edited",
+      "body": "The notes in the agency list now say that the list is edited here in marin-data, and that the copies in other repos are replaced by a daily update.",
+      "mergedAt": "2026-11-16T23:43:49Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/11"
+    },
+    {
+      "number": 10,
+      "title": "Add a guide to what is in marin-data",
+      "body": "A new README explains what this repo holds, which files are changed by hand and which are made by scripts, and which apps use each one.\n\nIt has steps for the most common changes, such as changing an agency, adding a source document, or editing a brand. It also explains how the apps get updates each day.",
+      "mergedAt": "2026-11-16T23:12:08Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/10"
+    },
+    {
+      "number": 9,
+      "title": "Fix the lock script when given a nearby folder",
+      "body": "The script that records which marin-data version a repo uses now works when it is given a short folder name like a single dot. It writes the file in the right repo.",
+      "mergedAt": "2026-11-16T23:06:56Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/9"
+    },
+    {
+      "number": 8,
+      "title": "Keep the brand logos and brand data here",
+      "body": "The brand data for each brand lives in this repo: its brand file and its logo and picture files.\n\nA check makes sure every file a brand file names is there, and that no file is left out.\n\nThe list of apps now says that the brand center keeps a copy, and the checks can compare whole folders.",
+      "mergedAt": "2026-11-16T22:59:59Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/8"
+    },
+    {
+      "number": 7,
+      "title": "Build the docs pages without the Reach list",
+      "body": "The pages in marin-docs do not use the list of agencies from marin-reach, so the daily update no longer builds it. A note in the list of apps says why.",
+      "mergedAt": "2026-11-16T22:30:53Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/7"
+    },
+    {
+      "number": 6,
+      "title": "Update the tools the checks use",
+      "body": "The checks and the daily data update now use the newest versions of the tools they run on. This removes the warning about old tools that shows up in the run log.",
+      "mergedAt": "2026-11-16T22:12:32Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/6"
+    },
+    {
+      "number": 5,
+      "title": "Add a script that updates a repo from marin-data",
+      "body": "One script brings a repo up to date with the shared data, writes down which version it used, and runs the repo's checks. It stops if a check fails. It does not commit or push.",
+      "mergedAt": "2026-11-16T21:48:56Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/5"
+    },
+    {
+      "number": 4,
+      "title": "Make marin-data the home for shared County data",
+      "body": "This repo now keeps the County's shared data in one place.\n\nSource documents are listed in one file, with a link to each public copy. The list of County agencies lives here.\nFiles that other apps need, such as the names of watched departments and other names for organizations, are made here. A list shows which apps use which files.\nOne command checks all of it, and the check runs on every change.",
+      "mergedAt": "2026-11-16T21:26:57Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/4"
+    },
+    {
+      "number": 3,
+      "title": "Read each department's description of budget changes",
+      "body": "A new script pulls the written explanation of budget changes for each department from the budget book, with the page numbers. The text is the book's own.",
+      "mergedAt": "2026-11-13T23:17:20Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/3"
+    },
+    {
+      "number": 2,
+      "title": "Add the 2025-26 budget book's web address",
+      "body": "The budget records now point to the book on the County website. Also stops git from picking up cache files and the very large 2026-28 book",
+      "mergedAt": "2026-11-10T19:46:29Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/2"
+    },
+    {
+      "number": 1,
+      "title": "Add the County budget and capital data and the 2025-26 budget book",
+      "body": "Adds the data behind the Marin pages: organizations, funds, budgets, budget lines and the capital plan.\n\nAlso adds the scripts that read the County's budget and capital books, notes on how the data fits together, and the 2025-26 final budget book. The 2025-26 data is checked against the totals the book prints",
+      "mergedAt": "2026-11-10T19:33:47Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/1"
+    }
+  ]
+}

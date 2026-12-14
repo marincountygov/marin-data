@@ -1,0 +1,517 @@
+{
+  "repo": "marin-zipper",
+  "generatedAt": "2026-12-14T23:39:04.586Z",
+  "updates": [
+    {
+      "number": 73,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Uses the newest shared page code.\n- Reads the weekly Tech and Accessibility data from its new home.",
+      "mergedAt": "2026-12-14T23:05:45Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/73"
+    },
+    {
+      "number": 72,
+      "title": "Use the latest shared design",
+      "body": "## Updates\n\n- Tabs keep the same size when you pick one.\n- Captions and file names are easier to read in dark mode.\n- Long file paths and button names wrap on small screens, so pages no longer scroll sideways",
+      "mergedAt": "2026-12-12T00:38:59Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/72"
+    },
+    {
+      "number": 71,
+      "title": "Keep the zip tool's license with it",
+      "body": "## Updates\n\n- The license for the zip tool now ships with the app",
+      "mergedAt": "2026-12-11T19:22:10Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/71"
+    },
+    {
+      "number": 70,
+      "title": "Check pages and outside code before each update",
+      "body": "## Updates\n\n- Each change is now checked to make sure the pages work for people with disabilities, in light and dark.\n- Outside code must be approved before it can be used here",
+      "mergedAt": "2026-12-11T19:14:03Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/70"
+    },
+    {
+      "number": 69,
+      "title": "List merged changes on the Updates page",
+      "body": "## Updates\n\n- Updates show each merged change once, with its title linked to it.\n- The page shows 10 at first, and a button adds 10 more, up to 100.\n- New changes get a check that flags hard-to-read titles and lists.\n",
+      "mergedAt": "2026-12-10T19:55:39Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/69"
+    },
+    {
+      "number": 68,
+      "title": "Show the same short description everywhere",
+      "body": "## Updates\n\n- The app shows one short description on every page.\n",
+      "mergedAt": "2026-12-10T00:21:51Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/68"
+    },
+    {
+      "number": 67,
+      "title": "Show the app's links first in the footer",
+      "body": "## Updates\n\n- The footer lists the app's own links first, with one MarinOS link below.\n",
+      "mergedAt": "2026-12-09T18:48:35Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/67"
+    },
+    {
+      "number": 66,
+      "title": "Fit pages on small screens with large text",
+      "body": "## Updates\n\n- Pages fit narrow screens with large text.\n",
+      "mergedAt": "2026-12-09T17:24:14Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/66"
+    },
+    {
+      "number": 65,
+      "title": "Put the Reset button beside the filter title",
+      "body": "## Updates\n\n- The Reset button is in one place, beside the filter title.\n",
+      "mergedAt": "2026-12-08T19:50:12Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/65"
+    },
+    {
+      "number": 64,
+      "title": "Put the page buttons in one toolbar",
+      "body": "## Updates\n\n- The page buttons sit in one row with the other tools.\n",
+      "mergedAt": "2026-12-07T21:57:11Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/64"
+    },
+    {
+      "number": 63,
+      "title": "Fix the size of the step buttons",
+      "body": "## Updates\n\n- The Previous and Next buttons are the right size again.\n",
+      "mergedAt": "2026-12-05T03:39:24Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/63"
+    },
+    {
+      "number": 62,
+      "title": "Add the page buttons below the title",
+      "body": "## Updates\n\n- Copy, Download and Share sit below the page title.\n",
+      "mergedAt": "2026-12-05T01:53:33Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/62"
+    },
+    {
+      "number": 61,
+      "title": "Show where each link goes",
+      "body": "## Updates\n\n- Links to other sites show an icon and say they open another site.\n",
+      "mergedAt": "2026-12-04T01:47:09Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/61"
+    },
+    {
+      "number": 60,
+      "title": "Make the page checks faster",
+      "body": "## Updates\n\n- Page checks start faster and stop on their own if they get stuck.\n",
+      "mergedAt": "2026-12-03T23:34:44Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/60"
+    },
+    {
+      "number": 59,
+      "title": "Say Marin County in the browser tab",
+      "body": "## Updates\n\n- The browser tab title ends in Marin County on the home page.\n",
+      "mergedAt": "2026-12-03T16:12:08Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/59"
+    },
+    {
+      "number": 58,
+      "title": "Say Marin County in the browser tab title",
+      "body": "## Updates\n\n- The browser tab title ends in Marin County.\n",
+      "mergedAt": "2026-12-03T01:48:23Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/58"
+    },
+    {
+      "number": 57,
+      "title": "Use the same header as the other apps",
+      "body": "## Updates\n\n- The header looks the same as in other apps.\n",
+      "mergedAt": "2026-12-02T22:24:06Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/57"
+    },
+    {
+      "number": 56,
+      "title": "Use the same footer as the other apps",
+      "body": "## Updates\n\n- The footer looks the same as in other apps.\n",
+      "mergedAt": "2026-12-02T20:05:10Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/56"
+    },
+    {
+      "number": 55,
+      "title": "Show one feedback link in the footer",
+      "body": "## Updates\n\n- The footer has one feedback link in place of the old floating button.\n",
+      "mergedAt": "2026-12-02T19:14:15Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/55"
+    },
+    {
+      "number": 54,
+      "title": "Find shared settings from any page",
+      "body": "## Updates\n\n- Pages below the home page show the right app status.\n",
+      "mergedAt": "2026-12-02T02:56:00Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/54"
+    },
+    {
+      "number": 53,
+      "title": "Load the zip tool without slowing the page",
+      "body": "## Updates\n\n- The tool that makes zip files loads without holding up the page.\n",
+      "mergedAt": "2026-12-01T21:04:13Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/53"
+    },
+    {
+      "number": 52,
+      "title": "Keep pages still while data loads",
+      "body": "## Updates\n\n- Content that loads with data no longer pushes what is on screen.\n",
+      "mergedAt": "2026-12-01T18:16:48Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/52"
+    },
+    {
+      "number": 51,
+      "title": "Stop pages from jumping as they load",
+      "body": "## Updates\n\n- Pages no longer jump as they load.\n",
+      "mergedAt": "2026-12-01T17:41:21Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/51"
+    },
+    {
+      "number": 50,
+      "title": "Test the app on every change",
+      "body": "## Updates\n\n- The app's tests run on every change, so a problem shows up before it goes live.\n",
+      "mergedAt": "2026-12-01T00:20:37Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/50"
+    },
+    {
+      "number": 49,
+      "title": "Add a security policy to the page",
+      "body": "## Updates\n\n- The browser only loads what the app is allowed to use.\n- A check keeps the policy from going missing.\n",
+      "mergedAt": "2026-11-30T23:53:28Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/49"
+    },
+    {
+      "number": 48,
+      "title": "Use the same home page layout as the other apps",
+      "body": "## Updates\n\n- The home page looks like the home pages of the other apps.\n",
+      "mergedAt": "2026-11-26T02:51:45Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/48"
+    },
+    {
+      "number": 47,
+      "title": "Make the app checks work on a Mac",
+      "body": "## Updates\n\n- The app checks run on a Mac without stopping early.\n",
+      "mergedAt": "2026-11-26T00:29:25Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/47"
+    },
+    {
+      "number": 46,
+      "title": "Get ready for one shared card",
+      "body": "## Updates\n\n- Nothing changes on screen.\n- Cards are ready to share one look across apps.\n",
+      "mergedAt": "2026-11-25T22:56:51Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/46"
+    },
+    {
+      "number": 45,
+      "title": "Use the shared card look",
+      "body": "## Updates\n\n- Cards have the same sizes as in every other app.\n",
+      "mergedAt": "2026-11-25T22:37:41Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/45"
+    },
+    {
+      "number": 44,
+      "title": "Move About and Updates to the footer",
+      "body": "## Updates\n\n- The header no longer lists About and Updates, since they are in the footer.\n",
+      "mergedAt": "2026-11-25T22:20:00Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/44"
+    },
+    {
+      "number": 43,
+      "title": "Use the newest shared design",
+      "body": "## Updates\n\n- The app uses the newest shared design.\n",
+      "mergedAt": "2026-11-11T00:42:43Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/43"
+    },
+    {
+      "number": 42,
+      "title": "Make the main buttons Marin blue",
+      "body": "## Updates\n\n- Main buttons now use Marin blue.\n",
+      "mergedAt": "2026-11-03T00:08:12Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/42"
+    },
+    {
+      "number": 41,
+      "title": "Make Copy and Download work the same everywhere",
+      "body": "## Updates\n\n- Copy and Download menus work the same way as in other apps.\n",
+      "mergedAt": "2026-10-29T23:56:11Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/41"
+    },
+    {
+      "number": 40,
+      "title": "Keep the app's own folder upload",
+      "body": "## Updates\n\n- The app keeps its own way to upload a folder and download the zip.\n",
+      "mergedAt": "2026-10-29T00:25:44Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/40"
+    },
+    {
+      "number": 39,
+      "title": "Add shared Copy and Download tools",
+      "body": "## Updates\n\n- Copy and Download use the same tools as the other apps.\n",
+      "mergedAt": "2026-10-28T23:35:02Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/39"
+    },
+    {
+      "number": 38,
+      "title": "Give buttons on their own a border",
+      "body": "## Updates\n\n- Buttons on their own have a border.\n",
+      "mergedAt": "2026-10-28T21:41:06Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/38"
+    },
+    {
+      "number": 37,
+      "title": "Check the buttons each time the app is checked",
+      "body": "## Updates\n\n- A check makes sure buttons follow the shared design.\n",
+      "mergedAt": "2026-10-22T23:18:35Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/37"
+    },
+    {
+      "number": 36,
+      "title": "Make text on light blue easier to read",
+      "body": "## Updates\n\n- Text on a light blue background is easier to read.\n",
+      "mergedAt": "2026-10-22T23:06:19Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/36"
+    },
+    {
+      "number": 35,
+      "title": "Stop the page from scrolling sideways",
+      "body": "## Updates\n\n- The page no longer scrolls sideways.\n",
+      "mergedAt": "2026-10-22T22:11:36Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/35"
+    },
+    {
+      "number": 34,
+      "title": "Make the Menu button quieter",
+      "body": "## Updates\n\n- The Menu button on small screens has a border and no fill.\n",
+      "mergedAt": "2026-10-22T21:52:53Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/34"
+    },
+    {
+      "number": 33,
+      "title": "Make the buttons match the new look",
+      "body": "## Updates\n\n- Buttons match the new shared look.\n",
+      "mergedAt": "2026-10-22T19:27:11Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/33"
+    },
+    {
+      "number": 32,
+      "title": "Add spaced button groups",
+      "body": "## Updates\n\n- Groups of buttons can sit apart, each with its own border.\n",
+      "mergedAt": "2026-10-22T00:29:36Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/32"
+    },
+    {
+      "number": 31,
+      "title": "Add new action buttons",
+      "body": "## Updates\n\n- Pages can use the new shared action buttons.\n",
+      "mergedAt": "2026-10-21T19:40:01Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/31"
+    },
+    {
+      "number": 30,
+      "title": "Name the app while it loads",
+      "body": "## Updates\n\n- While a section loads it says Loading and the app's name.\n",
+      "mergedAt": "2026-10-13T23:08:08Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/30"
+    },
+    {
+      "number": 29,
+      "title": "Use the newest shared design",
+      "body": "## Updates\n\n- Nothing looks different.\n",
+      "mergedAt": "2026-10-13T22:40:03Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/29"
+    },
+    {
+      "number": 28,
+      "title": "Make the top bar match the footer",
+      "body": "## Updates\n\n- The MarinOS bar at the top has the same colors as the footer, in light and dark mode.\n",
+      "mergedAt": "2026-10-13T22:14:54Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/28"
+    },
+    {
+      "number": 27,
+      "title": "Link the security and access rules once",
+      "body": "## Updates\n\n- The Security part links the contact file once.\n- The access part links its rules once.\n",
+      "mergedAt": "2026-10-13T18:12:20Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/27"
+    },
+    {
+      "number": 26,
+      "title": "Keep the feedback button off the footer",
+      "body": "## Updates\n\n- The feedback button no longer covers footer links.\n- The Beta badge is easier to read in dark mode.\n",
+      "mergedAt": "2026-10-13T18:00:21Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/26"
+    },
+    {
+      "number": 25,
+      "title": "Make the edges of form fields easier to see",
+      "body": "## Updates\n\n- Text boxes, lists, checkboxes and radio buttons have a darker edge in light and dark mode.\n",
+      "mergedAt": "2026-10-13T17:12:27Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/25"
+    },
+    {
+      "number": 24,
+      "title": "Fix Tech links and license names",
+      "body": "## Updates\n\n- The Tech page links to the shared design details and shows full license names.\n",
+      "mergedAt": "2026-10-08T00:17:30Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/24"
+    },
+    {
+      "number": 23,
+      "title": "Say this app uses no outside services",
+      "body": "## Updates\n\n- The Tech page says the app uses no outside services.\n",
+      "mergedAt": "2026-10-07T22:46:01Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/23"
+    },
+    {
+      "number": 22,
+      "title": "Add a Tech page",
+      "body": "## Updates\n\n- The app has a Tech page.\n- It says the app does not use AI.\n",
+      "mergedAt": "2026-10-07T21:43:55Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/22"
+    },
+    {
+      "number": 21,
+      "title": "Show who the app is for",
+      "body": "## Updates\n\n- The Security part says the app is for County staff.\n",
+      "mergedAt": "2026-10-06T20:48:10Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/21"
+    },
+    {
+      "number": 20,
+      "title": "Label the file pickers",
+      "body": "## Updates\n\n- File pickers have labels for screen readers.\n- Picked files show as a list.\n- Blue text is easier to read.\n",
+      "mergedAt": "2026-10-06T19:21:58Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/20"
+    },
+    {
+      "number": 19,
+      "title": "Show the app's access score",
+      "body": "## Updates\n\n- The Accessibility part shows the app's score on Google's access test.\n- The app shows its status beside its name.\n",
+      "mergedAt": "2026-10-05T22:40:14Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/19"
+    },
+    {
+      "number": 18,
+      "title": "Fix two app names in the menu",
+      "body": "## Updates\n\n- The MarinOS menu spells Marin Magic and Marin Docs the right way.\n",
+      "mergedAt": "2026-10-03T00:15:40Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/18"
+    },
+    {
+      "number": 17,
+      "title": "Show the app as Beta",
+      "body": "## Updates\n\n- The app shows Beta, as it does on MarinOS.\n",
+      "mergedAt": "2026-10-02T21:46:28Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/17"
+    },
+    {
+      "number": 16,
+      "title": "Fix the security contact link",
+      "body": "## Updates\n\n- The security contact file is on the live site, and its links work.\n",
+      "mergedAt": "2026-09-26T01:54:35Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/16"
+    },
+    {
+      "number": 15,
+      "title": "Add a Security page",
+      "body": "## Updates\n\n- A Security page explains how the app stays safe and how to report a problem.\n",
+      "mergedAt": "2026-09-26T00:59:28Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/15"
+    },
+    {
+      "number": 14,
+      "title": "Make the Copy button on Updates look like a button",
+      "body": "## Updates\n\n- The Copy button on the Updates page has a clear border and background.\n",
+      "mergedAt": "2026-09-25T19:15:24Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/14"
+    },
+    {
+      "number": 13,
+      "title": "Copy updates with a link back to the app",
+      "body": "## Updates\n\n- A copied update keeps its link and starts with the app name and date.\n",
+      "mergedAt": "2026-09-25T18:27:32Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/13"
+    },
+    {
+      "number": 12,
+      "title": "Fix the weight of the app icon",
+      "body": "## Updates\n\n- The header and tab icons have the same line weight as other icons.\n",
+      "mergedAt": "2026-09-25T16:14:16Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/12"
+    },
+    {
+      "number": 11,
+      "title": "Make the app name go to the home page",
+      "body": "## Updates\n\n- Selecting the app name or icon always goes back to the home page.\n",
+      "mergedAt": "2026-09-25T02:26:15Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/11"
+    },
+    {
+      "number": 10,
+      "title": "Make the menu and form errors work with screen readers",
+      "body": "## Updates\n\n- Screen readers hear when the menu opens and closes.\n- Form errors are read with their field.\n",
+      "mergedAt": "2026-09-25T01:54:50Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/10"
+    },
+    {
+      "number": 9,
+      "title": "Link the app name to the start",
+      "body": "## Updates\n\n- The app name links to the start.\n- The extra Start tab is gone.\n",
+      "mergedAt": "2026-09-25T00:57:16Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/9"
+    },
+    {
+      "number": 8,
+      "title": "Keep the app menu up to date",
+      "body": "## Updates\n\n- The MarinOS menu checks for new apps in the background.\n",
+      "mergedAt": "2026-09-19T02:38:12Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/8"
+    },
+    {
+      "number": 7,
+      "title": "Fix the body font",
+      "body": "## Updates\n\n- Body text shows in Open Sans, the County font.\n",
+      "mergedAt": "2026-09-19T02:17:31Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/7"
+    },
+    {
+      "number": 6,
+      "title": "Remove an old app from the menu",
+      "body": "## Updates\n\n- An app that no longer exists is gone from the menu.\n",
+      "mergedAt": "2026-09-19T02:00:56Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/6"
+    },
+    {
+      "number": 5,
+      "title": "Match the shared look exactly",
+      "body": "## Updates\n\n- The app's copy of the shared look matches the source.\n",
+      "mergedAt": "2026-09-19T01:54:36Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/5"
+    },
+    {
+      "number": 4,
+      "title": "Redraw the icons of other apps in the menu",
+      "body": "## Updates\n\n- The MarinOS menu shows each app's current icon.\n",
+      "mergedAt": "2026-09-19T01:52:30Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/4"
+    },
+    {
+      "number": 3,
+      "title": "Match the shared page tools",
+      "body": "## Updates\n\n- The app uses the current shared page tools.\n",
+      "mergedAt": "2026-09-18T21:22:47Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/3"
+    },
+    {
+      "number": 2,
+      "title": "Fix the tab icon and menu arrow",
+      "body": "## Updates\n\n- The tab icon and menu arrow look right.\n",
+      "mergedAt": "2026-09-18T21:08:12Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/2"
+    },
+    {
+      "number": 1,
+      "title": "Update the MarinOS menu",
+      "body": "## Updates\n\n- The MarinOS menu at the top matches the one on MarinOS.\n",
+      "mergedAt": "2026-09-14T21:10:28Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/1"
+    }
+  ]
+}

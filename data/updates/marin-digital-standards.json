@@ -1,0 +1,510 @@
+{
+  "repo": "marin-digital-standards",
+  "generatedAt": "2026-12-14T23:38:42.396Z",
+  "updates": [
+    {
+      "number": 73,
+      "title": "Note that app updates come from a saved daily list",
+      "body": "## Updates\n- The approved list notes that updates now come from a saved daily list.\n- Contact with GitHub from your browser ends once every app has the new version.",
+      "mergedAt": "2026-12-14T23:37:58Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/73"
+    },
+    {
+      "number": 72,
+      "title": "Approve the weekly MarinOS jobs in their new home",
+      "body": "## Updates\n- The weekly accessibility scan and tech facts job now run from the shared data project.\n- The two outside services they call are approved there instead.\n- The testing guide says where the scores are published now.",
+      "mergedAt": "2026-12-14T22:16:28Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/72"
+    },
+    {
+      "number": 71,
+      "title": "Approve fixed versions of two packages",
+      "body": "## Updates\n- Approves the new version of the image library our tests use. The old one had 12 known flaws.\n- Approves a fixed version of a package that comes with the page reader. The old one had 8 known flaws.",
+      "mergedAt": "2026-12-14T21:46:13Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/71"
+    },
+    {
+      "number": 70,
+      "title": "Explain the weekly security check",
+      "body": "## Updates\n- The policy now says what the weekly check does and that a failed run is the alert.\n- Each library file names its package, so the check can look it up.\n- A flaw that does not affect us can be set aside until a date, with a reason.",
+      "mergedAt": "2026-12-14T21:37:46Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/70"
+    },
+    {
+      "number": 69,
+      "title": "Approve the PDF reader for budget books",
+      "body": "## Updates\n\n- The approved list now includes the PDF reader used to read County budget books",
+      "mergedAt": "2026-12-11T19:18:32Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/69"
+    },
+    {
+      "number": 68,
+      "title": "Add a policy and an approved list for outside code",
+      "body": "## Updates\n\n- The policy says what to try first, how to ask for outside code and who decides.\n- The approved list names each item, its version, its license and why we use it.\n- Temporary approvals have an end date",
+      "mergedAt": "2026-12-11T18:50:59Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/68"
+    },
+    {
+      "number": 67,
+      "title": "Add rules for the Updates page",
+      "body": "## Updates\n\n- Change titles and lists now follow one plain-language rule.\n- The rule says which words to leave out and how short to keep each point",
+      "mergedAt": "2026-12-10T19:19:29Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/67"
+    },
+    {
+      "number": 66,
+      "title": "Set one standard for app, card and page descriptions",
+      "body": "",
+      "mergedAt": "2026-12-10T00:14:37Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/66"
+    },
+    {
+      "number": 65,
+      "title": "Describe the one results line above every list",
+      "body": "Every list now has the same line: when the data was last updated, how many results there are, and which filters are on. This replaces the old Showing line.",
+      "mergedAt": "2026-12-09T20:44:56Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/65"
+    },
+    {
+      "number": 64,
+      "title": "Copy and Download offer the same formats everywhere: Markdown whereve…",
+      "body": "…r there are words, JSON wherever there is data, and a chart's data next to its picture.",
+      "mergedAt": "2026-12-09T19:29:30Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/64"
+    },
+    {
+      "number": 63,
+      "title": "Describe the footer as the app's links first with one MarinOS link below",
+      "body": "",
+      "mergedAt": "2026-12-09T18:46:25Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/63"
+    },
+    {
+      "number": 62,
+      "title": "Card accessibility",
+      "body": "",
+      "mergedAt": "2026-12-09T01:31:44Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/62"
+    },
+    {
+      "number": 61,
+      "title": "Set one standard for cards and the pages they open",
+      "body": "Cards look and work the same in every app. So do the pages they open and the way people compare things.",
+      "mergedAt": "2026-12-09T00:51:33Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/61"
+    },
+    {
+      "number": 60,
+      "title": "Set one standard for search",
+      "body": "Search works the same way in every app.",
+      "mergedAt": "2026-12-08T20:49:42Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/60"
+    },
+    {
+      "number": 59,
+      "title": "Toolbar buttons only",
+      "body": "",
+      "mergedAt": "2026-12-08T18:10:24Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/59"
+    },
+    {
+      "number": 58,
+      "title": "Say that section links must take people to the section",
+      "body": "",
+      "mergedAt": "2026-12-08T01:06:07Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/58"
+    },
+    {
+      "number": 57,
+      "title": "Use Marin Chat in the page title example",
+      "body": "",
+      "mergedAt": "2026-12-08T00:43:21Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/57"
+    },
+    {
+      "number": 56,
+      "title": "Add the spec standard",
+      "body": "The rules for a project specification now live with the other standards. The rules are the same as before.",
+      "mergedAt": "2026-12-07T23:58:46Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/56"
+    },
+    {
+      "number": 55,
+      "title": "Say to draw a long list once when the page loads",
+      "body": "",
+      "mergedAt": "2026-12-07T23:12:39Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/55"
+    },
+    {
+      "number": 54,
+      "title": "Keep Share, Bookmark and Print when another view replaces a list of r…",
+      "body": "…esults",
+      "mergedAt": "2026-12-07T21:47:55Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/54"
+    },
+    {
+      "number": 53,
+      "title": "Say that Sort and the action buttons share one toolbar above results,…",
+      "body": "… and search home pages have no buttons",
+      "mergedAt": "2026-12-07T19:44:20Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/53"
+    },
+    {
+      "number": 52,
+      "title": "Sort buttons come from one shared component",
+      "body": "",
+      "mergedAt": "2026-12-04T22:50:19Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/52"
+    },
+    {
+      "number": 51,
+      "title": "Action buttons",
+      "body": "",
+      "mergedAt": "2026-12-04T21:42:00Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/51"
+    },
+    {
+      "number": 50,
+      "title": "Add the rule that every link says what it does, with the icons for ea…",
+      "body": "…ch kind of link",
+      "mergedAt": "2026-12-04T01:28:47Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/50"
+    },
+    {
+      "number": 49,
+      "title": "Add the Mentions PageSpeed score to the change log",
+      "body": "",
+      "mergedAt": "2026-12-03T23:51:40Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/49"
+    },
+    {
+      "number": 48,
+      "title": "Let a step wait for the input it needs",
+      "body": "In a tool app a step is done only when its input is there, and a step that needs a file says so with a link back. Guided processes count earlier steps as done, as before.",
+      "mergedAt": "2026-12-03T17:19:06Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/48"
+    },
+    {
+      "number": 47,
+      "title": "Say how browser tab titles and links to other apps read",
+      "body": "",
+      "mergedAt": "2026-12-03T02:34:53Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/47"
+    },
+    {
+      "number": 46,
+      "title": "Description style",
+      "body": "",
+      "mergedAt": "2026-12-03T01:46:44Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/46"
+    },
+    {
+      "number": 45,
+      "title": "Add the sweep to the checklist for replacing a component",
+      "body": "",
+      "mergedAt": "2026-12-02T22:31:59Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/45"
+    },
+    {
+      "number": 44,
+      "title": "Remove the retired site header from the sticky header rule",
+      "body": "",
+      "mergedAt": "2026-12-02T21:53:58Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/44"
+    },
+    {
+      "number": 43,
+      "title": "Add a standard for removing the old version when a shared component i…",
+      "body": "…s replaced",
+      "mergedAt": "2026-12-02T21:12:38Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/43"
+    },
+    {
+      "number": 42,
+      "title": "Add the footer and focus-obscured rules to the accessibility standard",
+      "body": "",
+      "mergedAt": "2026-12-02T20:32:18Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/42"
+    },
+    {
+      "number": 41,
+      "title": "Describe the footer feedback link and the app-url and feedback-url se…",
+      "body": "…ttings",
+      "mergedAt": "2026-12-02T19:09:00Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/41"
+    },
+    {
+      "number": 40,
+      "title": "Describe putting the first items of large data in the page",
+      "body": "",
+      "mergedAt": "2026-12-01T22:05:26Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/40"
+    },
+    {
+      "number": 39,
+      "title": "Add rules for large data and loading libraries when used",
+      "body": "",
+      "mergedAt": "2026-12-01T21:47:24Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/39"
+    },
+    {
+      "number": 38,
+      "title": "Add rules for long lists and slow data",
+      "body": "",
+      "mergedAt": "2026-12-01T19:43:46Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/38"
+    },
+    {
+      "number": 37,
+      "title": "Add rules for page loading and accessible page structure",
+      "body": "",
+      "mergedAt": "2026-12-01T18:21:58Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/37"
+    },
+    {
+      "number": 36,
+      "title": "Add a rule for where plans live",
+      "body": "A plan now goes in a plans folder and is deleted once the work is built. A committed plan is public, so it holds no passwords or personal information.",
+      "mergedAt": "2026-12-01T01:23:31Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/36"
+    },
+    {
+      "number": 35,
+      "title": "Say that a page with its own title has one heading",
+      "body": "",
+      "mergedAt": "2026-11-25T23:29:19Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/35"
+    },
+    {
+      "number": 34,
+      "title": "Say how a card changes its colors and when it may have more padding",
+      "body": "",
+      "mergedAt": "2026-11-25T22:59:16Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/34"
+    },
+    {
+      "number": 33,
+      "title": "Describe cards: one surface, three sizes, and one record card",
+      "body": "",
+      "mergedAt": "2026-11-25T22:38:47Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/33"
+    },
+    {
+      "number": 32,
+      "title": "Describe the app header, heading sizes, MarinOS menu and room below t…",
+      "body": "…he page",
+      "mergedAt": "2026-11-25T21:54:56Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/32"
+    },
+    {
+      "number": 31,
+      "title": "Steps layout",
+      "body": "",
+      "mergedAt": "2026-11-25T20:49:06Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/31"
+    },
+    {
+      "number": 30,
+      "title": "Say that filters can be combined unless the choices exclude each other",
+      "body": "",
+      "mergedAt": "2026-11-20T22:27:25Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/30"
+    },
+    {
+      "number": 29,
+      "title": "Say that a filter column is drawn from one file per app, and only whe…",
+      "body": "…re there is a list to filter",
+      "mergedAt": "2026-11-20T22:07:57Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/29"
+    },
+    {
+      "number": 28,
+      "title": "Add names for places, facilities and events",
+      "body": "Adds a short list of names for places, facilities, venues and events, with how each is written and what its group is called. Explains when to say map point and when to say address.",
+      "mergedAt": "2026-11-19T21:17:01Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/28"
+    },
+    {
+      "number": 27,
+      "title": "Say that agencies run A to Z and Stats follows the filter",
+      "body": "Service areas, departments and agencies are listed in alphabetical order. A summary of the whole shows under Stats only when nothing is filtered.",
+      "mergedAt": "2026-11-13T23:32:02Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/27"
+    },
+    {
+      "number": 26,
+      "title": "Write down how filters, sorting and the Showing line work",
+      "body": "Every page with a filter column beside a list should look and work the same. Adds the rules for the filter title, search, sort buttons, Reset, the Showing line and sharing the address",
+      "mergedAt": "2026-11-10T19:55:17Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/26"
+    },
+    {
+      "number": 25,
+      "title": "Note that the shell now sizes the step arrow",
+      "body": "Updates the change note about step buttons.",
+      "mergedAt": "2026-11-03T00:05:20Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/25"
+    },
+    {
+      "number": 24,
+      "title": "Add rules for step buttons and the main button color",
+      "body": "Next in a step flow is the one solid button. It keeps its words and ends with an arrow. Previous is a quiet icon button.\n\nThe main button is Marin blue.",
+      "mergedAt": "2026-11-02T23:39:51Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/24"
+    },
+    {
+      "number": 23,
+      "title": "Say that every Copy offers Text, HTML and Markdown and that Copy link uses the link icon",
+      "body": "The interaction standard now says every Copy button offers Text, HTML and Markdown in that order, that the button for copying an address is Copy link with the link icon, and where the Previous and Next arrows go",
+      "mergedAt": "2026-10-29T21:33:01Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/23"
+    },
+    {
+      "number": 22,
+      "title": "Add a standard for text, characters, copy and upload",
+      "body": "This adds one page that says how apps should handle copied text, odd characters, saved files and uploads",
+      "mergedAt": "2026-10-28T23:24:31Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/22"
+    },
+    {
+      "number": 21,
+      "title": "Say when buttons keep words and when they are solid",
+      "body": "",
+      "mergedAt": "2026-10-22T18:36:43Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/21"
+    },
+    {
+      "number": 20,
+      "title": "Add button, search, and writing rules",
+      "body": "",
+      "mergedAt": "2026-10-22T00:04:50Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/20"
+    },
+    {
+      "number": 19,
+      "title": "Say that forms should only hold form functions",
+      "body": "",
+      "mergedAt": "2026-10-21T18:51:28Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/19"
+    },
+    {
+      "number": 18,
+      "title": "Add a rule for hiding the filter panel",
+      "body": "Pages with a filter panel beside the results can now let people hide it at any screen width. Hiding the panel never changes the filters. The page still says which filters are on, the button keeps its name and shows its state, and the hidden panel is skipped when tabbing. Anything sized by the results measures itself again.",
+      "mergedAt": "2026-10-19T23:19:51Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/18"
+    },
+    {
+      "number": 17,
+      "title": "Add map clusters and the full window to the accessibility mapping",
+      "body": "The accessibility mapping now has two rows for maps. One covers a map cluster that has a name, works with Enter and Space, and keeps focus when it splits. The other covers a full window map that has a name, closes with Escape, and returns focus.\n\nThe map accessibility page now says the list of locations can be a list or a dropdown in alphabetical order that starts on all locations.",
+      "mergedAt": "2026-10-19T21:54:31Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/17"
+    },
+    {
+      "number": 16,
+      "title": "Add map clusters and a full window view to the map standards",
+      "body": "The map standards now cover grouping nearby pins into numbered clusters. A cluster looks the same everywhere, shows its count as text, and says what it holds. Choosing a cluster zooms in.\n\nThe standards also cover a full window view that fills the browser window. It closes with a visible button and the Escape key, and it returns the person to where they were. The accessibility rules and testing steps for both are included.",
+      "mergedAt": "2026-10-19T20:13:15Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/16"
+    },
+    {
+      "number": 15,
+      "title": "Add standards for maps",
+      "body": "Maps in Marin products now have written rules. They cover when to use a map, how to handle places and map points, which map background to choose, how pins and details should work, and how to show what is not on the map.\n\nThere are also accessibility rules for maps. They cover keyboard use, screen readers, a text list of places, touch, scrolling, and testing. The security and outside-services pages explain how to add a map background host.",
+      "mergedAt": "2026-10-19T19:07:23Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/15"
+    },
+    {
+      "number": 14,
+      "title": "Add standards for learning content",
+      "body": "Notes, the decks built from them, and quizzes now have written rules. They cover the parts of a note, the writing rules, deck and quiz limits, and the rule that examples and sources are never made up.",
+      "mergedAt": "2026-10-15T22:36:12Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/14"
+    },
+    {
+      "number": 13,
+      "title": "Add a rule against the word view in button and link text",
+      "body": "Name the action or place instead. A card with one place to go can make its title the link.",
+      "mergedAt": "2026-10-14T22:39:10Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/13"
+    },
+    {
+      "number": 12,
+      "title": "Let library demo pages keep the shell's Security tab",
+      "body": "A demo page for a library can keep the Security tab and footer link that the shared app shell adds. It does not need to remove them.",
+      "mergedAt": "2026-10-06T22:23:58Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/12"
+    },
+    {
+      "number": 11,
+      "title": "Say which repos the security standard covers",
+      "body": "The security standard now says it applies to repos that publish a site people use. Repos that only hold guidance, tools, or code for other repos are not covered.",
+      "mergedAt": "2026-10-06T22:09:29Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/11"
+    },
+    {
+      "number": 10,
+      "title": "Explain how security profiles match who an app is for",
+      "body": "Each security profile now says which audience it fits. The Security section shows who the app is for straight from the app's own settings, so the two always match.",
+      "mergedAt": "2026-10-06T21:51:47Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/10"
+    },
+    {
+      "number": 9,
+      "title": "Add accessibility rules we learned from fixing apps",
+      "body": "Adds rules for tabs and arrow keys, hidden file pickers, labels on page parts, blue text on light blue, checking light and dark mode, and running the Lighthouse score check.",
+      "mergedAt": "2026-10-06T19:22:16Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/9"
+    },
+    {
+      "number": 8,
+      "title": "Add an MIT license",
+      "body": "This repo didn't have a license file. It's MIT now, matching the rest of the Marin ecosystem.",
+      "mergedAt": "2026-10-03T00:15:02Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/8"
+    },
+    {
+      "number": 7,
+      "title": "Add the security rules for MarinOS apps",
+      "body": "This explains what security rules MarinOS apps should follow, and what's possible given how the apps are hosted.",
+      "mergedAt": "2026-09-26T00:58:43Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/7"
+    },
+    {
+      "number": 6,
+      "title": "Document canvas-chart and repeated-control accessibility requirements",
+      "body": "Two patterns found and fixed in marin-mentions' Stats feature: canvas charts have no inherent accessible content and need a real, data-driven text alternative; a control that repeats once per list item needs a distinguishing accessible name, not identical generic text on every instance. Also documents that ARIA role/state must match a control's actual behavior, not a claimed pattern it doesn't fully implement.",
+      "mergedAt": "2026-09-22T23:10:56Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/6"
+    },
+    {
+      "number": 5,
+      "title": "Clarify the MarinOS mark itself is Lucide, no hand-drawn exceptions",
+      "body": "Was silently left as a hand-drawn shape when this standard was first written — now redrawn as layout-grid everywhere it appears.",
+      "mergedAt": "2026-09-19T01:53:51Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/5"
+    },
+    {
+      "number": 4,
+      "title": "Add the Lucide iconography standard",
+      "body": "New brand/iconography.md: Lucide is the approved icon system, self-hosted the same way Open Sans already is, with one icon per app reused across its header, favicon, and marin-os/catalog.json entry. Linked from runtime-dependencies.md, which already forbade CDN icon libraries but had nothing to point to yet.",
+      "mergedAt": "2026-09-18T20:07:27Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/4"
+    },
+    {
+      "number": 3,
+      "title": "Add page-level navigation sticky-positioning standard",
+      "body": "Prompted by removing position: sticky from marin-ui's docs-shell header. This document already said to add a standard here once a genuine cross-product one emerged.",
+      "mergedAt": "2026-08-27T23:31:02Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/3"
+    },
+    {
+      "number": 1,
+      "title": "Update marinos reference to marin-os after repo rename",
+      "body": "",
+      "mergedAt": "2026-08-14T16:33:16Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/1"
+    }
+  ]
+}
