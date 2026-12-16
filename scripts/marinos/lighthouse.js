@@ -25,7 +25,7 @@
 const fs = require("fs");
 const path = require("path");
 
-const { catalogPath, lighthousePath: dataPath } = require("./paths");
+const { listedCatalog, lighthousePath: dataPath } = require("./paths");
 
 const API = "https://www.googleapis.com/pagespeedonline/v5/runPagespeed";
 const SELF = { id: "marin-os", name: "MarinOS", url: "https://marincountygov.github.io/marin-os/" };
@@ -206,7 +206,7 @@ function readExisting() {
 
 async function main() {
   const args = parseArgs(process.argv.slice(2));
-  const catalog = JSON.parse(fs.readFileSync(catalogPath, "utf8"));
+  const catalog = listedCatalog();
   const apps = [SELF, ...catalog.map(({ id, name, url }) => ({ id, name, url }))];
 
   const targets = args.app ? apps.filter((app) => app.id === args.app) : apps;

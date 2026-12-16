@@ -8,7 +8,7 @@ const fs = require("fs");
 const path = require("path");
 const { summarizeSpdx, RUNS } = require("./tech");
 
-const { catalogPath, componentsPath, dataDir, techPath: dataPath } = require("./paths");
+const { listedCatalog, componentsPath, dataDir, techPath: dataPath } = require("./paths");
 const PART_STATUSES = ["success", "none-detected", "unavailable"];
 const SECRET = /gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|Bearer\s+[A-Za-z0-9._-]{20,}/;
 
@@ -25,7 +25,7 @@ function main() {
   if (!data.apps || typeof data.apps !== "object") errors.push('"apps" must be an object keyed by catalog id.');
   else {
     const components = JSON.parse(fs.readFileSync(componentsPath, "utf8"));
-    const ids = ["marin-os", ...JSON.parse(fs.readFileSync(catalogPath, "utf8")).map((a) => a.id), ...components.map((c) => c.id)];
+    const ids = ["marin-os", ...listedCatalog().map((a) => a.id), ...components.map((c) => c.id)];
     for (const c of components) {
       const e = data.apps[c.id];
       if (e && (e.kind !== "component" || e.name !== c.name)) errors.push(`"${c.id}" must be marked kind "component" with the name "${c.name}".`);
