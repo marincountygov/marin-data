@@ -1,7 +1,14 @@
 {
   "repo": "marin-os",
-  "generatedAt": "2026-12-16T06:33:41.378Z",
+  "generatedAt": "2026-12-16T21:42:47.905Z",
   "updates": [
+    {
+      "number": 135,
+      "title": "List the web address of every MarinOS site",
+      "body": "## Updates\n\n- The app list now has the web address of every MarinOS site, so any app can move to a new address.\n- Six sites are in the list but stay hidden, so MarinOS shows the same apps as before.\n",
+      "mergedAt": "2026-12-16T20:37:19Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/135"
+    },
     {
       "number": 134,
       "title": "Move to the latest shared update",
@@ -92,13 +99,6 @@
       "body": "## Updates\n\n- Updates show each merged change once, with its title linked to it.\n- The page shows 10 at first, and a button adds 10 more, up to 100.\n- New changes get a check that flags hard-to-read titles and lists.\n",
       "mergedAt": "2026-12-10T19:56:10Z",
       "url": "https://github.com/marincountygov/marin-os/pull/122"
-    },
-    {
-      "number": 109,
-      "title": "Add Copy and Share buttons to every MarinOS page",
-      "body": "## Updates\n\n- Every MarinOS page has the same Copy and Share buttons.\n- The first press on a Title column sorts from Z to A.\n",
-      "mergedAt": "2026-12-05T02:16:57Z",
-      "url": "https://github.com/marincountygov/marin-os/pull/109"
     },
     {
       "number": 108,

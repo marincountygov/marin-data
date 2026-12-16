@@ -1,7 +1,14 @@
 {
   "repo": "marin-data",
-  "generatedAt": "2026-12-16T06:33:27.749Z",
+  "generatedAt": "2026-12-16T21:42:34.778Z",
   "updates": [
+    {
+      "number": 62,
+      "title": "Leave hidden sites out of the weekly app reports",
+      "body": "## Updates\n\n- The weekly accessibility and tech reports skip sites that MarinOS keeps hidden.\n- Hidden sites are in the app list only so other apps can find their web address.\n",
+      "mergedAt": "2026-12-16T20:37:16Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/62"
+    },
     {
       "number": 61,
       "title": "Fix two notes about Mentions monitors",

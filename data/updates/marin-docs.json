@@ -1,7 +1,14 @@
 {
   "repo": "marin-docs",
-  "generatedAt": "2026-12-16T06:33:30.613Z",
+  "generatedAt": "2026-12-16T21:42:37.427Z",
   "updates": [
+    {
+      "number": 150,
+      "title": "Show the date regulations were last checked",
+      "body": "## Updates\n\n- Each regulation page now shows the date its text was last checked.\n- The page tests now expect that date, so the daily data update passes again.",
+      "mergedAt": "2026-12-16T16:26:31Z",
+      "url": "https://github.com/marincountygov/marin-docs/pull/150"
+    },
     {
       "number": 149,
       "title": "Move to the latest shared update",
@@ -85,13 +92,6 @@
       "body": "## Updates\n\n- Updates show each merged change once, with its title linked to it.\n- The page shows 10 at first, and a button adds 10 more, up to 100.\n- New changes get a check that flags hard-to-read titles and lists.\n",
       "mergedAt": "2026-12-10T19:54:42Z",
       "url": "https://github.com/marincountygov/marin-docs/pull/138"
-    },
-    {
-      "number": 126,
-      "title": "Show page buttons as icons only",
-      "body": "## Updates\n\n- Copy, Download and Share show as icons, with their names for screen readers.\n",
-      "mergedAt": "2026-12-04T22:55:12Z",
-      "url": "https://github.com/marincountygov/marin-docs/pull/126"
     },
     {
       "number": 125,

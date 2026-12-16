@@ -1,7 +1,14 @@
 {
   "repo": "marin-app-shell",
-  "generatedAt": "2026-12-16T06:33:18.437Z",
+  "generatedAt": "2026-12-16T21:42:25.573Z",
   "updates": [
+    {
+      "number": 150,
+      "title": "Read every MarinOS web address from one app list",
+      "body": "## Updates\n\n- Apps find every MarinOS web address in one app list, so an app can move without breaking links.\n- The MarinOS menu no longer links to an app that does not exist.\n- Search keeps your words marked when a result opens an app at a different web address.\n- A new check finds web addresses that were typed into an app by hand.\n",
+      "mergedAt": "2026-12-16T20:42:42Z",
+      "url": "https://github.com/marincountygov/marin-app-shell/pull/150"
+    },
     {
       "number": 149,
       "title": "Update chart notes after the charts plan was removed",
@@ -694,13 +701,6 @@
       "body": "## Summary\n\nDescribe the shell change and whether it changes the public component API.\n\n## Compatibility\n\n- [ ] Existing component names and required attributes remain compatible, or the major version is incremented.\n- [ ] `dist/` was regenerated with `./scripts/build.sh`.\n- [ ] `./scripts/check.sh` passes.\n- [ ] Root demonstration reviewed in light and dark color schemes.\n- [ ] Keyboard interaction and responsive navigation tested.\n\n## Documentation\n\n- [ ] README and component documentation updated.\n- [ ] CHANGELOG updated.\n- [ ] Migration guidance added for any application-facing change.\n\n- [ ] Pinned brand/asset inputs and required local font hashes verified.\n- [ ] Real rendered fonts and Lucide icon parity checked.\n- [ ] Installer preservation, preflight and rollback tests passed.\n- [ ] Browser fixture versus HTTP/deployed checks reported accurately.\n",
       "mergedAt": "2026-11-25T21:54:49Z",
       "url": "https://github.com/marincountygov/marin-app-shell/pull/51"
-    },
-    {
-      "number": 50,
-      "title": "Steps layout",
-      "body": "## Summary\n\nDescribe the shell change and whether it changes the public component API.\n\n## Compatibility\n\n- [ ] Existing component names and required attributes remain compatible, or the major version is incremented.\n- [ ] `dist/` was regenerated with `./scripts/build.sh`.\n- [ ] `./scripts/check.sh` passes.\n- [ ] Root demonstration reviewed in light and dark color schemes.\n- [ ] Keyboard interaction and responsive navigation tested.\n\n## Documentation\n\n- [ ] README and component documentation updated.\n- [ ] CHANGELOG updated.\n- [ ] Migration guidance added for any application-facing change.\n\n- [ ] Pinned brand/asset inputs and required local font hashes verified.\n- [ ] Real rendered fonts and Lucide icon parity checked.\n- [ ] Installer preservation, preflight and rollback tests passed.\n- [ ] Browser fixture versus HTTP/deployed checks reported accurately.\n",
-      "mergedAt": "2026-11-25T21:03:44Z",
-      "url": "https://github.com/marincountygov/marin-app-shell/pull/50"
     }
   ]
 }

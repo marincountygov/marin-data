@@ -1,7 +1,14 @@
 {
   "repo": "marin-ui",
-  "generatedAt": "2026-12-16T06:33:49.279Z",
+  "generatedAt": "2026-12-16T21:42:55.584Z",
   "updates": [
+    {
+      "number": 183,
+      "title": "Explain how search words reach another web address",
+      "body": "## Updates\n\n- The guide explains how search words reach a page at a different web address.\n",
+      "mergedAt": "2026-12-16T20:42:51Z",
+      "url": "https://github.com/marincountygov/marin-ui/pull/183"
+    },
     {
       "number": 182,
       "title": "Remove the finished charts plan",
@@ -141,13 +148,6 @@
       "body": "## Updates\n\n- An older updates list that no page used is gone.\n- The Updates page in every app lists merged changes, 10 at a time.\n",
       "mergedAt": "2026-12-10T19:57:26Z",
       "url": "https://github.com/marincountygov/marin-ui/pull/163"
-    },
-    {
-      "number": 143,
-      "title": "Let long email addresses wrap",
-      "body": "## Updates\n\n- Long email addresses wrap on small screens.\n- The guide explains offline use.\n- Two new icons are added.\n",
-      "mergedAt": "2026-12-07T19:56:40Z",
-      "url": "https://github.com/marincountygov/marin-ui/pull/143"
     },
     {
       "number": 142,
