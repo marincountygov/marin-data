@@ -1,7 +1,35 @@
 {
   "repo": "marin-docs",
-  "generatedAt": "2026-12-14T23:38:43.870Z",
+  "generatedAt": "2026-12-16T06:33:30.613Z",
   "updates": [
+    {
+      "number": 149,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Our checks now fail if an outside chart library is added.\n- Chart names stay inside the chart on narrow screens with large text.\n",
+      "mergedAt": "2026-12-16T00:00:39Z",
+      "url": "https://github.com/marincountygov/marin-docs/pull/149"
+    },
+    {
+      "number": 148,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Pages can now draw charts with a small shared file instead of a large outside one.\n- Each chart can say its main result and show its numbers in a table.\n",
+      "mergedAt": "2026-12-15T20:20:37Z",
+      "url": "https://github.com/marincountygov/marin-docs/pull/148"
+    },
+    {
+      "number": 147,
+      "title": "Take out a chart tool we did not use",
+      "body": "## Updates\n- We took out a chart tool this site did not use.\n",
+      "mergedAt": "2026-12-15T19:09:50Z",
+      "url": "https://github.com/marincountygov/marin-docs/pull/147"
+    },
+    {
+      "number": 146,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- The Updates page reads a list saved once a day.\n- Your browser no longer contacts GitHub to show updates.",
+      "mergedAt": "2026-12-15T00:28:54Z",
+      "url": "https://github.com/marincountygov/marin-docs/pull/146"
+    },
     {
       "number": 145,
       "title": "Move to the latest shared update",
@@ -57,34 +85,6 @@
       "body": "## Updates\n\n- Updates show each merged change once, with its title linked to it.\n- The page shows 10 at first, and a button adds 10 more, up to 100.\n- New changes get a check that flags hard-to-read titles and lists.\n",
       "mergedAt": "2026-12-10T19:54:42Z",
       "url": "https://github.com/marincountygov/marin-docs/pull/138"
-    },
-    {
-      "number": 130,
-      "title": "Give search its own page",
-      "body": "## Updates\n\n- Search works the same way as in Marin Pulse.\n- Press Enter to see every result on a page you can share.\n- Rule pages fit small phones better.\n",
-      "mergedAt": "2026-12-08T21:20:03Z",
-      "url": "https://github.com/marincountygov/marin-docs/pull/130"
-    },
-    {
-      "number": 129,
-      "title": "Put the Reset button beside the filter title",
-      "body": "## Updates\n\n- The Reset button is in one place: the filter column, beside its title.\n",
-      "mergedAt": "2026-12-08T19:47:49Z",
-      "url": "https://github.com/marincountygov/marin-docs/pull/129"
-    },
-    {
-      "number": 128,
-      "title": "Take the page buttons off the search home page",
-      "body": "## Updates\n\n- The search home page no longer shows Copy and Download buttons.\n",
-      "mergedAt": "2026-12-07T21:32:32Z",
-      "url": "https://github.com/marincountygov/marin-docs/pull/128"
-    },
-    {
-      "number": 127,
-      "title": "Fix the size of the step buttons",
-      "body": "## Updates\n\n- The Previous and Next buttons are the right size again.\n",
-      "mergedAt": "2026-12-05T03:29:58Z",
-      "url": "https://github.com/marincountygov/marin-docs/pull/127"
     },
     {
       "number": 126,

@@ -1,7 +1,77 @@
 {
   "repo": "marin-ui",
-  "generatedAt": "2026-12-14T23:39:03.194Z",
+  "generatedAt": "2026-12-16T06:33:49.279Z",
   "updates": [
+    {
+      "number": 182,
+      "title": "Remove the finished charts plan",
+      "body": "## Updates\n\n- The finished charts plan is removed, since only Marin Budget work is left.",
+      "mergedAt": "2026-12-16T00:41:35Z",
+      "url": "https://github.com/marincountygov/marin-ui/pull/182"
+    },
+    {
+      "number": 181,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Our checks now fail if an outside chart library is added.\n- Chart names stay inside the chart on narrow screens with large text.\n",
+      "mergedAt": "2026-12-15T23:59:58Z",
+      "url": "https://github.com/marincountygov/marin-ui/pull/181"
+    },
+    {
+      "number": 180,
+      "title": "Release the chart text fixes",
+      "body": "## Updates\n- Long series names wrap inside the chart on narrow screens with large text.\n- Names under a chart no longer touch the lowest axis number.\n- The old chart library copy is gone.\n",
+      "mergedAt": "2026-12-15T23:57:20Z",
+      "url": "https://github.com/marincountygov/marin-ui/pull/180"
+    },
+    {
+      "number": 179,
+      "title": "Remove the old chart library",
+      "body": "## Updates\n- We removed our stored copy of the old chart library, since no app needs it now.\n- Our checks now fail if a chart library comes back.\n- The charts plan now shows the Census move as done and this step as built.\n",
+      "mergedAt": "2026-12-15T23:35:28Z",
+      "url": "https://github.com/marincountygov/marin-ui/pull/179"
+    },
+    {
+      "number": 178,
+      "title": "Keep chart words whole on narrow screens",
+      "body": "## Updates\n\n- On a narrow screen with large text, a long place name breaks after its hyphen instead of being cut off.\n- The line under a bar chart wraps instead of being cut off.\n- The numbers under a bar chart stay inside the chart and never touch.\n- The charts plan marks Pulse and Links as merged and Census as ready.",
+      "mergedAt": "2026-12-15T23:13:13Z",
+      "url": "https://github.com/marincountygov/marin-ui/pull/178"
+    },
+    {
+      "number": 177,
+      "title": "Keep chart labels whole when text spacing is wider",
+      "body": "## Updates\n\n- Chart labels stay whole when someone makes the space between letters and words wider.\n- Long bar names get enough room for their longest word.",
+      "mergedAt": "2026-12-15T22:39:16Z",
+      "url": "https://github.com/marincountygov/marin-ui/pull/177"
+    },
+    {
+      "number": 176,
+      "title": "Add the Mentions chart results to the charts plan",
+      "body": "## Updates\n\n- The charts plan shows how the Mentions charts did after the switch\n- Every chart in every app gets Copy, Download and Fullscreen buttons\n- The chart guide says how to keep a page from jumping while a chart loads",
+      "mergedAt": "2026-12-15T21:35:36Z",
+      "url": "https://github.com/marincountygov/marin-ui/pull/176"
+    },
+    {
+      "number": 175,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Pages can now draw charts with a small shared file instead of a large outside one.\n- Each chart can say its main result and show its numbers in a table.\n",
+      "mergedAt": "2026-12-15T20:13:27Z",
+      "url": "https://github.com/marincountygov/marin-ui/pull/175"
+    },
+    {
+      "number": 174,
+      "title": "Draw charts with our own small file",
+      "body": "## Updates\n- Charts are drawn by a small shared file instead of a large outside library.\n- Each chart says its main result in a sentence under its title.\n- A closed data table under each chart lists every number and can be sorted.\n- Chart colors come from the County palette and are easy to see in light and dark.\n- Each line or bar group is named on the chart, not by color alone.\n",
+      "mergedAt": "2026-12-15T19:02:21Z",
+      "url": "https://github.com/marincountygov/marin-ui/pull/174"
+    },
+    {
+      "number": 173,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- The Updates page reads a list saved once a day.\n- Your browser no longer contacts GitHub to show updates.",
+      "mergedAt": "2026-12-15T00:27:43Z",
+      "url": "https://github.com/marincountygov/marin-ui/pull/173"
+    },
     {
       "number": 172,
       "title": "Move to the latest shared update",
@@ -71,76 +141,6 @@
       "body": "## Updates\n\n- An older updates list that no page used is gone.\n- The Updates page in every app lists merged changes, 10 at a time.\n",
       "mergedAt": "2026-12-10T19:57:26Z",
       "url": "https://github.com/marincountygov/marin-ui/pull/163"
-    },
-    {
-      "number": 153,
-      "title": "Add one shared card for every app",
-      "body": "## Updates\n\n- Every app can draw the same card.\n- Copy shows only on cards with a description.\n",
-      "mergedAt": "2026-12-09T00:51:05Z",
-      "url": "https://github.com/marincountygov/marin-ui/pull/153"
-    },
-    {
-      "number": 152,
-      "title": "Show an app's own search results first",
-      "body": "## Updates\n\n- A home page search shows the app's own results first.\n- MarinOS still shows the best match first.\n",
-      "mergedAt": "2026-12-08T21:31:01Z",
-      "url": "https://github.com/marincountygov/marin-ui/pull/152"
-    },
-    {
-      "number": 151,
-      "title": "Give search one layout in every app",
-      "body": "## Updates\n\n- Search looks and works the same in every app.\n",
-      "mergedAt": "2026-12-08T20:49:34Z",
-      "url": "https://github.com/marincountygov/marin-ui/pull/151"
-    },
-    {
-      "number": 150,
-      "title": "Put the Reset button beside the filter title",
-      "body": "## Updates\n\n- The Reset button is in one place: the filter column, beside its title.\n",
-      "mergedAt": "2026-12-08T20:05:10Z",
-      "url": "https://github.com/marincountygov/marin-ui/pull/150"
-    },
-    {
-      "number": 149,
-      "title": "Keep only buttons in a button row",
-      "body": "## Updates\n\n- A button row holds only buttons.\n- Reset stays in the filter column.\n",
-      "mergedAt": "2026-12-08T18:10:13Z",
-      "url": "https://github.com/marincountygov/marin-ui/pull/149"
-    },
-    {
-      "number": 148,
-      "title": "Say where an On this page link goes",
-      "body": "## Updates\n\n- The guide says where an On this page link takes people.\n",
-      "mergedAt": "2026-12-08T01:06:01Z",
-      "url": "https://github.com/marincountygov/marin-ui/pull/148"
-    },
-    {
-      "number": 147,
-      "title": "Point to Marin Chat in the steps examples",
-      "body": "## Updates\n\n- The steps examples point to Marin Chat.\n",
-      "mergedAt": "2026-12-08T00:43:15Z",
-      "url": "https://github.com/marincountygov/marin-ui/pull/147"
-    },
-    {
-      "number": 146,
-      "title": "Draw a long list once when the page loads",
-      "body": "## Updates\n\n- The guide says to draw a long list once, when the page loads.\n",
-      "mergedAt": "2026-12-07T23:12:35Z",
-      "url": "https://github.com/marincountygov/marin-ui/pull/146"
-    },
-    {
-      "number": 145,
-      "title": "Keep Share, Bookmark and Print in other views",
-      "body": "## Updates\n\n- Share, Bookmark and Print stay when another view takes the place of a list.\n",
-      "mergedAt": "2026-12-07T21:47:44Z",
-      "url": "https://github.com/marincountygov/marin-ui/pull/145"
-    },
-    {
-      "number": 144,
-      "title": "Wait for a weak connection only once",
-      "body": "## Updates\n\n- The guide says to wait for a weak connection only once when working offline.\n",
-      "mergedAt": "2026-12-07T21:15:14Z",
-      "url": "https://github.com/marincountygov/marin-ui/pull/144"
     },
     {
       "number": 143,

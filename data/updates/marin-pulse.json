@@ -1,7 +1,42 @@
 {
   "repo": "marin-pulse",
-  "generatedAt": "2026-12-14T23:38:56.314Z",
+  "generatedAt": "2026-12-16T06:33:42.663Z",
   "updates": [
+    {
+      "number": 48,
+      "title": "Remove the building projects plan",
+      "body": "## Updates\n\n- We will not list building projects by team for now.",
+      "mergedAt": "2026-12-16T00:41:46Z",
+      "url": "https://github.com/marincountygov/marin-pulse/pull/48"
+    },
+    {
+      "number": 47,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Our checks now fail if an outside chart library is added.\n- Chart names stay inside the chart on narrow screens with large text.\n",
+      "mergedAt": "2026-12-16T00:01:17Z",
+      "url": "https://github.com/marincountygov/marin-pulse/pull/47"
+    },
+    {
+      "number": 46,
+      "title": "Draw charts with the shared chart code",
+      "body": "## Updates\n\n- Charts load faster, with less code.\n- Each chart says its main result in a sentence and has a data table you can open.\n- Every chart has Copy, Download and Fullscreen buttons, and you can download it as an SVG.\n- You can read each value with the arrow keys.\n- The page no longer jumps while charts load.",
+      "mergedAt": "2026-12-15T22:41:17Z",
+      "url": "https://github.com/marincountygov/marin-pulse/pull/46"
+    },
+    {
+      "number": 45,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Copy, download and full screen buttons now sit inside each chart card, beside its title.\n",
+      "mergedAt": "2026-12-15T20:15:08Z",
+      "url": "https://github.com/marincountygov/marin-pulse/pull/45"
+    },
+    {
+      "number": 44,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- The Updates page reads a list saved once a day.\n- Your browser no longer contacts GitHub to show updates.",
+      "mergedAt": "2026-12-15T00:30:34Z",
+      "url": "https://github.com/marincountygov/marin-pulse/pull/44"
+    },
     {
       "number": 43,
       "title": "Move to the latest shared update",

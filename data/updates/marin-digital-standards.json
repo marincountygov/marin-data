@@ -1,7 +1,49 @@
 {
   "repo": "marin-digital-standards",
-  "generatedAt": "2026-12-14T23:38:42.396Z",
+  "generatedAt": "2026-12-16T06:33:29.245Z",
   "updates": [
+    {
+      "number": 79,
+      "title": "Take the old chart library off the approved list",
+      "body": "",
+      "mergedAt": "2026-12-15T23:35:38Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/79"
+    },
+    {
+      "number": 78,
+      "title": "Take Pulse and Links off the Chart.js list",
+      "body": "",
+      "mergedAt": "2026-12-15T22:41:29Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/78"
+    },
+    {
+      "number": 77,
+      "title": "Take Mentions off the Chart.js list",
+      "body": "",
+      "mergedAt": "2026-12-15T21:33:03Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/77"
+    },
+    {
+      "number": 76,
+      "title": "Native charts",
+      "body": "",
+      "mergedAt": "2026-12-15T19:09:53Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/76"
+    },
+    {
+      "number": 75,
+      "title": "Remove three unused tools from the approved list",
+      "body": "## Updates\n\n- Three tools that no app uses now are off the approved list.\n- Adding one back now fails the check.\n",
+      "mergedAt": "2026-12-15T16:39:58Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/75"
+    },
+    {
+      "number": 74,
+      "title": "Only Marin Budget may still contact GitHub for updates",
+      "body": "## Updates\n- Only Marin Budget may still contact GitHub to show updates.\n- Budget is on hold, so it keeps this until it moves to the new version.\n- Any other app that contacts GitHub this way now fails its check.",
+      "mergedAt": "2026-12-15T00:31:11Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/74"
+    },
     {
       "number": 73,
       "title": "Note that app updates come from a saved daily list",

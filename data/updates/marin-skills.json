@@ -1,7 +1,42 @@
 {
   "repo": "marin-skills",
-  "generatedAt": "2026-12-14T23:38:59.128Z",
+  "generatedAt": "2026-12-16T06:33:45.447Z",
   "updates": [
+    {
+      "number": 122,
+      "title": "Note that only Marin Budget still carries Chart.js",
+      "body": "",
+      "mergedAt": "2026-12-16T00:44:57Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/122"
+    },
+    {
+      "number": 121,
+      "title": "Say that apps never add a chart library",
+      "body": "",
+      "mergedAt": "2026-12-15T23:37:53Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/121"
+    },
+    {
+      "number": 120,
+      "title": "Hold both parts of a data-chart card while it loads",
+      "body": "",
+      "mergedAt": "2026-12-15T22:41:35Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/120"
+    },
+    {
+      "number": 119,
+      "title": "Add the chart loading tip to the speed guide",
+      "body": "",
+      "mergedAt": "2026-12-15T21:35:40Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/119"
+    },
+    {
+      "number": 118,
+      "title": "Native charts",
+      "body": "",
+      "mergedAt": "2026-12-15T19:09:56Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/118"
+    },
     {
       "number": 117,
       "title": "Update the local testing note",
@@ -666,41 +701,6 @@
       "body": "There is a new skill for adding a map of places to a Marin app and for reviewing one. It lists the build steps, the checks to run, and the common problems to look for.\n\nThe accessibility review skill has a new part for maps. The app builder, security review, app maintainer, and data visualization skills now point to the map guidance, and the app builder explains how to build an app from a JSON data file.",
       "mergedAt": "2026-10-19T19:07:28Z",
       "url": "https://github.com/marincountygov/marin-skills/pull/23"
-    },
-    {
-      "number": 22,
-      "title": "Add a skill for Marin Learn content",
-      "body": "The skill helps write, build, and check notes, decks, and quizzes. It points to the written standards instead of copying them.",
-      "mergedAt": "2026-10-15T22:36:22Z",
-      "url": "https://github.com/marincountygov/marin-skills/pull/22"
-    },
-    {
-      "number": 21,
-      "title": "Add simple rules for long pages with sections",
-      "body": "Long pages get an On this page list, sections can sit in boxes, and a group of supporting cards can use a quieter card.",
-      "mergedAt": "2026-10-15T22:31:38Z",
-      "url": "https://github.com/marincountygov/marin-skills/pull/21"
-    },
-    {
-      "number": 20,
-      "title": "Add simple rules for links, cards, and back links",
-      "body": "Apps should not use the word view in button or link text. A card with one place to go should make its title the link. Show the way back as a trail of links, not a back button.",
-      "mergedAt": "2026-10-14T22:39:05Z",
-      "url": "https://github.com/marincountygov/marin-skills/pull/20"
-    },
-    {
-      "number": 19,
-      "title": "Write down the loading message rule and the lessons from Reports",
-      "body": "The app builder notes now say every loading message reads \"Loading\" followed by the app's name.\n\nThey also gain a section on apps that make reports: keep the report as data and make it in one place, copy it so Word keeps the tables and links, work out days in Pacific time, treat opened files as untrusted, and keep drafts safe.",
-      "mergedAt": "2026-10-13T23:09:05Z",
-      "url": "https://github.com/marincountygov/marin-skills/pull/19"
-    },
-    {
-      "number": 18,
-      "title": "Bring the app builder notes up to date with what shipped",
-      "body": "The app builder notes now cover the calendar, the detail window, tables for screen readers that are always filled in, larger checkboxes, and the Feedback button that hides near the footer.",
-      "mergedAt": "2026-10-13T18:13:04Z",
-      "url": "https://github.com/marincountygov/marin-skills/pull/18"
     }
   ]
 }

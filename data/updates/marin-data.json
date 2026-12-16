@@ -1,7 +1,14 @@
 {
   "repo": "marin-data",
-  "generatedAt": "2026-12-14T23:38:40.946Z",
+  "generatedAt": "2026-12-16T06:33:27.749Z",
   "updates": [
+    {
+      "number": 61,
+      "title": "Fix two notes about Mentions monitors",
+      "body": "## Updates\n\n- Two notes no longer name a Mentions settings file that is gone.\n",
+      "mergedAt": "2026-12-15T16:42:27Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/61"
+    },
     {
       "number": 60,
       "title": "Save each app's updates every day",

@@ -1,7 +1,35 @@
 {
   "repo": "marin-qr",
-  "generatedAt": "2026-12-14T23:38:57.669Z",
+  "generatedAt": "2026-12-16T06:33:43.999Z",
   "updates": [
+    {
+      "number": 44,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Our checks now fail if an outside chart library is added.\n- Chart names stay inside the chart on narrow screens with large text.\n",
+      "mergedAt": "2026-12-16T00:01:48Z",
+      "url": "https://github.com/marincountygov/marin-qr/pull/44"
+    },
+    {
+      "number": 43,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Pages can now draw charts with a small shared file instead of a large outside one.\n- Each chart can say its main result and show its numbers in a table.\n",
+      "mergedAt": "2026-12-15T20:22:22Z",
+      "url": "https://github.com/marincountygov/marin-qr/pull/43"
+    },
+    {
+      "number": 42,
+      "title": "Check QR codes with one reader in tests",
+      "body": "## Updates\n\n- Tests now check each QR code with one reader instead of two.\n- The tests need less setup, and the app works the same.\n",
+      "mergedAt": "2026-12-15T16:39:28Z",
+      "url": "https://github.com/marincountygov/marin-qr/pull/42"
+    },
+    {
+      "number": 41,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- The Updates page reads a list saved once a day.\n- Your browser no longer contacts GitHub to show updates.",
+      "mergedAt": "2026-12-15T00:30:44Z",
+      "url": "https://github.com/marincountygov/marin-qr/pull/41"
+    },
     {
       "number": 40,
       "title": "Move to the latest shared update",

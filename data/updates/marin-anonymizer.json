@@ -1,7 +1,35 @@
 {
   "repo": "marin-anonymizer",
-  "generatedAt": "2026-12-14T23:38:29.509Z",
+  "generatedAt": "2026-12-16T06:33:16.951Z",
   "updates": [
+    {
+      "number": 79,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Our checks now fail if an outside chart library is added.\n- Chart names stay inside the chart on narrow screens with large text.\n",
+      "mergedAt": "2026-12-16T00:00:09Z",
+      "url": "https://github.com/marincountygov/marin-anonymizer/pull/79"
+    },
+    {
+      "number": 78,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Pages can now draw charts with a small shared file instead of a large outside one.\n- Each chart can say its main result and show its numbers in a table.\n",
+      "mergedAt": "2026-12-15T20:19:19Z",
+      "url": "https://github.com/marincountygov/marin-anonymizer/pull/78"
+    },
+    {
+      "number": 77,
+      "title": "Keep the license notes up to date",
+      "body": "## Updates\n\n- The license notes no longer name an old version of the shared parts every app uses.\n- They point to the file that always has the right version.\n",
+      "mergedAt": "2026-12-15T16:40:17Z",
+      "url": "https://github.com/marincountygov/marin-anonymizer/pull/77"
+    },
+    {
+      "number": 76,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- The Updates page reads a list saved once a day.\n- Your browser no longer contacts GitHub to show updates.",
+      "mergedAt": "2026-12-15T00:28:02Z",
+      "url": "https://github.com/marincountygov/marin-anonymizer/pull/76"
+    },
     {
       "number": 75,
       "title": "Move to the latest shared update",

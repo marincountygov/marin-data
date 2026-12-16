@@ -1,7 +1,42 @@
 {
   "repo": "marin-mentions",
-  "generatedAt": "2026-12-14T23:38:53.497Z",
+  "generatedAt": "2026-12-16T06:33:39.927Z",
   "updates": [
+    {
+      "number": 151,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Our checks now fail if an outside chart library is added.\n- Chart names stay inside the chart on narrow screens with large text.\n",
+      "mergedAt": "2026-12-16T00:02:35Z",
+      "url": "https://github.com/marincountygov/marin-mentions/pull/151"
+    },
+    {
+      "number": 150,
+      "title": "Draw the Stats charts with the shared chart code",
+      "body": "## Updates\n\n- Stats charts load faster and no longer jump around while they load\n- Each chart has a sentence that says what it shows, and a Data table with its numbers\n- Use the arrow keys on a chart to read each value\n- Each chart has Copy, Download and Fullscreen buttons beside its heading",
+      "mergedAt": "2026-12-15T21:32:55Z",
+      "url": "https://github.com/marincountygov/marin-mentions/pull/150"
+    },
+    {
+      "number": 149,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Pages can now draw charts with a small shared file instead of a large outside one.\n- Each chart can say its main result and show its numbers in a table.\n",
+      "mergedAt": "2026-12-15T20:22:01Z",
+      "url": "https://github.com/marincountygov/marin-mentions/pull/149"
+    },
+    {
+      "number": 148,
+      "title": "Keep settings in JSON files",
+      "body": "## Updates\n\n- The settings files are JSON now, so the build needs one less outside tool.\n- Notes about each settings file are in a new guide in the settings folder.\n- What the app shows has not changed.\n",
+      "mergedAt": "2026-12-15T16:39:19Z",
+      "url": "https://github.com/marincountygov/marin-mentions/pull/148"
+    },
+    {
+      "number": 147,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- The Updates page reads a list saved once a day.\n- Your browser no longer contacts GitHub to show updates.",
+      "mergedAt": "2026-12-15T00:30:13Z",
+      "url": "https://github.com/marincountygov/marin-mentions/pull/147"
+    },
     {
       "number": 146,
       "title": "Move to the latest shared update",
@@ -36,41 +71,6 @@
       "body": "## Updates\n\n- Updates show each merged change once, with its title linked to it.\n- The page shows 10 at first, and a button adds 10 more, up to 100.\n- New changes get a check that flags hard-to-read titles and lists.\n",
       "mergedAt": "2026-12-10T19:55:23Z",
       "url": "https://github.com/marincountygov/marin-mentions/pull/142"
-    },
-    {
-      "number": 137,
-      "title": "Fit pages on small screens with large text",
-      "body": "## Updates\n\n- Pages fit narrow screens with large text.\n- Going back returns you to the card you opened.\n",
-      "mergedAt": "2026-12-09T17:23:35Z",
-      "url": "https://github.com/marincountygov/marin-mentions/pull/137"
-    },
-    {
-      "number": 136,
-      "title": "Use the shared cards for stories",
-      "body": "## Updates\n\n- Story cards look and work like the cards in other MarinOS apps.\n- The subject buttons are gone from cards, since the filters do this.\n",
-      "mergedAt": "2026-12-09T02:47:22Z",
-      "url": "https://github.com/marincountygov/marin-mentions/pull/136"
-    },
-    {
-      "number": 135,
-      "title": "Load the page faster by drawing tabs when opened",
-      "body": "## Updates\n\n- Each tab is drawn only when you open it, so the page loads faster.\n",
-      "mergedAt": "2026-12-08T19:23:08Z",
-      "url": "https://github.com/marincountygov/marin-mentions/pull/135"
-    },
-    {
-      "number": 134,
-      "title": "Keep the page still while it loads on a phone",
-      "body": "## Updates\n\n- The page no longer jumps while it loads on a phone.\n",
-      "mergedAt": "2026-12-08T18:48:50Z",
-      "url": "https://github.com/marincountygov/marin-mentions/pull/134"
-    },
-    {
-      "number": 133,
-      "title": "Make the mentions page cleaner",
-      "body": "## Updates\n\n- The page has no pictures and one row of tabs.\n- Pick the copy order with a settings button.\n- Social posts are left out of the main news feed.\n",
-      "mergedAt": "2026-12-08T18:10:04Z",
-      "url": "https://github.com/marincountygov/marin-mentions/pull/133"
     },
     {
       "number": 132,

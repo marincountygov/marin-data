@@ -1,7 +1,35 @@
 {
   "repo": "marin-os",
-  "generatedAt": "2026-12-14T23:38:54.964Z",
+  "generatedAt": "2026-12-16T06:33:41.378Z",
   "updates": [
+    {
+      "number": 134,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Our checks now fail if an outside chart library is added.\n- Chart names stay inside the chart on narrow screens with large text.\n",
+      "mergedAt": "2026-12-16T00:01:10Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/134"
+    },
+    {
+      "number": 133,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Pages can now draw charts with a small shared file instead of a large outside one.\n- Each chart can say its main result and show its numbers in a table.\n",
+      "mergedAt": "2026-12-15T20:22:11Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/133"
+    },
+    {
+      "number": 132,
+      "title": "Keep the license notes up to date",
+      "body": "## Updates\n\n- The license notes no longer name an old version of the shared parts every app uses.\n- They point to the file that always has the right version.\n",
+      "mergedAt": "2026-12-15T16:40:25Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/132"
+    },
+    {
+      "number": 131,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- The Updates page reads a list saved once a day.\n- Your browser no longer contacts GitHub to show updates.",
+      "mergedAt": "2026-12-15T00:30:25Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/131"
+    },
     {
       "number": 130,
       "title": "Move to the latest shared update",
@@ -64,34 +92,6 @@
       "body": "## Updates\n\n- Updates show each merged change once, with its title linked to it.\n- The page shows 10 at first, and a button adds 10 more, up to 100.\n- New changes get a check that flags hard-to-read titles and lists.\n",
       "mergedAt": "2026-12-10T19:56:10Z",
       "url": "https://github.com/marincountygov/marin-os/pull/122"
-    },
-    {
-      "number": 113,
-      "title": "Show Marin Chat in the MarinOS list of apps",
-      "body": "## Updates\n\n- Marin Chat now shows in the MarinOS list of apps.\n",
-      "mergedAt": "2026-12-08T00:42:57Z",
-      "url": "https://github.com/marincountygov/marin-os/pull/113"
-    },
-    {
-      "number": 112,
-      "title": "Take the page buttons off the search home page",
-      "body": "## Updates\n\n- The search home page no longer shows Copy and Download buttons.\n",
-      "mergedAt": "2026-12-07T21:32:26Z",
-      "url": "https://github.com/marincountygov/marin-os/pull/112"
-    },
-    {
-      "number": 111,
-      "title": "Fix the size of the step buttons",
-      "body": "## Updates\n\n- The Previous and Next buttons are the right size again.\n",
-      "mergedAt": "2026-12-05T03:51:00Z",
-      "url": "https://github.com/marincountygov/marin-os/pull/111"
-    },
-    {
-      "number": 110,
-      "title": "Add Copy and Share to each update",
-      "body": "## Updates\n\n- Each update card has its own Copy and Share buttons.\n",
-      "mergedAt": "2026-12-05T02:43:49Z",
-      "url": "https://github.com/marincountygov/marin-os/pull/110"
     },
     {
       "number": 109,

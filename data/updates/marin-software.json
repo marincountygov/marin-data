@@ -1,7 +1,28 @@
 {
   "repo": "marin-software",
-  "generatedAt": "2026-12-14T23:39:00.507Z",
+  "generatedAt": "2026-12-16T06:33:46.710Z",
   "updates": [
+    {
+      "number": 35,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Our checks now fail if an outside chart library is added.\n- Chart names stay inside the chart on narrow screens with large text.\n",
+      "mergedAt": "2026-12-16T00:01:31Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/35"
+    },
+    {
+      "number": 34,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Pages can now draw charts with a small shared file instead of a large outside one.\n- Each chart can say its main result and show its numbers in a table.\n",
+      "mergedAt": "2026-12-15T20:22:32Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/34"
+    },
+    {
+      "number": 33,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- The Updates page reads a list saved once a day.\n- Your browser no longer contacts GitHub to show updates.",
+      "mergedAt": "2026-12-15T00:30:53Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/33"
+    },
     {
       "number": 32,
       "title": "Move to the latest shared update",

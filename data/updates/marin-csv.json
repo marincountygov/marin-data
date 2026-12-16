@@ -1,7 +1,28 @@
 {
   "repo": "marin-csv",
-  "generatedAt": "2026-12-14T23:38:39.472Z",
+  "generatedAt": "2026-12-16T06:33:26.411Z",
   "updates": [
+    {
+      "number": 47,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Our checks now fail if an outside chart library is added.\n- Chart names stay inside the chart on narrow screens with large text.\n",
+      "mergedAt": "2026-12-16T00:02:15Z",
+      "url": "https://github.com/marincountygov/marin-csv/pull/47"
+    },
+    {
+      "number": 46,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- Pages can now draw charts with a small shared file instead of a large outside one.\n- Each chart can say its main result and show its numbers in a table.\n",
+      "mergedAt": "2026-12-15T20:20:17Z",
+      "url": "https://github.com/marincountygov/marin-csv/pull/46"
+    },
+    {
+      "number": 45,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n- The Updates page reads a list saved once a day.\n- Your browser no longer contacts GitHub to show updates.",
+      "mergedAt": "2026-12-15T00:28:43Z",
+      "url": "https://github.com/marincountygov/marin-csv/pull/45"
+    },
     {
       "number": 44,
       "title": "Move to the latest shared update",
