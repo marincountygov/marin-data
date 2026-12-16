@@ -6,7 +6,7 @@
 
 const fs = require("fs");
 
-const { catalogPath, lighthousePath: dataPath } = require("./paths");
+const { listedCatalog, lighthousePath: dataPath } = require("./paths");
 const STATUSES = ["success", "not-tested", "unavailable", "error"];
 
 function main() {
@@ -25,7 +25,7 @@ function main() {
   if (!data.apps || typeof data.apps !== "object") {
     errors.push('"apps" must be an object keyed by catalog id.');
   } else {
-    const ids = ["marin-os", ...JSON.parse(fs.readFileSync(catalogPath, "utf8")).map((a) => a.id)];
+    const ids = ["marin-os", ...listedCatalog().map((a) => a.id)];
     for (const id of ids) {
       const entry = data.apps[id];
       if (!entry) {

@@ -30,7 +30,7 @@
 const fs = require("fs");
 const path = require("path");
 
-const { catalogPath, componentsPath, techPath: dataPath, sbomDir } = require("./paths");
+const { listedCatalog, componentsPath, techPath: dataPath, sbomDir } = require("./paths");
 // Shared building blocks that have Tech details on MarinOS but are not apps in the
 // catalog: [{ id, name }], where id is the repository name.
 
@@ -407,7 +407,7 @@ function parseArgs(argv) {
 
 async function main() {
   const args = parseArgs(process.argv.slice(2));
-  const catalog = JSON.parse(fs.readFileSync(catalogPath, "utf8"));
+  const catalog = listedCatalog();
   const components = JSON.parse(fs.readFileSync(componentsPath, "utf8")).map(({ id, name }) => ({ id, name, component: true }));
   const apps = [SELF, ...catalog.map(({ id, name, url }) => ({ id, name, url })), ...components];
   const targets = args.app ? apps.filter((app) => app.id === args.app) : apps;
