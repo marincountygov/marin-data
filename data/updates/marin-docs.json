@@ -1,7 +1,28 @@
 {
   "repo": "marin-docs",
-  "generatedAt": "2026-12-16T21:42:37.427Z",
+  "generatedAt": "2026-12-17T18:26:23.262Z",
   "updates": [
+    {
+      "number": 153,
+      "title": "Keep personnel rule search working when record names move",
+      "body": "## Updates\n\n- Search for personnel rules keeps working when the County moves where record names live.\n",
+      "mergedAt": "2026-12-17T17:38:01Z",
+      "url": "https://github.com/marincountygov/marin-docs/pull/153"
+    },
+    {
+      "number": 152,
+      "title": "Add the app to a home screen and open its pages offline",
+      "body": "## Updates\n\n- You can add the app to a phone, tablet or computer home screen.\n- It opens in its own window, with its own icon.\n- After one visit with a connection, its pages open offline.\n- A notice says what needs a connection.\n- When a new version is ready, the app offers to update.\n",
+      "mergedAt": "2026-12-17T02:00:50Z",
+      "url": "https://github.com/marincountygov/marin-docs/pull/152"
+    },
+    {
+      "number": 151,
+      "title": "Remove old pages that sent people to other apps",
+      "body": "## Updates\n\n- Old organization, place, program and search addresses no longer send people to other apps.\n- Links to Marin Learn follow it if it moves.\n",
+      "mergedAt": "2026-12-16T23:37:02Z",
+      "url": "https://github.com/marincountygov/marin-docs/pull/151"
+    },
     {
       "number": 150,
       "title": "Show the date regulations were last checked",
@@ -92,27 +113,6 @@
       "body": "## Updates\n\n- Updates show each merged change once, with its title linked to it.\n- The page shows 10 at first, and a button adds 10 more, up to 100.\n- New changes get a check that flags hard-to-read titles and lists.\n",
       "mergedAt": "2026-12-10T19:54:42Z",
       "url": "https://github.com/marincountygov/marin-docs/pull/138"
-    },
-    {
-      "number": 125,
-      "title": "Use the shared Copy and Download buttons",
-      "body": "## Updates\n\n- Every page has the same Copy, Download and Share buttons as other apps.\n- Search no longer finds the button names.\n",
-      "mergedAt": "2026-12-04T22:15:02Z",
-      "url": "https://github.com/marincountygov/marin-docs/pull/125"
-    },
-    {
-      "number": 124,
-      "title": "Show where each link goes",
-      "body": "## Updates\n\n- Links to other sites show an icon and say they open another site.\n",
-      "mergedAt": "2026-12-04T01:43:36Z",
-      "url": "https://github.com/marincountygov/marin-docs/pull/124"
-    },
-    {
-      "number": 123,
-      "title": "Make the page checks faster",
-      "body": "## Updates\n\n- Page checks start faster and stop on their own if they get stuck.\n",
-      "mergedAt": "2026-12-03T23:33:47Z",
-      "url": "https://github.com/marincountygov/marin-docs/pull/123"
     },
     {
       "number": 122,

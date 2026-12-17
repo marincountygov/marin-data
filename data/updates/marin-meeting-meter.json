@@ -1,7 +1,21 @@
 {
   "repo": "marin-meeting-meter",
-  "generatedAt": "2026-12-16T21:42:45.169Z",
+  "generatedAt": "2026-12-17T18:26:31.659Z",
   "updates": [
+    {
+      "number": 37,
+      "title": "Let Meeting Meter be added to a home screen and work offline",
+      "body": "## Updates\n\n- Meeting Meter can be added to a phone, tablet or computer home screen.\n- After one visit with a connection, it opens offline.\n- Pay rate data from the County still always comes from the internet.\n- Fixed a hidden error that happened each time the page closed.",
+      "mergedAt": "2026-12-17T00:48:27Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/37"
+    },
+    {
+      "number": 36,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n\n- Links to other MarinOS apps follow them if they move.\n",
+      "mergedAt": "2026-12-16T23:38:37Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/36"
+    },
     {
       "number": 35,
       "title": "Move to the latest shared update",

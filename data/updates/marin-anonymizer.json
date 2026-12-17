@@ -1,7 +1,21 @@
 {
   "repo": "marin-anonymizer",
-  "generatedAt": "2026-12-16T21:42:24.246Z",
+  "generatedAt": "2026-12-17T18:26:08.727Z",
   "updates": [
+    {
+      "number": 81,
+      "title": "Add the app to a home screen and use it offline",
+      "body": "## Updates\n\n- You can add the app to a phone, tablet or computer home screen.\n- It opens in its own window, with its own icon.\n- After one visit with a connection, it also works offline.\n- When a new version is ready, the app offers to update.\n",
+      "mergedAt": "2026-12-17T01:57:34Z",
+      "url": "https://github.com/marincountygov/marin-anonymizer/pull/81"
+    },
+    {
+      "number": 80,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n\n- Links to other MarinOS apps follow them if they move.\n",
+      "mergedAt": "2026-12-16T23:37:29Z",
+      "url": "https://github.com/marincountygov/marin-anonymizer/pull/80"
+    },
     {
       "number": 79,
       "title": "Move to the latest shared update",

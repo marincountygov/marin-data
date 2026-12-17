@@ -1,7 +1,21 @@
 {
   "repo": "marin-ui",
-  "generatedAt": "2026-12-16T21:42:55.584Z",
+  "generatedAt": "2026-12-17T18:26:42.834Z",
   "updates": [
+    {
+      "number": 185,
+      "title": "Point offline help to the shared setup",
+      "body": "## Updates\n\n- The offline section now points to the shared setup and rules.\n- Apps no longer copy offline code from Marin Emergency.\n",
+      "mergedAt": "2026-12-17T16:18:15Z",
+      "url": "https://github.com/marincountygov/marin-ui/pull/185"
+    },
+    {
+      "number": 184,
+      "title": "Remove old copies of MarinOS code",
+      "body": "## Updates\n\n- Old copies of the MarinOS menu, status label and score code are gone.\n- The guide shows how to link to another app without typing its web address.\n",
+      "mergedAt": "2026-12-16T23:33:09Z",
+      "url": "https://github.com/marincountygov/marin-ui/pull/184"
+    },
     {
       "number": 183,
       "title": "Explain how search words reach another web address",
@@ -148,20 +162,6 @@
       "body": "## Updates\n\n- An older updates list that no page used is gone.\n- The Updates page in every app lists merged changes, 10 at a time.\n",
       "mergedAt": "2026-12-10T19:57:26Z",
       "url": "https://github.com/marincountygov/marin-ui/pull/163"
-    },
-    {
-      "number": 142,
-      "title": "Put Sort and the page buttons in one toolbar",
-      "body": "## Updates\n\n- Sort and the page buttons sit in one row above the results.\n- Search home pages have no buttons.\n",
-      "mergedAt": "2026-12-07T19:43:49Z",
-      "url": "https://github.com/marincountygov/marin-ui/pull/142"
-    },
-    {
-      "number": 141,
-      "title": "Fix the size of the step buttons",
-      "body": "## Updates\n\n- The Previous and Next buttons are the right size again.\n",
-      "mergedAt": "2026-12-05T03:51:08Z",
-      "url": "https://github.com/marincountygov/marin-ui/pull/141"
     },
     {
       "number": 140,

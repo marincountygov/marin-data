@@ -1,7 +1,21 @@
 {
   "repo": "marin-emergency",
-  "generatedAt": "2026-12-16T21:42:38.693Z",
+  "generatedAt": "2026-12-17T18:26:24.607Z",
   "updates": [
+    {
+      "number": 22,
+      "title": "Let Marin Emergency be added to a home screen",
+      "body": "## Updates\n- You can add Marin Emergency to a phone or tablet home screen. It opens in its own window with its own icon.\n- Offline use now comes from the shared update. You get the newest vendor list when connected and the saved copy when not.\n- With no connection, one message says you are offline. A second one shows only when a slow link means saved data is used.\n- When a new version is ready, the app offers \"Update now\".\n- You still enter the password again after you fully close the app.",
+      "mergedAt": "2026-12-17T01:33:12Z",
+      "url": "https://github.com/marincountygov/marin-emergency/pull/22"
+    },
+    {
+      "number": 21,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n\n- Links to other MarinOS apps follow them if they move.\n",
+      "mergedAt": "2026-12-16T23:38:15Z",
+      "url": "https://github.com/marincountygov/marin-emergency/pull/21"
+    },
     {
       "number": 20,
       "title": "Move to the latest shared update",

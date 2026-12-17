@@ -1,7 +1,21 @@
 {
   "repo": "marin-app-template",
-  "generatedAt": "2026-12-16T21:42:26.925Z",
+  "generatedAt": "2026-12-17T18:26:11.876Z",
   "updates": [
+    {
+      "number": 100,
+      "title": "Set up new apps for home screens and offline use",
+      "body": "## Updates\n\n- New apps can be added to a phone, tablet or computer home screen.\n- The setup steps say how to turn it on after the app has its name.\n- The checks test install and offline use once it is on.\n",
+      "mergedAt": "2026-12-17T16:18:02Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/100"
+    },
+    {
+      "number": 99,
+      "title": "Take every MarinOS web address from the app list",
+      "body": "## Updates\n\n- New apps take every MarinOS web address from the app list.\n- A check stops anyone from typing another app's web address.\n",
+      "mergedAt": "2026-12-16T23:37:19Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/99"
+    },
     {
       "number": 98,
       "title": "Move to the latest shared update",

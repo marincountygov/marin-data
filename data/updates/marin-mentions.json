@@ -1,7 +1,21 @@
 {
   "repo": "marin-mentions",
-  "generatedAt": "2026-12-16T21:42:46.498Z",
+  "generatedAt": "2026-12-17T18:26:33.044Z",
   "updates": [
+    {
+      "number": 153,
+      "title": "Add the app to a home screen and open its pages offline",
+      "body": "## Updates\n\n- You can add the app to a phone, tablet or computer home screen.\n- It opens in its own window, with its own icon.\n- After one visit with a connection, its pages open offline.\n- A notice says what needs a connection.\n- When a new version is ready, the app offers to update.\n",
+      "mergedAt": "2026-12-17T02:01:13Z",
+      "url": "https://github.com/marincountygov/marin-mentions/pull/153"
+    },
+    {
+      "number": 152,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n\n- Links to other MarinOS apps follow them if they move.\n",
+      "mergedAt": "2026-12-16T23:38:45Z",
+      "url": "https://github.com/marincountygov/marin-mentions/pull/152"
+    },
     {
       "number": 151,
       "title": "Move to the latest shared update",
@@ -71,20 +85,6 @@
       "body": "## Updates\n\n- Updates show each merged change once, with its title linked to it.\n- The page shows 10 at first, and a button adds 10 more, up to 100.\n- New changes get a check that flags hard-to-read titles and lists.\n",
       "mergedAt": "2026-12-10T19:55:23Z",
       "url": "https://github.com/marincountygov/marin-mentions/pull/142"
-    },
-    {
-      "number": 132,
-      "title": "Put Sort and the page buttons in one toolbar",
-      "body": "## Updates\n\n- A new Sort sits with the page buttons in one row above the stories.\n",
-      "mergedAt": "2026-12-07T21:31:27Z",
-      "url": "https://github.com/marincountygov/marin-mentions/pull/132"
-    },
-    {
-      "number": 131,
-      "title": "Fix the size of the step buttons",
-      "body": "## Updates\n\n- The Previous and Next buttons are the right size again.\n",
-      "mergedAt": "2026-12-05T03:38:31Z",
-      "url": "https://github.com/marincountygov/marin-mentions/pull/131"
     },
     {
       "number": 130,

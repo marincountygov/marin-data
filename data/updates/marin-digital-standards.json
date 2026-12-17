@@ -1,7 +1,14 @@
 {
   "repo": "marin-digital-standards",
-  "generatedAt": "2026-12-16T21:42:36.114Z",
+  "generatedAt": "2026-12-17T18:26:21.630Z",
   "updates": [
+    {
+      "number": 80,
+      "title": "Add the home screen and offline standard",
+      "body": "## Summary\n\n- Adds a standard: every app can be added to a home screen, with one of three offline modes picked in the spec.\n- Lists what is never saved, and says private data is never saved for offline use.\n- The spec standard and security standard point to it.",
+      "mergedAt": "2026-12-17T16:17:54Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/80"
+    },
     {
       "number": 79,
       "title": "Take the old chart library off the approved list",

@@ -1,7 +1,21 @@
 {
   "repo": "marin-links",
-  "generatedAt": "2026-12-16T21:42:42.528Z",
+  "generatedAt": "2026-12-17T18:26:28.833Z",
   "updates": [
+    {
+      "number": 70,
+      "title": "Add the app to a home screen and open its pages offline",
+      "body": "## Updates\n\n- You can add the app to a phone, tablet or computer home screen.\n- It opens in its own window, with its own icon.\n- After one visit with a connection, its pages open offline.\n- A notice says what needs a connection.\n- When a new version is ready, the app offers to update.\n",
+      "mergedAt": "2026-12-17T02:01:08Z",
+      "url": "https://github.com/marincountygov/marin-links/pull/70"
+    },
+    {
+      "number": 69,
+      "title": "Find the Brand Center through the MarinOS app list",
+      "body": "## Updates\n\n- The logo list follows the Brand Center if it moves.\n",
+      "mergedAt": "2026-12-16T23:37:12Z",
+      "url": "https://github.com/marincountygov/marin-links/pull/69"
+    },
     {
       "number": 68,
       "title": "Move to the latest shared update",

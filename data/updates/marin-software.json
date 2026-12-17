@@ -1,7 +1,21 @@
 {
   "repo": "marin-software",
-  "generatedAt": "2026-12-16T21:42:53.044Z",
+  "generatedAt": "2026-12-17T18:26:40.020Z",
   "updates": [
+    {
+      "number": 37,
+      "title": "Add the app to a home screen and open its pages offline",
+      "body": "## Updates\n\n- You can add the app to a phone, tablet or computer home screen.\n- It opens in its own window, with its own icon.\n- After one visit with a connection, its pages open offline.\n- A notice says what needs a connection.\n- When a new version is ready, the app offers to update.\n",
+      "mergedAt": "2026-12-17T02:01:30Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/37"
+    },
+    {
+      "number": 36,
+      "title": "Move to the latest shared update",
+      "body": "## Updates\n\n- Links to other MarinOS apps follow them if they move.\n",
+      "mergedAt": "2026-12-16T23:39:05Z",
+      "url": "https://github.com/marincountygov/marin-software/pull/36"
+    },
     {
       "number": 35,
       "title": "Move to the latest shared update",

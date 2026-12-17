@@ -1,7 +1,21 @@
 {
   "repo": "marin-learn",
-  "generatedAt": "2026-12-16T21:42:41.227Z",
+  "generatedAt": "2026-12-17T18:26:27.341Z",
   "updates": [
+    {
+      "number": 73,
+      "title": "Add the app to a home screen and open its pages offline",
+      "body": "## Updates\n\n- You can add the app to a phone, tablet or computer home screen.\n- It opens in its own window, with its own icon.\n- After one visit with a connection, its pages open offline.\n- A notice says what needs a connection.\n- When a new version is ready, the app offers to update.\n",
+      "mergedAt": "2026-12-17T01:57:24Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/73"
+    },
+    {
+      "number": 72,
+      "title": "Take links to other apps from the MarinOS app list",
+      "body": "## Updates\n\n- Links to other MarinOS apps in a course follow them if they move.\n",
+      "mergedAt": "2026-12-16T23:37:52Z",
+      "url": "https://github.com/marincountygov/marin-learn/pull/72"
+    },
     {
       "number": 71,
       "title": "Move to the latest shared update",

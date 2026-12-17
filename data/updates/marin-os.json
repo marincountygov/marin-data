@@ -1,7 +1,21 @@
 {
   "repo": "marin-os",
-  "generatedAt": "2026-12-16T21:42:47.905Z",
+  "generatedAt": "2026-12-17T18:26:34.469Z",
   "updates": [
+    {
+      "number": 137,
+      "title": "Add the app to a home screen and open its pages offline",
+      "body": "## Updates\n\n- You can add the app to a phone, tablet or computer home screen.\n- It opens in its own window, with its own icon.\n- After one visit with a connection, its pages open offline.\n- A notice says what needs a connection.\n- When a new version is ready, the app offers to update.\n",
+      "mergedAt": "2026-12-17T02:01:21Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/137"
+    },
+    {
+      "number": 136,
+      "title": "Take project links from the MarinOS app list",
+      "body": "## Updates\n\n- Each project links to its app's address in the app list.\n",
+      "mergedAt": "2026-12-16T23:33:14Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/136"
+    },
     {
       "number": 135,
       "title": "List the web address of every MarinOS site",
@@ -99,20 +113,6 @@
       "body": "## Updates\n\n- Updates show each merged change once, with its title linked to it.\n- The page shows 10 at first, and a button adds 10 more, up to 100.\n- New changes get a check that flags hard-to-read titles and lists.\n",
       "mergedAt": "2026-12-10T19:56:10Z",
       "url": "https://github.com/marincountygov/marin-os/pull/122"
-    },
-    {
-      "number": 108,
-      "title": "Remove Marin Reach and Marin Unzipper",
-      "body": "## Updates\n\n- Marin Reach and Marin Unzipper are no longer listed, since they are archived.\n",
-      "mergedAt": "2026-12-05T01:29:06Z",
-      "url": "https://github.com/marincountygov/marin-os/pull/108"
-    },
-    {
-      "number": 107,
-      "title": "Show where each link goes",
-      "body": "## Updates\n\n- Links to other sites show an icon and say they open another site.\n",
-      "mergedAt": "2026-12-04T01:46:03Z",
-      "url": "https://github.com/marincountygov/marin-os/pull/107"
     },
     {
       "number": 106,

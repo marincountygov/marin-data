@@ -1,7 +1,21 @@
 {
   "repo": "marin-chat",
-  "generatedAt": "2026-12-16T21:42:32.232Z",
+  "generatedAt": "2026-12-17T18:26:17.475Z",
   "updates": [
+    {
+      "number": 42,
+      "title": "Add the app to a phone or computer home screen",
+      "body": "## Updates\n\n- You can add the app to a phone, tablet or computer home screen.\n- It opens in its own window, with its own icon.\n- It always needs a connection, because its answers are live.\n- When a new version is ready, the app offers to update.\n",
+      "mergedAt": "2026-12-17T02:01:34Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/42"
+    },
+    {
+      "number": 41,
+      "title": "Find the Anonymizer link in the app list",
+      "body": "## Updates\n\n- The link to Marin Anonymizer still works if it moves.\n",
+      "mergedAt": "2026-12-16T23:37:57Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/41"
+    },
     {
       "number": 40,
       "title": "Move to the latest shared update",

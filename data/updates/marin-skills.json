@@ -1,7 +1,28 @@
 {
   "repo": "marin-skills",
-  "generatedAt": "2026-12-16T21:42:51.753Z",
+  "generatedAt": "2026-12-17T18:26:38.662Z",
   "updates": [
+    {
+      "number": 125,
+      "title": "Tell app builders never to type the data ID address",
+      "body": "## Updates\n\n- New apps take record names from the data, so they keep working when the names move.\n",
+      "mergedAt": "2026-12-17T17:36:56Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/125"
+    },
+    {
+      "number": 124,
+      "title": "Pick the offline mode in the spec and turn it on with the shell",
+      "body": "## Summary\n\n- The new project steps pick the offline mode in the spec and make turning it on a build step.\n- The app builder no longer says to copy Marin Emergency's offline code; it points to the shared setup.",
+      "mergedAt": "2026-12-17T16:18:09Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/124"
+    },
+    {
+      "number": 123,
+      "title": "Teach new apps to take web addresses from the app list",
+      "body": "",
+      "mergedAt": "2026-12-16T23:37:48Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/123"
+    },
     {
       "number": 122,
       "title": "Note that only Marin Budget still carries Chart.js",
@@ -680,27 +701,6 @@
       "body": "The app builder skill now describes the button that hides the filter panel, including its icons, its name, and what to check. The to-do list tracks moving it into the shared design system.",
       "mergedAt": "2026-10-19T23:21:15Z",
       "url": "https://github.com/marincountygov/marin-skills/pull/26"
-    },
-    {
-      "number": 25,
-      "title": "Update the map and app skills",
-      "body": "The map skill now describes the Get directions button under the address and the Locations dropdown. The app builder skill describes the current calendar and the icon buttons on each card.\n\nThe app maintainer skill has a checklist for apps that collect news and feeds. The quality assurance skill has tips for testing an app in a browser.",
-      "mergedAt": "2026-10-19T21:55:08Z",
-      "url": "https://github.com/marincountygov/marin-skills/pull/25"
-    },
-    {
-      "number": 24,
-      "title": "Add clusters and the full window view to the map skills",
-      "body": "The map skill now explains how to group nearby pins into clusters and how to build the full window view. It lists what to check for each, including keyboard use, where focus lands, and testing.\n\nThe accessibility review skill has matching checks for clusters and the full window.",
-      "mergedAt": "2026-10-19T20:14:51Z",
-      "url": "https://github.com/marincountygov/marin-skills/pull/24"
-    },
-    {
-      "number": 23,
-      "title": "Add a skill for building and reviewing maps",
-      "body": "There is a new skill for adding a map of places to a Marin app and for reviewing one. It lists the build steps, the checks to run, and the common problems to look for.\n\nThe accessibility review skill has a new part for maps. The app builder, security review, app maintainer, and data visualization skills now point to the map guidance, and the app builder explains how to build an app from a JSON data file.",
-      "mergedAt": "2026-10-19T19:07:28Z",
-      "url": "https://github.com/marincountygov/marin-skills/pull/23"
     }
   ]
 }

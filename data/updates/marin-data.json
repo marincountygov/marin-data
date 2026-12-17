@@ -1,7 +1,14 @@
 {
   "repo": "marin-data",
-  "generatedAt": "2026-12-16T21:42:34.778Z",
+  "generatedAt": "2026-12-17T18:26:20.174Z",
   "updates": [
+    {
+      "number": 63,
+      "title": "Keep the data ID address in one setting",
+      "body": "## Updates\n\n- Every record name now comes from one setting, so all of them can move to a lasting County address in one step.\n- A new check stops any script from typing the address by hand.\n",
+      "mergedAt": "2026-12-17T17:38:59Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/63"
+    },
     {
       "number": 62,
       "title": "Leave hidden sites out of the weekly app reports",

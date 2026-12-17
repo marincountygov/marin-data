@@ -1,7 +1,56 @@
 {
   "repo": "marin-app-shell",
-  "generatedAt": "2026-12-16T21:42:25.573Z",
+  "generatedAt": "2026-12-17T18:26:10.208Z",
   "updates": [
+    {
+      "number": 157,
+      "title": "Delete the finished home screen plan and link the new standard",
+      "body": "## Summary\n\n- Deletes the home screen plan, now that every step is built.\n- The setup docs link to the new standard.\n- Removes a link to the deleted plan from the base address plan.",
+      "mergedAt": "2026-12-17T16:20:57Z",
+      "url": "https://github.com/marincountygov/marin-app-shell/pull/157"
+    },
+    {
+      "number": 156,
+      "title": "Explain how app tests that block a file work with offline use",
+      "body": "## Summary\n\n- Adds a note for app browser tests that block a file to show an error message.\n- With offline use on, the saved copy answers instead, so the test must turn it off for that page.\n- Also records what happened with Marin Magic in the plan.",
+      "mergedAt": "2026-12-17T02:16:14Z",
+      "url": "https://github.com/marincountygov/marin-app-shell/pull/156"
+    },
+    {
+      "number": 155,
+      "title": "Save the files a page's modules import for offline use",
+      "body": "## Summary\n\n- The list of files an app saves for offline use now includes files a script imports with ./ or ../ paths.\n- Marin Learn needs this: its pages load their code this way, so they would not open offline.\n- Adds a test, the docs for running the shared offline test, and the step 4 notes in the plan.",
+      "mergedAt": "2026-12-17T01:55:54Z",
+      "url": "https://github.com/marincountygov/marin-app-shell/pull/155"
+    },
+    {
+      "number": 154,
+      "title": "Let the offline test open apps with a password screen",
+      "body": "## Updates\n- The shared offline test can now get past an app's password screen, so it can check every page.\n- Marin Emergency uses this to test its pages.",
+      "mergedAt": "2026-12-17T01:33:01Z",
+      "url": "https://github.com/marincountygov/marin-app-shell/pull/154"
+    },
+    {
+      "number": 153,
+      "title": "Keep app checks passing after the offline check runs",
+      "body": "## Updates\n\n- The offline check no longer leaves a stray folder in an app's shared files, so the app's next check passes.\n- A new test makes sure this stays fixed.\n- The home screen plan now notes that Meeting Meter is done.",
+      "mergedAt": "2026-12-17T00:51:37Z",
+      "url": "https://github.com/marincountygov/marin-app-shell/pull/153"
+    },
+    {
+      "number": 152,
+      "title": "Let apps be added to a home screen and work offline",
+      "body": "## Updates\n\n- An app can now be added to a phone or computer home screen, with its own icon.\n- An app can open without a connection, when the app turns this on.\n- When a new version is ready, a message offers an Update now button. It never reloads a page with unsaved work.",
+      "mergedAt": "2026-12-17T00:34:50Z",
+      "url": "https://github.com/marincountygov/marin-app-shell/pull/152"
+    },
+    {
+      "number": 151,
+      "title": "Let apps find each other's web addresses in the app list",
+      "body": "## Updates\n\n- Apps can look up another app's web address in the MarinOS app list.\n- A link to another app follows that app if it moves.\n- The address check accepts pages that are built from the app list.\n",
+      "mergedAt": "2026-12-16T23:31:06Z",
+      "url": "https://github.com/marincountygov/marin-app-shell/pull/151"
+    },
     {
       "number": 150,
       "title": "Read every MarinOS web address from one app list",
@@ -652,55 +701,6 @@
       "body": "The plan moved into the plans folder, and the link to it is updated.\n\n## Summary\n\nDescribe the shell change and whether it changes the public component API.\n\n## Compatibility\n\n- [ ] Existing component names and required attributes remain compatible, or the major version is incremented.\n- [ ] `dist/` was regenerated with `./scripts/build.sh`.\n- [ ] `./scripts/check.sh` passes.\n- [ ] Root demonstration reviewed in light and dark color schemes.\n- [ ] Keyboard interaction and responsive navigation tested.\n\n## Documentation\n\n- [ ] README and component documentation updated.\n- [ ] CHANGELOG updated.\n- [ ] Migration guidance added for any application-facing change.\n\n- [ ] Pinned brand/asset inputs and required local font hashes verified.\n- [ ] Real rendered fonts and Lucide icon parity checked.\n- [ ] Installer preservation, preflight and rollback tests passed.\n- [ ] Browser fixture versus HTTP/deployed checks reported accurately.\n",
       "mergedAt": "2026-12-01T01:24:19Z",
       "url": "https://github.com/marincountygov/marin-app-shell/pull/58"
-    },
-    {
-      "number": 57,
-      "title": "Add a check that fails when an app is behind the shared page frame",
-      "body": "## Summary\n\nDescribe the shell change and whether it changes the public component API.\n\n## Compatibility\n\n- [ ] Existing component names and required attributes remain compatible, or the major version is incremented.\n- [ ] `dist/` was regenerated with `./scripts/build.sh`.\n- [ ] `./scripts/check.sh` passes.\n- [ ] Root demonstration reviewed in light and dark color schemes.\n- [ ] Keyboard interaction and responsive navigation tested.\n\n## Documentation\n\n- [ ] README and component documentation updated.\n- [ ] CHANGELOG updated.\n- [ ] Migration guidance added for any application-facing change.\n\n- [ ] Pinned brand/asset inputs and required local font hashes verified.\n- [ ] Real rendered fonts and Lucide icon parity checked.\n- [ ] Installer preservation, preflight and rollback tests passed.\n- [ ] Browser fixture versus HTTP/deployed checks reported accurately.\n",
-      "mergedAt": "2026-11-26T02:48:38Z",
-      "url": "https://github.com/marincountygov/marin-app-shell/pull/57"
-    },
-    {
-      "number": 56,
-      "title": "Share the home page layout so every app lines up",
-      "body": "## Summary\n\nDescribe the shell change and whether it changes the public component API.\n\n## Compatibility\n\n- [ ] Existing component names and required attributes remain compatible, or the major version is incremented.\n- [ ] `dist/` was regenerated with `./scripts/build.sh`.\n- [ ] `./scripts/check.sh` passes.\n- [ ] Root demonstration reviewed in light and dark color schemes.\n- [ ] Keyboard interaction and responsive navigation tested.\n\n## Documentation\n\n- [ ] README and component documentation updated.\n- [ ] CHANGELOG updated.\n- [ ] Migration guidance added for any application-facing change.\n\n- [ ] Pinned brand/asset inputs and required local font hashes verified.\n- [ ] Real rendered fonts and Lucide icon parity checked.\n- [ ] Installer preservation, preflight and rollback tests passed.\n- [ ] Browser fixture versus HTTP/deployed checks reported accurately.\n",
-      "mergedAt": "2026-11-26T02:17:37Z",
-      "url": "https://github.com/marincountygov/marin-app-shell/pull/56"
-    },
-    {
-      "number": 55,
-      "title": "Let an app stay on an older shell without failing its check",
-      "body": "An app that is a release behind the shell now passes its integrity check when its own installed files are intact, and is told a newer shell is available. A damaged install, a wrong version in the app file, or an app ahead of the shell still fails.\n\n## Summary\n\nDescribe the shell change and whether it changes the public component API.\n\n## Compatibility\n\n- [ ] Existing component names and required attributes remain compatible, or the major version is incremented.\n- [ ] `dist/` was regenerated with `./scripts/build.sh`.\n- [ ] `./scripts/check.sh` passes.\n- [ ] Root demonstration reviewed in light and dark color schemes.\n- [ ] Keyboard interaction and responsive navigation tested.\n\n## Documentation\n\n- [ ] README and component documentation updated.\n- [ ] CHANGELOG updated.\n- [ ] Migration guidance added for any application-facing change.\n\n- [ ] Pinned brand/asset inputs and required local font hashes verified.\n- [ ] Real rendered fonts and Lucide icon parity checked.\n- [ ] Installer preservation, preflight and rollback tests passed.\n- [ ] Browser fixture versus HTTP/deployed checks reported accurately.\n",
-      "mergedAt": "2026-11-26T00:26:56Z",
-      "url": "https://github.com/marincountygov/marin-app-shell/pull/55"
-    },
-    {
-      "number": 54,
-      "title": "Let a page with its own title have that title as its one heading",
-      "body": "A page below the home page can draw the app name as plain text, which looks the same and still links home, so the page's own title is the one heading on the page.\n\n## Summary\n\nDescribe the shell change and whether it changes the public component API.\n\n## Compatibility\n\n- [ ] Existing component names and required attributes remain compatible, or the major version is incremented.\n- [ ] `dist/` was regenerated with `./scripts/build.sh`.\n- [ ] `./scripts/check.sh` passes.\n- [ ] Root demonstration reviewed in light and dark color schemes.\n- [ ] Keyboard interaction and responsive navigation tested.\n\n## Documentation\n\n- [ ] README and component documentation updated.\n- [ ] CHANGELOG updated.\n- [ ] Migration guidance added for any application-facing change.\n\n- [ ] Pinned brand/asset inputs and required local font hashes verified.\n- [ ] Real rendered fonts and Lucide icon parity checked.\n- [ ] Installer preservation, preflight and rollback tests passed.\n- [ ] Browser fixture versus HTTP/deployed checks reported accurately.\n",
-      "mergedAt": "2026-11-25T23:29:09Z",
-      "url": "https://github.com/marincountygov/marin-app-shell/pull/54"
-    },
-    {
-      "number": 53,
-      "title": "Let a card change its colors through three properties",
-      "body": "The shell now carries the card update from the shared styles. A card with a state can change its colors without redrawing the card.\n\n## Summary\n\nDescribe the shell change and whether it changes the public component API.\n\n## Compatibility\n\n- [ ] Existing component names and required attributes remain compatible, or the major version is incremented.\n- [ ] `dist/` was regenerated with `./scripts/build.sh`.\n- [ ] `./scripts/check.sh` passes.\n- [ ] Root demonstration reviewed in light and dark color schemes.\n- [ ] Keyboard interaction and responsive navigation tested.\n\n## Documentation\n\n- [ ] README and component documentation updated.\n- [ ] CHANGELOG updated.\n- [ ] Migration guidance added for any application-facing change.\n\n- [ ] Pinned brand/asset inputs and required local font hashes verified.\n- [ ] Real rendered fonts and Lucide icon parity checked.\n- [ ] Installer preservation, preflight and rollback tests passed.\n- [ ] Browser fixture versus HTTP/deployed checks reported accurately.\n",
-      "mergedAt": "2026-11-25T22:53:04Z",
-      "url": "https://github.com/marincountygov/marin-app-shell/pull/53"
-    },
-    {
-      "number": 52,
-      "title": "Cards",
-      "body": "## Summary\n\nDescribe the shell change and whether it changes the public component API.\n\n## Compatibility\n\n- [ ] Existing component names and required attributes remain compatible, or the major version is incremented.\n- [ ] `dist/` was regenerated with `./scripts/build.sh`.\n- [ ] `./scripts/check.sh` passes.\n- [ ] Root demonstration reviewed in light and dark color schemes.\n- [ ] Keyboard interaction and responsive navigation tested.\n\n## Documentation\n\n- [ ] README and component documentation updated.\n- [ ] CHANGELOG updated.\n- [ ] Migration guidance added for any application-facing change.\n\n- [ ] Pinned brand/asset inputs and required local font hashes verified.\n- [ ] Real rendered fonts and Lucide icon parity checked.\n- [ ] Installer preservation, preflight and rollback tests passed.\n- [ ] Browser fixture versus HTTP/deployed checks reported accurately.\n",
-      "mergedAt": "2026-11-25T22:32:30Z",
-      "url": "https://github.com/marincountygov/marin-app-shell/pull/52"
-    },
-    {
-      "number": 51,
-      "title": "App shell 2 6",
-      "body": "## Summary\n\nDescribe the shell change and whether it changes the public component API.\n\n## Compatibility\n\n- [ ] Existing component names and required attributes remain compatible, or the major version is incremented.\n- [ ] `dist/` was regenerated with `./scripts/build.sh`.\n- [ ] `./scripts/check.sh` passes.\n- [ ] Root demonstration reviewed in light and dark color schemes.\n- [ ] Keyboard interaction and responsive navigation tested.\n\n## Documentation\n\n- [ ] README and component documentation updated.\n- [ ] CHANGELOG updated.\n- [ ] Migration guidance added for any application-facing change.\n\n- [ ] Pinned brand/asset inputs and required local font hashes verified.\n- [ ] Real rendered fonts and Lucide icon parity checked.\n- [ ] Installer preservation, preflight and rollback tests passed.\n- [ ] Browser fixture versus HTTP/deployed checks reported accurately.\n",
-      "mergedAt": "2026-11-25T21:54:49Z",
-      "url": "https://github.com/marincountygov/marin-app-shell/pull/51"
     }
   ]
 }
