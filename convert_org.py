@@ -23,10 +23,11 @@ import json
 import pathlib
 import sys
 
+from id_base import ID_BASE
+
 CONTEXT = "https://schema.govfresh.com/v1/context.jsonld"
-BASE = "https://marincountygov.github.io/marin-data"
-ORG_ID = BASE + "/id/organization/"
-JUR_ID = BASE + "/id/jurisdiction/"
+ORG_ID = ID_BASE + "organization/"
+JUR_ID = ID_BASE + "jurisdiction/"
 URN_ORG = "urn:marin:org:"
 OWN_DOMAIN_SUFFIX = "marincounty.gov"
 

@@ -37,8 +37,9 @@ import re
 import sys
 from pathlib import Path
 
+from id_base import ID_BASE
+
 ROOT = Path(__file__).resolve().parent
-BASE = "https://marincountygov.github.io/marin-data"
 MAPPING = json.loads((ROOT / "statistics" / "acs-mapping.json").read_text(encoding="utf-8"))
 SRC = MAPPING["source"]
 SOURCE_DIR = ROOT / "statistics" / "source" / SRC["id"]
@@ -195,11 +196,11 @@ def slug(text):
 
 
 def dataset_id():
-    return f"{BASE}/id/dataset/{SRC['id']}"
+    return f"{ID_BASE}dataset/{SRC['id']}"
 
 
 def variable_id(vid):
-    return f"{BASE}/id/statistical-variable/{vid}"
+    return f"{ID_BASE}statistical-variable/{vid}"
 
 
 def load_inputs():
@@ -243,7 +244,7 @@ def resolve_areas(geographies, juris):
             area_type = "designated-place"
         else:
             sys.exit(f"{g['name']} ({g['geoid']}) has no census-geoid on a place in output/jurisdictions.jsonld")
-        area = {**g, "id": f"{BASE}/id/area/{code}", "label": label, "code": code, "existing": False}
+        area = {**g, "id": f"{ID_BASE}area/{code}", "label": label, "code": code, "existing": False}
         areas.append(area)
         new.append({
             "@id": area["id"], "@type": "Place", "name": label, "areaType": area_type,
@@ -251,7 +252,7 @@ def resolve_areas(geographies, juris):
                 {"@type": "PropertyValue", "propertyID": "census-geoid", "value": g["geoid"]},
                 {"@type": "PropertyValue", "propertyID": "gs:local", "value": code},
             ],
-            "containedInPlace": {"@id": f"{BASE}/id/jurisdiction/us-ca-marin", "name": "Marin County"},
+            "containedInPlace": {"@id": f"{ID_BASE}jurisdiction/us-ca-marin", "name": "Marin County"},
         })
     return areas, new
 
@@ -278,8 +279,8 @@ def dataset_record():
         "@id": dataset_id(), "@type": "Dataset", "name": SRC["name"],
         "description": (f"{SRC['program']} {SRC['estimate']} estimates for Marin County, its places and its census tracts. "
                         "Each value is an estimate from a sample survey and carries a margin of error at the 90 percent confidence level where the Census publishes one."),
-        "publisher": {"@id": f"{BASE}/id/organization/us-census-bureau", "name": SRC["publisher"]},
-        "spatialCoverage": {"@id": f"{BASE}/id/jurisdiction/us-ca-marin", "name": "Marin County"},
+        "publisher": {"@id": f"{ID_BASE}organization/us-census-bureau", "name": SRC["publisher"]},
+        "spatialCoverage": {"@id": f"{ID_BASE}jurisdiction/us-ca-marin", "name": "Marin County"},
         "temporalCoverage": SRC["observationPeriod"],
         "license": "https://www.usa.gov/publicdomain/label/1.0/",
         "version": str(SRC["vintage"]),
@@ -304,7 +305,7 @@ def build_observations(areas, tables):
                 cap = v.get("openEnded")
                 if isinstance(err, OpenEnded) and cap and v["calculation"]["type"] == "direct" and err.estimate == cap["cap"] + 1:
                     observations[group].append({
-                        "@id": f"{BASE}/id/observation/{area['code']}/{v['id']}/{SRC['observationPeriod'].replace('/', '-')}",
+                        "@id": f"{ID_BASE}observation/{area['code']}/{v['id']}/{SRC['observationPeriod'].replace('/', '-')}",
                         "@type": "Observation",
                         "observationAbout": {"@id": area["id"], "name": area["label"]},
                         "variableMeasured": {"@id": variable_id(v["id"]), "name": v["name"]},
@@ -323,7 +324,7 @@ def build_observations(areas, tables):
                 })
                 continue
             record = {
-                "@id": f"{BASE}/id/observation/{area['code']}/{v['id']}/{SRC['observationPeriod'].replace('/', '-')}",
+                "@id": f"{ID_BASE}observation/{area['code']}/{v['id']}/{SRC['observationPeriod'].replace('/', '-')}",
                 "@type": "Observation",
                 "observationAbout": {"@id": area["id"], "name": area["label"]},
                 "variableMeasured": {"@id": variable_id(v["id"]), "name": v["name"]},

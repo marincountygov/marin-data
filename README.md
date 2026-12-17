@@ -84,6 +84,8 @@ Never reuse or renumber a code. Run `python3 check_projects.py`. The apps pick i
 
 **Change or add a brand:** edit `brand/<slug>/brand.json` and put the files it names in `brand/<slug>/assets/`. To start a new brand, copy `templates/brand.template.json`. Run `python3 check_brand.py`. It fails if `brand.json` names a file that is missing, or a file is not named.
 
+**Data IDs:** every `@id` starts with the address in `id-base.json` (`idBase`). IDs are names, not links, and never change. Scripts read the address from `id_base.py` and never type it in; `python3 check_ids.py` fails if one does. **Move every ID to a lasting address** (once, when it is agreed): run `python3 scripts/move-ids.py https://NEW/id/ ../marin-os` to see what changes, then add `--write`. It rewrites this repo and the repos named (files kept by hand there), sets `idBase`, and lists the old address under `retired`, so `python3 check_ids.py ../marin-os` fails on any copy left behind. Then sync and rebuild every app in `consumers.json`.
+
 **Read a new budget book:** download it from its link in `sources.json`, then run the extract script, for example `python3 extract_budget.py BOOK.pdf`. The scripts need `pypdf` (`python3 -m pip install -r requirements-budget.txt`). They write into `output/` and check their numbers against the totals the book prints.
 
 ## Check before you commit

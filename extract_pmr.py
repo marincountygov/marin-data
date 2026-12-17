@@ -18,16 +18,17 @@ OUT.mkdir(parents=True,exist_ok=True)
 # The page read must be the one sources.json lists: its date ("hashed") is the day this copy was last checked against HR's page,
 # and it is written on the manual's source as "Last checked". A newly saved page needs its sha256, bytes and hashed date in sources.json first.
 import sources_lib
+from id_base import ID_BASE
 ENTRY=sources_lib.get('personnel-management-regulations')
 raw=SRC.read_bytes()
 if hashlib.sha256(raw).hexdigest()!=ENTRY['sha256']:
     sys.exit(f'{SRC.name} is not the page sources.json lists. If it is a newly saved copy of HR\'s page, set its sha256, bytes, edition and hashed (the day it was saved) in sources.json, then run this again.')
 soup=BeautifulSoup(raw.decode('utf-8'),'html.parser')
 canonical=(soup.find('link',rel='canonical') or {}).get('href','')
-BASE='https://marincountygov.github.io/marin-data/id/regulation'
+BASE=ID_BASE+'regulation'
 MAN=f'{BASE}/personnel-management-regulations'
-JUR='https://marincountygov.github.io/marin-data/id/jurisdiction/us-ca-marin'
-HR='https://marincountygov.github.io/marin-data/id/organization/hr'
+JUR=ID_BASE+'jurisdiction/us-ca-marin'
+HR=ID_BASE+'organization/hr'
 CTX={'schema':'https://schema.org/','gs':'https://schema.govfresh.com/ns#'}
 
 def clean(t): return re.sub(r'\s+',' ',t).strip()
@@ -151,7 +152,7 @@ manual={'@id':MAN,'@type':'Legislation','legislationIdentifier':'PMR','name':'Pe
 source_obj={'@id':MAN+'/source-html','@type':'LegislationObject','name':'All Personnel Management Regulations | County of Marin Human Resources','encodingFormat':'text/html','url':canonical,'contentUrl':canonical,'legislationLegalValue':'OfficialLegalValue','identifier':[{'@type':'PropertyValue','propertyID':'local:pmr-last-checked','value':ENTRY['hashed']}]}
 
 # Definitions from PMR 2, section 2.1 text paragraphs pattern letter + term + definition.
-defs=[]; termset_id='https://marincountygov.github.io/marin-data/id/term-set/personnel-management-regulations'
+defs=[]; termset_id=ID_BASE+'term-set/personnel-management-regulations'
 # Reparse between 2.1 and next heading to preserve term boundaries.
 h21=None
 for h in soup.find_all(['h3','h4']):
@@ -177,7 +178,7 @@ if h21:
                     body=re.sub(r'^[“\"]?'+re.escape(term)+r'[.”\"]?\s*','',body,flags=re.I)
                     desc=clean(body)
             pos+=1
-            defs.append({'@id':f'https://marincountygov.github.io/marin-data/id/term/pmr/{id_slug(term)}','@type':'DefinedTerm','name':term,'description':desc,'position':pos,'inDefinedTermSet':ref(termset_id),'subjectOf':ref(f'{BASE}/pmr-2/2.1')})
+            defs.append({'@id':f'{ID_BASE}term/pmr/{id_slug(term)}','@type':'DefinedTerm','name':term,'description':desc,'position':pos,'inDefinedTermSet':ref(termset_id),'subjectOf':ref(f'{BASE}/pmr-2/2.1')})
 termset={'@id':termset_id,'@type':'DefinedTermSet','name':'Personnel Management Regulations definitions','hasDefinedTerm':[ref(d['@id']) for d in defs]}
 
 # Integrity targets across manual/sections/regulations/provisions/defs

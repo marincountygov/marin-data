@@ -18,6 +18,7 @@ import re
 import sys
 
 import sources_lib
+from id_base import ID_BASE
 from pathlib import Path
 
 OFFSET = 8  # printed page number = PDF page number - 8
@@ -391,7 +392,7 @@ def checks(data):
 
 
 
-BASE = 'https://marincountygov.github.io/marin-data/id/'
+BASE = ID_BASE
 CONTEXT = 'https://schema.govfresh.com/v1/context.jsonld'
 # index in the four year columns -> Budget entity. Estimated is the book's own label; schemaGov has no "estimated" phase, so it is `adjusted`.
 BUDGETS = [

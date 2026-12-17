@@ -23,8 +23,9 @@ from datetime import date
 from pathlib import Path
 
 import sources_lib
+from id_base import ID_BASE
 
-BASE = 'https://marincountygov.github.io/marin-data/id/'
+BASE = ID_BASE
 CONTEXT = 'https://schema.govfresh.com/v1/context.jsonld'
 BOOK_URL = None  # read from sources.json (see sources_lib.py)
 OFFSET = 2  # printed page number = PDF page number - 2
