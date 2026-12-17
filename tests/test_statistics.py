@@ -2,10 +2,12 @@
 """Tests for the ACS calculations in build_statistics.py, with made-up source values."""
 import importlib.util
 import math
+import sys
 import unittest
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(HERE))  # build_statistics imports id_base from the repo root
 spec = importlib.util.spec_from_file_location("build_statistics", HERE / "build_statistics.py")
 b = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(b)

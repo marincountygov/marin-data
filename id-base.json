@@ -1,0 +1,8 @@
+{
+  "notes": [
+    "The one setting for data ID addresses. Every @id starts with idBase. IDs are names, not links: they must never change, except once, by scripts/move-ids.py.",
+    "retired lists every address IDs used to start with. check_ids.py fails if one appears anywhere in this repo."
+  ],
+  "idBase": "https://marincountygov.github.io/marin-data/id/",
+  "retired": []
+}

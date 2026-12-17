@@ -3,7 +3,8 @@
 
   python3 check_locations.py --against origin/main
 
-Compares organizations/locations.json with the version at that git ref. A code is permanent: it is inside
+Compares organizations/locations.json with the version at that git ref. An ID moved by scripts/move-ids.py
+still names the same place. A code is permanent: it is inside
 links people have shared, and Marin Links Stats reads it back. A location may be renamed or added. A code may
 not be removed, so a place that closes keeps its record and its code.
 """
@@ -11,6 +12,8 @@ import json
 import subprocess
 import sys
 from pathlib import Path
+
+from id_base import current_id
 
 ROOT = Path(__file__).resolve().parent
 if "--against" not in sys.argv:
@@ -25,7 +28,7 @@ errors = []
 for old in before:
     if old["code"] not in now:
         errors.append(f"{old['code']}: this location code was removed. A code is permanent. Past links and Stats use it.")
-    elif now[old["code"]]["id"] != old["id"]:
+    elif current_id(now[old["code"]]["id"]) != current_id(old["id"]):  # a moved ID names the same place
         errors.append(f"{old['code']}: it now points at a different place. A code must keep meaning the same place.")
 print("\n".join(errors) if errors else f"ok: {len(before)} location codes at {ref} are all still here ({len(now)} now)")
 sys.exit(1 if errors else 0)

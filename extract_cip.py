@@ -21,9 +21,10 @@ import statistics
 import sys
 
 import sources_lib
+from id_base import ID_BASE
 from pathlib import Path
 
-BASE = 'https://marincountygov.github.io/marin-data/id/'
+BASE = ID_BASE
 CONTEXT = 'https://schema.govfresh.com/v1/context.jsonld'
 OFFSET = 0  # printed page number = PDF page number (the book's pages are numbered "PROPOSED CIP | n")
 # The day the book was last read. `estimatedCost` is true as of this date, so change it only when the book is read again
