@@ -1,7 +1,28 @@
 {
   "repo": "marin-skills",
-  "generatedAt": "2026-12-17T18:26:38.662Z",
+  "generatedAt": "2026-12-18T18:06:41.513Z",
   "updates": [
+    {
+      "number": 128,
+      "title": "Point app guides to shared form fields",
+      "body": "## Updates\n\n- App guides explain how to list form fields in one file.\n- They name the QR and Meeting Meter apps as examples to copy.",
+      "mergedAt": "2026-12-18T17:33:20Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/128"
+    },
+    {
+      "number": 127,
+      "title": "Point app skills at Zipper's word list move",
+      "body": "",
+      "mergedAt": "2026-12-18T16:08:23Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/127"
+    },
+    {
+      "number": 126,
+      "title": "Teach the guides to use word lists",
+      "body": "## Updates\n- The build and upkeep guides now say to keep words in word lists.\n- The writing and review guides say to read words from those lists.\n- The test guide adds the new word check.\n",
+      "mergedAt": "2026-12-17T23:02:38Z",
+      "url": "https://github.com/marincountygov/marin-skills/pull/126"
+    },
     {
       "number": 125,
       "title": "Tell app builders never to type the data ID address",
@@ -680,27 +701,6 @@
       "body": "",
       "mergedAt": "2026-10-21T23:37:05Z",
       "url": "https://github.com/marincountygov/marin-skills/pull/29"
-    },
-    {
-      "number": 28,
-      "title": "Update the app builder notes for the new buttons and forms",
-      "body": "",
-      "mergedAt": "2026-10-21T18:51:33Z",
-      "url": "https://github.com/marincountygov/marin-skills/pull/28"
-    },
-    {
-      "number": 27,
-      "title": "Point the app skill at the shared filter button",
-      "body": "The app builder skill now tells builders to use the shared button for hiding the filter panel instead of writing their own. The to-do list marks the move to the shared design system as done.",
-      "mergedAt": "2026-10-20T00:04:07Z",
-      "url": "https://github.com/marincountygov/marin-skills/pull/27"
-    },
-    {
-      "number": 26,
-      "title": "Update the app skills for the filter button",
-      "body": "The app builder skill now describes the button that hides the filter panel, including its icons, its name, and what to check. The to-do list tracks moving it into the shared design system.",
-      "mergedAt": "2026-10-19T23:21:15Z",
-      "url": "https://github.com/marincountygov/marin-skills/pull/26"
     }
   ]
 }

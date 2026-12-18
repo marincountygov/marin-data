@@ -1,7 +1,14 @@
 {
   "repo": "marin-os",
-  "generatedAt": "2026-12-17T18:26:34.469Z",
+  "generatedAt": "2026-12-18T18:06:38.549Z",
   "updates": [
+    {
+      "number": 138,
+      "title": "Lighter header on phones",
+      "body": "## Updates\n\n- On a phone, the header is one short row, with a smaller icon and no description.\n- On a phone, pages start closer to the top, and \"On this page\" starts closed.\n- A test checks that the description is hidden on phones and shown on wide screens.",
+      "mergedAt": "2026-12-17T20:04:49Z",
+      "url": "https://github.com/marincountygov/marin-os/pull/138"
+    },
     {
       "number": 137,
       "title": "Add the app to a home screen and open its pages offline",
@@ -113,13 +120,6 @@
       "body": "## Updates\n\n- Updates show each merged change once, with its title linked to it.\n- The page shows 10 at first, and a button adds 10 more, up to 100.\n- New changes get a check that flags hard-to-read titles and lists.\n",
       "mergedAt": "2026-12-10T19:56:10Z",
       "url": "https://github.com/marincountygov/marin-os/pull/122"
-    },
-    {
-      "number": 106,
-      "title": "Make the page checks faster",
-      "body": "## Updates\n\n- Page checks start faster and stop on their own if they get stuck.\n",
-      "mergedAt": "2026-12-03T23:34:07Z",
-      "url": "https://github.com/marincountygov/marin-os/pull/106"
     },
     {
       "number": 105,

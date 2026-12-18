@@ -1,7 +1,28 @@
 {
   "repo": "marin-meeting-meter",
-  "generatedAt": "2026-12-17T18:26:31.659Z",
+  "generatedAt": "2026-12-18T18:06:35.684Z",
   "updates": [
+    {
+      "number": 40,
+      "title": "Move all words and fields to word lists",
+      "body": "## Updates\n\n- Every word on the page now comes from one word list.\n- The meeting fields are drawn from a list, with the shared help buttons.\n- Headings and messages use the same wording as other apps.\n- The hidden file picker is no longer an extra stop for keyboard users.",
+      "mergedAt": "2026-12-18T17:31:33Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/40"
+    },
+    {
+      "number": 39,
+      "title": "Stop loading the visit counter",
+      "body": "## Updates\n\n- Meeting Meter no longer loads a visit counter from another server.\n- The page now runs only its own code and County data.",
+      "mergedAt": "2026-12-17T21:12:53Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/39"
+    },
+    {
+      "number": 38,
+      "title": "Lighter header on phones",
+      "body": "## Updates\n\n- On a phone, the header is one short row, with a smaller icon and no description.\n- On a phone, pages start closer to the top, and \"On this page\" starts closed.",
+      "mergedAt": "2026-12-17T20:08:09Z",
+      "url": "https://github.com/marincountygov/marin-meeting-meter/pull/38"
+    },
     {
       "number": 37,
       "title": "Let Meeting Meter be added to a home screen and work offline",

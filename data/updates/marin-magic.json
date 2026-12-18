@@ -1,7 +1,14 @@
 {
   "repo": "marin-magic",
-  "generatedAt": "2026-12-17T18:26:30.348Z",
+  "generatedAt": "2026-12-18T18:06:34.382Z",
   "updates": [
+    {
+      "number": 93,
+      "title": "Lighter header on phones",
+      "body": "## Updates\n\n- On a phone, the header is one short row, with a smaller icon and no description.\n- On a phone, pages start closer to the top, and \"On this page\" starts closed.",
+      "mergedAt": "2026-12-17T20:08:01Z",
+      "url": "https://github.com/marincountygov/marin-magic/pull/93"
+    },
     {
       "number": 92,
       "title": "Add the app to a home screen and use it offline",

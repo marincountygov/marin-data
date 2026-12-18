@@ -1,7 +1,14 @@
 {
   "repo": "marin-mentions",
-  "generatedAt": "2026-12-17T18:26:33.044Z",
+  "generatedAt": "2026-12-18T18:06:37.133Z",
   "updates": [
+    {
+      "number": 154,
+      "title": "Lighter header on phones",
+      "body": "## Updates\n\n- On a phone, the header is one short row, with a smaller icon and no description.\n- On a phone, pages start closer to the top, and \"On this page\" starts closed.",
+      "mergedAt": "2026-12-17T20:09:29Z",
+      "url": "https://github.com/marincountygov/marin-mentions/pull/154"
+    },
     {
       "number": 153,
       "title": "Add the app to a home screen and open its pages offline",
@@ -85,13 +92,6 @@
       "body": "## Updates\n\n- Updates show each merged change once, with its title linked to it.\n- The page shows 10 at first, and a button adds 10 more, up to 100.\n- New changes get a check that flags hard-to-read titles and lists.\n",
       "mergedAt": "2026-12-10T19:55:23Z",
       "url": "https://github.com/marincountygov/marin-mentions/pull/142"
-    },
-    {
-      "number": 130,
-      "title": "Use the shared Copy and Download buttons",
-      "body": "## Updates\n\n- Copy, Download and Share work the same as in other apps.\n- Tables sort the same way too.\n",
-      "mergedAt": "2026-12-05T01:01:34Z",
-      "url": "https://github.com/marincountygov/marin-mentions/pull/130"
     },
     {
       "number": 129,

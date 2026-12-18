@@ -1,7 +1,14 @@
 {
   "repo": "marin-census",
-  "generatedAt": "2026-12-17T18:26:16.062Z",
+  "generatedAt": "2026-12-18T18:06:20.368Z",
   "updates": [
+    {
+      "number": 52,
+      "title": "Lighter header on phones",
+      "body": "## Updates\n\n- On a phone, the header is one short row, with a smaller icon and no description.\n- On a phone, pages start closer to the top, and \"On this page\" starts closed.",
+      "mergedAt": "2026-12-17T20:06:41Z",
+      "url": "https://github.com/marincountygov/marin-census/pull/52"
+    },
     {
       "number": 51,
       "title": "Add the app to a home screen and open its pages offline",

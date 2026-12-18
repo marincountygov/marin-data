@@ -1,7 +1,28 @@
 {
   "repo": "marin-zipper",
-  "generatedAt": "2026-12-17T18:26:44.445Z",
+  "generatedAt": "2026-12-18T18:06:46.763Z",
   "updates": [
+    {
+      "number": 81,
+      "title": "Get the shared \"required\" word",
+      "body": "## Updates\n\n- Zipper picks up the newest shared fixes for forms and words.\n- The word \"required\" now comes from the shared word list.",
+      "mergedAt": "2026-12-18T17:32:38Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/81"
+    },
+    {
+      "number": 80,
+      "title": "Keep every word Zipper shows in one word list",
+      "body": "## Updates\n\n- Every word on the page now comes from one word list, so wording is easy to check and change.\n- Labels and help text now match, like \"Last name\" and \"Date of birth.\"\n- Messages use one spelling, like \"Couldn't\" and \"canceled.\"\n- The page works the same as before.\n",
+      "mergedAt": "2026-12-18T16:07:58Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/80"
+    },
+    {
+      "number": 79,
+      "title": "Lighter header on phones",
+      "body": "## Updates\n\n- On a phone, the header is one short row, with a smaller icon and no description.\n- On a phone, pages start closer to the top, and \"On this page\" starts closed.",
+      "mergedAt": "2026-12-17T20:07:28Z",
+      "url": "https://github.com/marincountygov/marin-zipper/pull/79"
+    },
     {
       "number": 78,
       "title": "Add the app to a home screen and use it offline",

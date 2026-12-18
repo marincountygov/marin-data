@@ -1,7 +1,14 @@
 {
   "repo": "marin-chat",
-  "generatedAt": "2026-12-17T18:26:17.475Z",
+  "generatedAt": "2026-12-18T18:06:21.726Z",
   "updates": [
+    {
+      "number": 43,
+      "title": "Lighter header on phones",
+      "body": "## Updates\n\n- On a phone, the header is one short row, with a smaller icon and no description.\n- On a phone, pages start closer to the top, and \"On this page\" starts closed.",
+      "mergedAt": "2026-12-17T20:07:41Z",
+      "url": "https://github.com/marincountygov/marin-chat/pull/43"
+    },
     {
       "number": 42,
       "title": "Add the app to a phone or computer home screen",

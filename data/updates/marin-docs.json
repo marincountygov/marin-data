@@ -1,7 +1,28 @@
 {
   "repo": "marin-docs",
-  "generatedAt": "2026-12-17T18:26:23.262Z",
+  "generatedAt": "2026-12-18T18:06:27.384Z",
   "updates": [
+    {
+      "number": 156,
+      "title": "Close the document list on phones",
+      "body": "## Updates\n\n- On a phone, the list of documents starts closed.\n- A button at the top names the set and the page being read, and opens the list.\n- On a wider screen the list is always open.\n- On a regulation, the text now starts much higher on a phone.",
+      "mergedAt": "2026-12-17T20:21:16Z",
+      "url": "https://github.com/marincountygov/marin-docs/pull/156"
+    },
+    {
+      "number": 155,
+      "title": "Lighter header and less space between boxes on phones",
+      "body": "## Updates\n\n- On a phone, the header is one short row, with a smaller icon and no description.\n- On a phone, \"On this page\" starts closed, and the document list, \"On this page\" and the text sit closer together.",
+      "mergedAt": "2026-12-17T20:04:36Z",
+      "url": "https://github.com/marincountygov/marin-docs/pull/155"
+    },
+    {
+      "number": 154,
+      "title": "Less space between boxes on phones",
+      "body": "## Updates\n\n- On a phone, the document list, \"On this page\" and the text sit closer together.\n- The text of a regulation starts higher on the screen.",
+      "mergedAt": "2026-12-17T19:43:25Z",
+      "url": "https://github.com/marincountygov/marin-docs/pull/154"
+    },
     {
       "number": 153,
       "title": "Keep personnel rule search working when record names move",
@@ -113,27 +134,6 @@
       "body": "## Updates\n\n- Updates show each merged change once, with its title linked to it.\n- The page shows 10 at first, and a button adds 10 more, up to 100.\n- New changes get a check that flags hard-to-read titles and lists.\n",
       "mergedAt": "2026-12-10T19:54:42Z",
       "url": "https://github.com/marincountygov/marin-docs/pull/138"
-    },
-    {
-      "number": 122,
-      "title": "Check the steps in the playbook",
-      "body": "## Updates\n\n- A check makes sure the playbook steps use the shared steps layout.\n",
-      "mergedAt": "2026-12-03T17:49:05Z",
-      "url": "https://github.com/marincountygov/marin-docs/pull/122"
-    },
-    {
-      "number": 121,
-      "title": "Say Marin County in the browser tab",
-      "body": "## Updates\n\n- The browser tab title ends in Marin County on the home page.\n",
-      "mergedAt": "2026-12-03T16:10:38Z",
-      "url": "https://github.com/marincountygov/marin-docs/pull/121"
-    },
-    {
-      "number": 120,
-      "title": "Use the newest County data",
-      "body": "## Updates\n\n- The app uses the newest County data.\n",
-      "mergedAt": "2026-12-03T01:53:24Z",
-      "url": "https://github.com/marincountygov/marin-docs/pull/120"
     },
     {
       "number": 119,

@@ -1,7 +1,70 @@
 {
   "repo": "marin-ui",
-  "generatedAt": "2026-12-17T18:26:42.834Z",
+  "generatedAt": "2026-12-18T18:06:45.432Z",
   "updates": [
+    {
+      "number": 194,
+      "title": "Set up shared form fields",
+      "body": "## Updates\n\n- Forms now follow one shared pattern that every app can use.\n- Fields get shared styles for help buttons, choice boxes, checkboxes and sliders.\n- The form pattern checks for mistakes, such as a choice list on a number field.",
+      "mergedAt": "2026-12-18T17:29:03Z",
+      "url": "https://github.com/marincountygov/marin-ui/pull/194"
+    },
+    {
+      "number": 193,
+      "title": "Catch three dots and cancelled in word lists",
+      "body": "## Updates\n\n- Word lists now catch three dots in place of a real ellipsis.\n- Word lists now catch the spelling \"cancelled.\" We use \"canceled.\"\n- The guide says a place for words holds only words.\n",
+      "mergedAt": "2026-12-18T16:05:07Z",
+      "url": "https://github.com/marincountygov/marin-ui/pull/193"
+    },
+    {
+      "number": 192,
+      "title": "Add a card style for yearly team numbers",
+      "body": "## Updates\n\n- Adds a bold card style that shows a team's year in big numbers, with large shapes and bright colors based on County colors.\n- Adds five icons the first set of cards needs.\n- Checks that every color pair is easy to read in light and dark mode.",
+      "mergedAt": "2026-12-18T01:15:28Z",
+      "url": "https://github.com/marincountygov/marin-ui/pull/192"
+    },
+    {
+      "number": 191,
+      "title": "Add word list, tab list and form formats",
+      "body": "## Updates\n- Apps can now keep their words in one word list that is checked before it ships.\n- Tabs and forms each have a list format that apps can fill in.\n- The components guide shows where words come from and fixes a few error lines.\n",
+      "mergedAt": "2026-12-17T22:48:02Z",
+      "url": "https://github.com/marincountygov/marin-ui/pull/191"
+    },
+    {
+      "number": 190,
+      "title": "Remove the finished phone header plan",
+      "body": "## Updates\n\n- The phone header plan is finished, so it is removed.",
+      "mergedAt": "2026-12-17T20:30:09Z",
+      "url": "https://github.com/marincountygov/marin-ui/pull/190"
+    },
+    {
+      "number": 189,
+      "title": "Describe the closed document list on phones",
+      "body": "## Updates\n\n- The guide for the document list now says it starts closed on phones, behind a button that names the set and the page being read.\n- The phone plan marks the release and the document list as done.",
+      "mergedAt": "2026-12-17T20:21:33Z",
+      "url": "https://github.com/marincountygov/marin-ui/pull/189"
+    },
+    {
+      "number": 188,
+      "title": "Less empty space on document pages on phones",
+      "body": "## Updates\n\n- On a phone, document pages have less empty space at the top and sides, so their text lines up with the app name.\n- On a phone, \"On this page\" sits closer to the text under it.\n- The plan lists what the phone review found and adds a next step: the Docs document list starts closed on phones.",
+      "mergedAt": "2026-12-17T20:01:04Z",
+      "url": "https://github.com/marincountygov/marin-ui/pull/188"
+    },
+    {
+      "number": 187,
+      "title": "Less empty space on document pages on phones",
+      "body": "## Updates\n\n- On a phone, document pages have less empty space at the top and sides, so their text lines up with the app name.\n- On a phone, \"On this page\" sits closer to the text under it.",
+      "mergedAt": "2026-12-17T19:43:21Z",
+      "url": "https://github.com/marincountygov/marin-ui/pull/187"
+    },
+    {
+      "number": 186,
+      "title": "Make the app header lighter on phones",
+      "body": "## Updates\n- On a phone, the app header is one short row: a smaller icon, the app name and the Menu button, with no description.\n- On a phone, \"On this page\" starts closed. A button in its heading opens it, so the page starts with its text.\n- On a phone, there is less empty space above and below the page, under the search, and the page title is a little smaller.\n",
+      "mergedAt": "2026-12-17T19:12:35Z",
+      "url": "https://github.com/marincountygov/marin-ui/pull/186"
+    },
     {
       "number": 185,
       "title": "Point offline help to the shared setup",
@@ -162,69 +225,6 @@
       "body": "## Updates\n\n- An older updates list that no page used is gone.\n- The Updates page in every app lists merged changes, 10 at a time.\n",
       "mergedAt": "2026-12-10T19:57:26Z",
       "url": "https://github.com/marincountygov/marin-ui/pull/163"
-    },
-    {
-      "number": 140,
-      "title": "Use the shared buttons and table sort on the demo page",
-      "body": "## Updates\n\n- The demo page uses the shared buttons and table sort.\n",
-      "mergedAt": "2026-12-05T03:03:06Z",
-      "url": "https://github.com/marincountygov/marin-ui/pull/140"
-    },
-    {
-      "number": 139,
-      "title": "Remove the old Copy and Share buttons",
-      "body": "## Updates\n\n- The old Copy and Share buttons are gone, since every app uses the shared ones.\n",
-      "mergedAt": "2026-12-05T02:36:44Z",
-      "url": "https://github.com/marincountygov/marin-ui/pull/139"
-    },
-    {
-      "number": 138,
-      "title": "Add sort icons",
-      "body": "## Updates\n\n- Sort buttons have their own icons.\n- Page buttons show as icons only.\n",
-      "mergedAt": "2026-12-04T22:48:35Z",
-      "url": "https://github.com/marincountygov/marin-ui/pull/138"
-    },
-    {
-      "number": 137,
-      "title": "Make tinted buttons easier to read",
-      "body": "## Updates\n\n- Tinted buttons and chips meet the highest contrast level.\n- A menu closes when focus leaves it.\n",
-      "mergedAt": "2026-12-04T21:33:44Z",
-      "url": "https://github.com/marincountygov/marin-ui/pull/137"
-    },
-    {
-      "number": 136,
-      "title": "Name the Email choice in the Share menu",
-      "body": "## Updates\n\n- The Email choice in the Share menu says what it does.\n",
-      "mergedAt": "2026-12-04T21:20:51Z",
-      "url": "https://github.com/marincountygov/marin-ui/pull/136"
-    },
-    {
-      "number": 135,
-      "title": "Use one set of page buttons everywhere",
-      "body": "## Updates\n\n- Every page has the same set of buttons.\n- Every page prints cleanly.\n",
-      "mergedAt": "2026-12-04T20:41:53Z",
-      "url": "https://github.com/marincountygov/marin-ui/pull/135"
-    },
-    {
-      "number": 134,
-      "title": "Show where each link goes",
-      "body": "## Updates\n\n- Links to other sites show an icon and say they open another site.\n",
-      "mergedAt": "2026-12-04T01:49:16Z",
-      "url": "https://github.com/marincountygov/marin-ui/pull/134"
-    },
-    {
-      "number": 133,
-      "title": "Show what a link does with an icon and words",
-      "body": "## Updates\n\n- Links to a phone, email, file or another site show an icon and words.\n",
-      "mergedAt": "2026-12-04T01:15:14Z",
-      "url": "https://github.com/marincountygov/marin-ui/pull/133"
-    },
-    {
-      "number": 132,
-      "title": "Load a view's tools when the view first opens",
-      "body": "## Updates\n\n- A view loads its tools only when you first open it.\n",
-      "mergedAt": "2026-12-04T00:05:15Z",
-      "url": "https://github.com/marincountygov/marin-ui/pull/132"
     },
     {
       "number": 131,

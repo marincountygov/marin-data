@@ -1,7 +1,35 @@
 {
   "repo": "marin-app-template",
-  "generatedAt": "2026-12-17T18:26:11.876Z",
+  "generatedAt": "2026-12-18T18:06:16.156Z",
   "updates": [
+    {
+      "number": 104,
+      "title": "Explain shared form fields",
+      "body": "## Updates\n\n- New apps learn how to list their form fields in one file.\n- Page tests keep all of the page's words, so they test what people see.",
+      "mergedAt": "2026-12-18T17:32:51Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/104"
+    },
+    {
+      "number": 103,
+      "title": "Start new apps with the latest word list tools",
+      "body": "## Updates\n\n- New apps start with the latest shared parts.\n- The guide shows how to test words and how tabs keep their own state.\n",
+      "mergedAt": "2026-12-18T16:08:06Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/103"
+    },
+    {
+      "number": 102,
+      "title": "Start new apps with a word list",
+      "body": "## Updates\n- New apps start with a word list for their words.\n- The page shows a loading line, and a clear line when the page can't run.\n- The checks fail if a word is typed straight into a page.\n",
+      "mergedAt": "2026-12-17T23:02:15Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/102"
+    },
+    {
+      "number": 101,
+      "title": "Lighter header on phones",
+      "body": "## Updates\n\n- On a phone, the header is one short row, with a smaller icon and no description.\n- On a phone, pages start closer to the top, and \"On this page\" starts closed.",
+      "mergedAt": "2026-12-17T20:05:04Z",
+      "url": "https://github.com/marincountygov/marin-app-template/pull/101"
+    },
     {
       "number": 100,
       "title": "Set up new apps for home screens and offline use",
@@ -673,27 +701,6 @@
       "body": "marin.yml follows the same APP_NAME/APP_DESCRIPTION/APP_OWNER/APP_REPO placeholder convention as index.html and README.md. AGENTS.md documents the template repo itself; new apps get their own app-shaped version as part of the build workflow rather than a copy of this one.\r\n\r\n## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin UI and design\r\n\r\n- [ ] Uses existing marin-ui components and patterns where available.\r\n- [ ] No unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Documentation\r\n\r\n- [ ] App-specific documentation updated.\r\n",
       "mergedAt": "2026-08-14T21:08:19Z",
       "url": "https://github.com/marincountygov/marin-app-template/pull/5"
-    },
-    {
-      "number": 4,
-      "title": "Rename Help to About, single-line Updates status",
-      "body": "The starter's About tab replaces Help (label, heading, README). Updates status settles on \"APP_NAME release notes.\" once loaded instead of a separate line, and README/data-updates-repo docs mention the new data-app-name attribute this depends on.\r\n\r\n## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin UI and design\r\n\r\n- [ ] Uses existing marin-ui components and patterns where available.\r\n- [ ] No unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Documentation\r\n\r\n- [ ] App-specific documentation updated.\r\n",
-      "mergedAt": "2026-08-14T19:09:26Z",
-      "url": "https://github.com/marincountygov/marin-app-template/pull/4"
-    },
-    {
-      "number": 3,
-      "title": "Update URLs for marinos/marindocs/marinmagic/marinwaymaker repo renames",
-      "body": "Update the MarinOS-banner links and vendored app-shell.js bundle to the new marin-os/marin-docs/marin-magic/marin-waymaker URLs. GitHub does not redirect Pages URLs on rename, so the old URLs are already dead.\r\n\r\n## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin UI and design\r\n\r\n- [ ] Uses existing marin-ui components and patterns where available.\r\n- [ ] No unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Documentation\r\n\r\n- [ ] App-specific documentation updated.\r\n",
-      "mergedAt": "2026-08-14T16:33:20Z",
-      "url": "https://github.com/marincountygov/marin-app-template/pull/3"
-    },
-    {
-      "number": 2,
-      "title": "Sync marin-ui bundle 1.7.2 (dynamic MarinOS banner menu, Docs shell v2)",
-      "body": "## Summary\r\n\r\nDescribe the change.\r\n\r\n## Marin UI and design\r\n\r\n- [ ] Uses existing marin-ui components and patterns where available.\r\n- [ ] No unnecessary new UI patterns introduced.\r\n- [ ] Keyboard interaction tested.\r\n- [ ] Responsive behavior tested.\r\n\r\n## Content and accessibility\r\n\r\n- [ ] Content reviewed for plain language.\r\n- [ ] Accessibility checks completed.\r\n\r\n## Documentation\r\n\r\n- [ ] App-specific documentation updated.\r\n",
-      "mergedAt": "2026-08-14T00:09:07Z",
-      "url": "https://github.com/marincountygov/marin-app-template/pull/2"
     }
   ]
 }

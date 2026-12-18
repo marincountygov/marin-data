@@ -1,7 +1,14 @@
 {
   "repo": "marin-anonymizer",
-  "generatedAt": "2026-12-17T18:26:08.727Z",
+  "generatedAt": "2026-12-18T18:06:13.296Z",
   "updates": [
+    {
+      "number": 82,
+      "title": "Lighter header on phones",
+      "body": "## Updates\n\n- On a phone, the header is one short row, with a smaller icon and no description.\n- On a phone, pages start closer to the top, and \"On this page\" starts closed.",
+      "mergedAt": "2026-12-17T20:04:57Z",
+      "url": "https://github.com/marincountygov/marin-anonymizer/pull/82"
+    },
     {
       "number": 81,
       "title": "Add the app to a home screen and use it offline",

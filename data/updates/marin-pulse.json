@@ -1,7 +1,21 @@
 {
   "repo": "marin-pulse",
-  "generatedAt": "2026-12-17T18:26:35.830Z",
+  "generatedAt": "2026-12-18T18:06:39.926Z",
   "updates": [
+    {
+      "number": 52,
+      "title": "Add Wrapped, a team's year in numbers",
+      "body": "## Updates\n\n- Adds a Wrapped card to the home page.\n- Adds Legislative Affairs Wrapped 2026: eight big-number cards about the team's year.\n- Click any card, or the Fullscreen button, to step through the cards full screen.",
+      "mergedAt": "2026-12-18T01:21:23Z",
+      "url": "https://github.com/marincountygov/marin-pulse/pull/52"
+    },
+    {
+      "number": 51,
+      "title": "Lighter header on phones",
+      "body": "## Updates\n\n- On a phone, the header is one short row, with a smaller icon and no description.\n- On a phone, pages start closer to the top, and \"On this page\" starts closed.",
+      "mergedAt": "2026-12-17T20:08:19Z",
+      "url": "https://github.com/marincountygov/marin-pulse/pull/51"
+    },
     {
       "number": 50,
       "title": "Add the app to a home screen and open its pages offline",

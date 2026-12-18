@@ -1,7 +1,35 @@
 {
   "repo": "marin-digital-standards",
-  "generatedAt": "2026-12-17T18:26:21.630Z",
+  "generatedAt": "2026-12-18T18:06:25.939Z",
   "updates": [
+    {
+      "number": 84,
+      "title": "Say how to mark required fields",
+      "body": "## Updates\n\n- Required fields say \"required\" in words, not with a star.\n- The help button for a field must work with a keyboard and be big enough to tap.\n- Short help goes under a field, and longer help goes behind its help button.",
+      "mergedAt": "2026-12-18T17:33:08Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/84"
+    },
+    {
+      "number": 83,
+      "title": "Add more one-spelling rules for app words",
+      "body": "",
+      "mergedAt": "2026-12-18T16:08:27Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/83"
+    },
+    {
+      "number": 82,
+      "title": "Add the rule that words come from lists",
+      "body": "## Updates\n- A new rule says words and screens come from lists, not typed into pages.\n- The writing guide says where an app's words live.\n",
+      "mergedAt": "2026-12-17T23:02:30Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/82"
+    },
+    {
+      "number": 81,
+      "title": "Take the visit counter off the approved list",
+      "body": "",
+      "mergedAt": "2026-12-17T21:13:03Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/81"
+    },
     {
       "number": 80,
       "title": "Add the home screen and offline standard",
