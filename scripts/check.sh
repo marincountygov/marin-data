@@ -9,7 +9,7 @@ bash -n scripts/check.sh
 bash -n scripts/build.sh
 bash -n scripts/lock.sh
 bash -n scripts/data_sync.sh
-python3 -m py_compile check_sources.py check_orgs.py check_consumers.py check_copies.py check_brand.py check_projects.py check_engage.py check_schemagov.py copies.py sources_lib.py scripts/sync_consumer.py scripts/sync_copies.py \
+python3 -m py_compile check_sources.py check_orgs.py check_consumers.py check_copies.py check_brand.py check_projects.py check_engage.py check_wrapped.py check_schemagov.py copies.py sources_lib.py scripts/sync_consumer.py scripts/sync_copies.py \
   build_sources.py build_org_links.py build_place_links.py build_event_links.py build_place_aliases.py build_facility_list.py build_location_list.py build_person_links.py build_service_links.py build_topic_links.py check_locations.py check_codes.py check_search_hints.py place_lib.py build_org_aliases.py build_org_index.py build_search_index.py extract_pmr.py extract_acs.py build_statistics.py check_statistics.py \
   id_base.py ids_lib.py check_ids.py scripts/move-ids.py
 
@@ -39,6 +39,8 @@ python3 check_consumers.py          # every file a consumer copies exists
 python3 check_brand.py              # brand.json files and their assets agree
 python3 check_projects.py           # the shared list of projects is well formed
 python3 check_engage.py             # the Engage campaigns name real projects and organizations
+python3 check_wrapped.py            # each team's Wrapped file is well formed
+python3 tests/test_wrapped.py -q 2>&1 | tail -1   # the Wrapped check catches each kind of mistake
 # The MarinOS Tech, Lighthouse and Updates scripts, without the network. Their weekly results are on the data branch.
 for script in scripts/marinos/*.js; do node --check "$script"; done
 node scripts/marinos/test-lighthouse.js

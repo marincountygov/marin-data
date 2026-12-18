@@ -28,6 +28,7 @@ Published at https://marincountygov.github.io/marin-data/. Every file in this re
 | `organizations/place-aliases.json` | Other names for each place (such as `D3` for District 3), and the name an app shows for it | Generated | marin-reach |
 | `projects/projects.json` | The projects and campaigns the apps show: each with a Links campaign code, whether Reach lists it and Mentions watches its name, whether Pulse lists it, and the organization that runs it (`owner`) | By hand | marin-links, marin-reach, marin-mentions, marin-pulse |
 | `engage/campaigns.json` | The Engage Marin campaigns, each for one project or one organization, with its questions and their links | By hand | marin-pulse |
+| `wrapped/<id>.json` | Each team's Wrapped: its year in big numbers, one file per team per year, shape in `schemas/wrapped.schema.json` | By hand | marin-pulse |
 | `organizations/index.json` | A short list of every organization: id, name, other names, type and parent | Generated | marin-os |
 | `output/sources.json` | The older shape of `sources.json` that some app scripts still read | Generated | marin-budget, marin-pulse |
 | `brand/<slug>/` | Each brand's `brand.json` and its logo and picture files | By hand | marin-brand |
@@ -52,6 +53,8 @@ The files marked "Generated" are never edited by hand. Change what they come fro
 Never reuse or renumber a code. Run `python3 check_projects.py`. The apps pick it up on their next scheduled update, or run Data sync in each one. An engagement in Marin Reach for a project that is not in this list fails its build.
 
 **Add an Engage campaign:** add an entry to `engage/campaigns.json` with an `id`, its `name` and `url`, either `project` (an id from `projects/projects.json`) or `organization` (the last part of its id), and its `questions` (each with `text` and `url`). Run `python3 check_engage.py`.
+
+**Add a Wrapped:** copy `wrapped/legislative-affairs-2026.json` to `wrapped/<name>-<year>.json` and set its `id` to the same name. Set `subject` to the `@id` of the organization or program (from `output/organizations.jsonld` or `output/programs.jsonld`), and use the team's own words and numbers. Each slide is `intro`, `metric` (one number), `comparison` (two) or `summary` (the slides it lists in `highlightSlideIds`). The allowed themes and icons are in `schemas/wrapped.schema.json`. The `id` is the page's address, so never change it once published. Run `python3 check_wrapped.py`.
 
 **Add an organization that is not on the agencies list** (a unit that apps name but that has no web page or code yet): add a record to `output/organizations.jsonld`. Copy a similar one. It needs a name, a classification, `areaServed`, a `parentOrganization`, and an `identifier` (use `gs:local` with the slug if no app has one). Then list it in its parent's `department` (or `subOrganization`) list. Do not add it to `organizations/agencies.json` unless it should appear in the agency picker in marin-links. Run `bash scripts/build.sh`. The schemaGov check fails if the record is incomplete.
 
