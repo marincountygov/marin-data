@@ -1,7 +1,14 @@
 {
   "repo": "marin-digital-standards",
-  "generatedAt": "2026-12-18T18:06:25.939Z",
+  "generatedAt": "2026-12-19T17:37:31.465Z",
   "updates": [
+    {
+      "number": 85,
+      "title": "Add the bright Wrapped colors",
+      "body": "## Updates\n\n- Adds a bright color set for yearly team number slides, based on County colors.\n- Says these colors are for those slides only.",
+      "mergedAt": "2026-12-18T21:32:20Z",
+      "url": "https://github.com/marincountygov/marin-digital-standards/pull/85"
+    },
     {
       "number": 84,
       "title": "Say how to mark required fields",

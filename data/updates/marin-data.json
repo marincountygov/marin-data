@@ -1,7 +1,21 @@
 {
   "repo": "marin-data",
-  "generatedAt": "2026-12-18T18:06:24.453Z",
+  "generatedAt": "2026-12-19T17:37:30.189Z",
   "updates": [
+    {
+      "number": 65,
+      "title": "Add the DITO Wrapped numbers for 2026",
+      "body": "## Updates\n\n- Adds the 2026 Wrapped numbers for Digital, Innovation and Transformation.\n- Marin Pulse builds its Wrapped page from this file.\n",
+      "mergedAt": "2026-12-19T00:17:45Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/65"
+    },
+    {
+      "number": 64,
+      "title": "Keep Wrapped numbers with the rest of the County data",
+      "body": "## Updates\n\n- Keeps each team's Wrapped numbers in the shared County data, with a check that catches mistakes.\n- Sends those numbers to Marin Pulse along with the rest of its data.\n",
+      "mergedAt": "2026-12-18T21:43:32Z",
+      "url": "https://github.com/marincountygov/marin-data/pull/64"
+    },
     {
       "number": 63,
       "title": "Keep the data ID address in one setting",
