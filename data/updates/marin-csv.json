@@ -1,7 +1,14 @@
 {
   "repo": "marin-csv",
-  "generatedAt": "2026-12-20T17:45:12.085Z",
+  "generatedAt": "2026-12-21T21:40:15.463Z",
   "updates": [
+    {
+      "number": 51,
+      "title": "Add new feature: bulk CSV-to-Excel converter",
+      "body": "## Updates\r\n\r\n- Extend Marin CSV from a standalone CSV reader/editor into a multipurpose CSV utility by integrating bulk CSV-to-XLSX conversion. This consolidates the functionality of Marin CSV and the previously standalone Marin CSV to Excel application into a single MarinOS application.\r\n- All file processing remains client-side, with no server-side processing, file uploads, or Microsoft Excel installation required.",
+      "mergedAt": "2026-12-21T19:43:43Z",
+      "url": "https://github.com/marincountygov/marin-csv/pull/51"
+    },
     {
       "number": 50,
       "title": "Lighter header on phones",
