@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:27:03.786Z",
+  "generatedAt": "2026-12-21T19:29:06.488Z",
   "source": {
     "name": "GitHub",
     "apis": [
@@ -18,15 +18,15 @@
       "repository": "marincountygov/marin-os",
       "url": "https://github.com/marincountygov/marin-os",
       "license": "MIT",
-      "pushedAt": "2026-12-14T22:24:13Z",
+      "pushedAt": "2026-12-17T20:22:19Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-14T22:26:44.784Z",
+        "fetchedAt": "2026-12-21T19:28:49.350Z",
         "percentages": {
-          "JavaScript": 54.3,
-          "Python": 27,
-          "HTML": 17,
-          "Shell": 1.4,
+          "JavaScript": 42.7,
+          "Python": 34,
+          "HTML": 20.7,
+          "Shell": 2.1,
           "CSS": 0.4
         },
         "primary": "JavaScript"
@@ -46,7 +46,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-14T22:26:45Z",
+          "generated": "2026-12-21T19:28:49Z",
           "source": "GitHub dependency graph",
           "packages": 7,
           "path": "tech/sbom/marin-os.spdx.json"
@@ -57,13 +57,16 @@
         "components": [
           {
             "name": "Marin App Shell",
-            "version": "3.9.0",
+            "version": "3.17.0",
             "license": "MIT License"
           },
           {
             "name": "Marin UI",
-            "version": "2.4.2",
+            "version": "2.6.1",
             "license": "MIT License"
+          },
+          {
+            "name": "Icons and fonts"
           }
         ]
       },
@@ -80,16 +83,16 @@
       "repository": "marincountygov/marin-magic",
       "url": "https://github.com/marincountygov/marin-magic",
       "license": "MIT",
-      "pushedAt": "2026-12-12T00:40:39Z",
+      "pushedAt": "2026-12-17T20:23:02Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-14T22:26:46.518Z",
+        "fetchedAt": "2026-12-21T19:28:50.878Z",
         "percentages": {
-          "Python": 53.9,
-          "JavaScript": 22.6,
-          "HTML": 15.8,
-          "Shell": 5.2,
-          "CSS": 2.4
+          "Python": 48.8,
+          "JavaScript": 28.8,
+          "HTML": 14.1,
+          "Shell": 6.1,
+          "CSS": 2.2
         },
         "primary": "Python"
       },
@@ -109,7 +112,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-14T22:26:46Z",
+          "generated": "2026-12-21T19:28:51Z",
           "source": "GitHub dependency graph",
           "packages": 7,
           "path": "tech/sbom/marin-magic.spdx.json"
@@ -120,18 +123,22 @@
         "components": [
           {
             "name": "Marin App Shell",
-            "version": "3.9.0",
+            "version": "3.17.0",
             "license": "MIT License"
           },
           {
             "name": "Marin UI",
-            "version": "2.4.2",
+            "version": "2.6.1",
             "license": "MIT License"
           },
           {
             "name": "SheetJS Community Edition",
             "version": "0.20.3",
             "license": "Apache License 2.0 (`vendor/xlsx-LICENSE.txt`)"
+          },
+          {
+            "name": "Marin App Shell, the version in `vendor/marinos/manifest.json`",
+            "license": "MIT License"
           },
           {
             "name": "Lucide icons",
@@ -163,16 +170,16 @@
       "repository": "marincountygov/marin-docs",
       "url": "https://github.com/marincountygov/marin-docs",
       "license": "MIT",
-      "pushedAt": "2026-12-14T20:06:16Z",
+      "pushedAt": "2026-12-17T20:22:15Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-14T22:26:48.574Z",
+        "fetchedAt": "2026-12-21T19:28:51.835Z",
         "percentages": {
-          "HTML": 90.4,
-          "JavaScript": 4.6,
-          "Python": 4,
-          "CSS": 0.8,
-          "Shell": 0.2
+          "HTML": 87.8,
+          "JavaScript": 6,
+          "Python": 4.8,
+          "CSS": 1,
+          "Shell": 0.3
         },
         "primary": "HTML"
       },
@@ -191,7 +198,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-14T22:26:48Z",
+          "generated": "2026-12-21T19:28:52Z",
           "source": "GitHub dependency graph",
           "packages": 7,
           "path": "tech/sbom/marin-docs.spdx.json"
@@ -202,12 +209,12 @@
         "components": [
           {
             "name": "Marin App Shell",
-            "version": "3.9.0",
+            "version": "3.17.0",
             "license": "MIT License"
           },
           {
             "name": "Marin UI",
-            "version": "2.4.2",
+            "version": "2.6.1",
             "license": "MIT License"
           },
           {
@@ -217,11 +224,6 @@
           {
             "name": "Open Sans",
             "license": "SIL Open Font License 1.1"
-          },
-          {
-            "name": "Chart.js",
-            "version": "4.5.1",
-            "license": "MIT License (`vendor/chart.min.js`, license in `vendor/CHART_LICENSE.md`), used to draw the charts on Organization pages"
           }
         ]
       },
@@ -239,40 +241,39 @@
       "repository": "marincountygov/marin-mentions",
       "url": "https://github.com/marincountygov/marin-mentions",
       "license": "MIT",
-      "pushedAt": "2026-12-12T00:40:46Z",
+      "pushedAt": "2026-12-17T20:23:10Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-14T22:26:49.622Z",
+        "fetchedAt": "2026-12-21T19:28:52.787Z",
         "percentages": {
-          "JavaScript": 76.2,
-          "Python": 16.7,
-          "HTML": 4,
+          "JavaScript": 75.4,
+          "Python": 17.4,
+          "HTML": 3.9,
           "CSS": 2,
-          "Shell": 1
+          "Shell": 1.3
         },
         "primary": "JavaScript"
       },
       "dependencies": {
         "status": "success",
-        "total": 18,
-        "direct": 10,
-        "transitive": 8,
+        "total": 16,
+        "direct": 9,
+        "transitive": 7,
         "byEcosystem": {
           "pypi": 1,
-          "npm": 10,
+          "npm": 8,
           "githubactions": 7
         },
         "licenses": [
           "Apache-2.0",
-          "MIT",
-          "Python-2.0"
+          "MIT"
         ],
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-14T22:26:49Z",
+          "generated": "2026-12-21T19:28:53Z",
           "source": "GitHub dependency graph",
-          "packages": 19,
+          "packages": 17,
           "path": "tech/sbom/marin-mentions.spdx.json"
         }
       },
@@ -281,17 +282,12 @@
         "components": [
           {
             "name": "Marin App Shell",
-            "version": "3.9.0",
+            "version": "3.17.0",
             "license": "MIT License"
           },
           {
             "name": "Marin UI",
-            "version": "2.4.2",
-            "license": "MIT License"
-          },
-          {
-            "name": "Chart.js",
-            "version": "4.5.1",
+            "version": "2.6.1",
             "license": "MIT License"
           }
         ]
@@ -346,16 +342,16 @@
       "repository": "marincountygov/marin-anonymizer",
       "url": "https://github.com/marincountygov/marin-anonymizer",
       "license": "MIT",
-      "pushedAt": "2026-12-12T00:40:08Z",
+      "pushedAt": "2026-12-17T20:22:23Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-14T22:26:52.701Z",
+        "fetchedAt": "2026-12-21T19:28:55.614Z",
         "percentages": {
-          "JavaScript": 40.3,
-          "Python": 39.1,
-          "HTML": 13.8,
-          "Shell": 3.7,
-          "CSS": 3.1
+          "JavaScript": 43.4,
+          "Python": 36.4,
+          "HTML": 12.8,
+          "Shell": 4.4,
+          "CSS": 2.9
         },
         "primary": "JavaScript"
       },
@@ -375,7 +371,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-14T22:26:52Z",
+          "generated": "2026-12-21T19:28:55Z",
           "source": "GitHub dependency graph",
           "packages": 7,
           "path": "tech/sbom/marin-anonymizer.spdx.json"
@@ -386,12 +382,12 @@
         "components": [
           {
             "name": "Marin App Shell",
-            "version": "3.9.0",
+            "version": "3.17.0",
             "license": "MIT License"
           },
           {
             "name": "Marin UI",
-            "version": "2.4.2",
+            "version": "2.6.1",
             "license": "MIT License"
           },
           {
@@ -404,6 +400,10 @@
           },
           {
             "name": "Shell notices"
+          },
+          {
+            "name": "Marin App Shell, the version in `vendor/marinos/manifest.json`",
+            "license": "MIT License"
           },
           {
             "name": "Lucide icons",
@@ -429,16 +429,16 @@
       "repository": "marincountygov/marin-zipper",
       "url": "https://github.com/marincountygov/marin-zipper",
       "license": "MIT",
-      "pushedAt": "2026-12-12T00:41:01Z",
+      "pushedAt": "2026-12-18T17:34:02Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-14T22:26:53.766Z",
+        "fetchedAt": "2026-12-21T19:28:56.590Z",
         "percentages": {
-          "JavaScript": 49.2,
-          "Python": 27.4,
-          "HTML": 15.9,
-          "CSS": 4.5,
-          "Shell": 3
+          "JavaScript": 46.8,
+          "Python": 23.6,
+          "HTML": 22.4,
+          "CSS": 3.9,
+          "Shell": 3.4
         },
         "primary": "JavaScript"
       },
@@ -457,7 +457,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-14T22:26:54Z",
+          "generated": "2026-12-21T19:28:56Z",
           "source": "GitHub dependency graph",
           "packages": 6,
           "path": "tech/sbom/marin-zipper.spdx.json"
@@ -468,12 +468,12 @@
         "components": [
           {
             "name": "Marin App Shell",
-            "version": "3.9.0",
+            "version": "3.20.0",
             "license": "MIT License"
           },
           {
             "name": "Marin UI",
-            "version": "2.4.2",
+            "version": "2.9.0",
             "license": "MIT License"
           },
           {
@@ -505,15 +505,15 @@
       "repository": "marincountygov/marin-app-shell",
       "url": "https://github.com/marincountygov/marin-app-shell",
       "license": "MIT",
-      "pushedAt": "2026-12-14T22:24:05Z",
+      "pushedAt": "2026-12-18T21:30:35Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-14T22:27:01.847Z",
+        "fetchedAt": "2026-12-21T19:29:05.075Z",
         "percentages": {
-          "Python": 62.5,
-          "JavaScript": 34,
-          "CSS": 2,
-          "HTML": 1,
+          "Python": 68.1,
+          "JavaScript": 28.7,
+          "CSS": 1.8,
+          "HTML": 0.7,
           "Shell": 0.6
         },
         "primary": "Python"
@@ -530,7 +530,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-14T22:27:02Z",
+          "generated": "2026-12-21T19:29:05Z",
           "source": "GitHub dependency graph",
           "packages": 3,
           "path": "tech/sbom/marin-app-shell.spdx.json"
@@ -555,16 +555,16 @@
       "repository": "marincountygov/marin-ui",
       "url": "https://github.com/marincountygov/marin-ui",
       "license": "MIT",
-      "pushedAt": "2026-12-14T21:53:39Z",
+      "pushedAt": "2026-12-18T21:30:33Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-14T22:27:02.882Z",
+        "fetchedAt": "2026-12-21T19:29:05.963Z",
         "percentages": {
-          "JavaScript": 43.5,
-          "Python": 33.5,
-          "CSS": 17.8,
-          "HTML": 3.8,
-          "Shell": 1.4
+          "JavaScript": 43.2,
+          "Python": 31,
+          "CSS": 20.2,
+          "HTML": 4.3,
+          "Shell": 1.3
         },
         "primary": "JavaScript"
       },
@@ -580,7 +580,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-14T22:27:03Z",
+          "generated": "2026-12-21T19:29:06Z",
           "source": "GitHub dependency graph",
           "packages": 5,
           "path": "tech/sbom/marin-ui.spdx.json"
@@ -591,12 +591,12 @@
         "components": [
           {
             "name": "Marin App Shell",
-            "version": "3.9.0",
+            "version": "3.17.0",
             "license": "MIT License"
           },
           {
             "name": "Marin UI",
-            "version": "2.4.2",
+            "version": "2.6.1",
             "license": "MIT License"
           }
         ]
@@ -617,16 +617,16 @@
       "repository": "marincountygov/marin-csv",
       "url": "https://github.com/marincountygov/marin-csv",
       "license": "MIT",
-      "pushedAt": "2026-12-12T00:40:21Z",
+      "pushedAt": "2026-12-17T20:22:42Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-14T22:26:54.759Z",
+        "fetchedAt": "2026-12-21T19:28:57.630Z",
         "percentages": {
-          "JavaScript": 62.2,
-          "Python": 28.9,
+          "JavaScript": 62.5,
+          "Python": 28.7,
           "CSS": 4.1,
-          "HTML": 4,
-          "Shell": 0.7
+          "HTML": 3.9,
+          "Shell": 0.9
         },
         "primary": "JavaScript"
       },
@@ -645,7 +645,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-14T22:26:55Z",
+          "generated": "2026-12-21T19:28:57Z",
           "source": "GitHub dependency graph",
           "packages": 6,
           "path": "tech/sbom/marin-csv.spdx.json"
@@ -656,12 +656,12 @@
         "components": [
           {
             "name": "Marin App Shell",
-            "version": "3.9.0",
+            "version": "3.17.0",
             "license": "MIT License"
           },
           {
             "name": "Marin UI",
-            "version": "2.4.2",
+            "version": "2.6.1",
             "license": "MIT License"
           },
           {
@@ -689,16 +689,16 @@
       "repository": "marincountygov/marin-meeting-meter",
       "url": "https://github.com/marincountygov/marin-meeting-meter",
       "license": "MIT",
-      "pushedAt": "2026-12-12T00:40:42Z",
+      "pushedAt": "2026-12-18T17:34:04Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-14T22:26:51.716Z",
+        "fetchedAt": "2026-12-21T19:28:54.661Z",
         "percentages": {
-          "JavaScript": 53.5,
-          "Python": 23.9,
-          "HTML": 11.5,
-          "CSS": 9.2,
-          "Shell": 1.8
+          "JavaScript": 49.5,
+          "HTML": 20.9,
+          "Python": 20.8,
+          "CSS": 6.8,
+          "Shell": 2
         },
         "primary": "JavaScript"
       },
@@ -714,7 +714,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-14T22:26:51Z",
+          "generated": "2026-12-21T19:28:54Z",
           "source": "GitHub dependency graph",
           "packages": 6,
           "path": "tech/sbom/marin-meeting-meter.spdx.json"
@@ -725,12 +725,12 @@
         "components": [
           {
             "name": "Marin App Shell",
-            "version": "3.9.0",
+            "version": "3.20.0",
             "license": "MIT License"
           },
           {
             "name": "Marin UI",
-            "version": "2.4.2",
+            "version": "2.9.0",
             "license": "MIT License"
           }
         ]
@@ -747,16 +747,16 @@
       "repository": "marincountygov/marin-learn",
       "url": "https://github.com/marincountygov/marin-learn",
       "license": "MIT",
-      "pushedAt": "2026-12-12T00:40:33Z",
+      "pushedAt": "2026-12-17T20:22:53Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-14T22:26:50.673Z",
+        "fetchedAt": "2026-12-21T19:28:53.732Z",
         "percentages": {
-          "JavaScript": 58,
-          "Python": 36.4,
+          "JavaScript": 58.3,
+          "Python": 36,
           "CSS": 3.9,
           "HTML": 1.2,
-          "Shell": 0.5
+          "Shell": 0.6
         },
         "primary": "JavaScript"
       },
@@ -772,7 +772,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-14T22:26:50Z",
+          "generated": "2026-12-21T19:28:53Z",
           "source": "GitHub dependency graph",
           "packages": 7,
           "path": "tech/sbom/marin-learn.spdx.json"
@@ -783,12 +783,12 @@
         "components": [
           {
             "name": "Marin App Shell",
-            "version": "3.9.0",
+            "version": "3.17.0",
             "license": "MIT License"
           },
           {
             "name": "Marin UI",
-            "version": "2.4.2",
+            "version": "2.6.1",
             "license": "MIT License"
           },
           {
@@ -810,15 +810,15 @@
       "repository": "marincountygov/marin-chat",
       "url": "https://github.com/marincountygov/marin-chat",
       "license": "MIT",
-      "pushedAt": "2026-12-12T00:40:19Z",
+      "pushedAt": "2026-12-17T20:22:38Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-14T22:26:55.757Z",
+        "fetchedAt": "2026-12-21T19:28:58.576Z",
         "percentages": {
-          "Python": 51.7,
-          "HTML": 45.2,
-          "Shell": 2,
-          "JavaScript": 0.5,
+          "Python": 50.3,
+          "HTML": 43.1,
+          "JavaScript": 3.6,
+          "Shell": 2.5,
           "CSS": 0.5
         },
         "primary": "Python"
@@ -838,7 +838,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-14T22:26:56Z",
+          "generated": "2026-12-21T19:28:58Z",
           "source": "GitHub dependency graph",
           "packages": 7,
           "path": "tech/sbom/marin-chat.spdx.json"
@@ -849,12 +849,12 @@
         "components": [
           {
             "name": "Marin App Shell",
-            "version": "3.9.0",
+            "version": "3.17.0",
             "license": "MIT License"
           },
           {
             "name": "Marin UI",
-            "version": "2.4.2",
+            "version": "2.6.1",
             "license": "MIT License"
           }
         ]
@@ -873,10 +873,10 @@
       "repository": "marincountygov/marin-budget",
       "url": "https://github.com/marincountygov/marin-budget",
       "license": "MIT",
-      "pushedAt": "2026-12-13T13:39:06Z",
+      "pushedAt": "2026-12-21T09:16:43Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-14T22:26:56.715Z",
+        "fetchedAt": "2026-12-21T19:28:59.625Z",
         "percentages": {
           "HTML": 98.3,
           "JavaScript": 1.3,
@@ -901,7 +901,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-14T22:26:56Z",
+          "generated": "2026-12-21T19:28:59Z",
           "source": "GitHub dependency graph",
           "packages": 5,
           "path": "tech/sbom/marin-budget.spdx.json"
@@ -949,13 +949,13 @@
       "repository": "marincountygov/marin-pulse",
       "url": "https://github.com/marincountygov/marin-pulse",
       "license": "MIT",
-      "pushedAt": "2026-12-12T00:40:52Z",
+      "pushedAt": "2026-12-19T00:19:48Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-14T22:26:57.744Z",
+        "fetchedAt": "2026-12-21T19:29:00.480Z",
         "percentages": {
-          "HTML": 97.4,
-          "JavaScript": 1.6,
+          "HTML": 97.2,
+          "JavaScript": 1.7,
           "Python": 0.9,
           "CSS": 0.1,
           "Shell": 0.1
@@ -977,7 +977,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-14T22:26:58Z",
+          "generated": "2026-12-21T19:29:00Z",
           "source": "GitHub dependency graph",
           "packages": 7,
           "path": "tech/sbom/marin-pulse.spdx.json"
@@ -988,12 +988,12 @@
         "components": [
           {
             "name": "Marin App Shell",
-            "version": "3.9.0",
+            "version": "3.19.0",
             "license": "MIT License"
           },
           {
             "name": "Marin UI",
-            "version": "2.4.2",
+            "version": "2.8.0",
             "license": "MIT License"
           },
           {
@@ -1003,11 +1003,6 @@
           {
             "name": "Open Sans",
             "license": "SIL Open Font License 1.1"
-          },
-          {
-            "name": "Chart.js",
-            "version": "4.5.1",
-            "license": "MIT License (`vendor/chart.min.js`, license in `vendor/CHART_LICENSE.md`), used to draw the charts on Organization pages"
           }
         ]
       },
@@ -1025,16 +1020,16 @@
       "repository": "marincountygov/marin-software",
       "url": "https://github.com/marincountygov/marin-software",
       "license": "MIT",
-      "pushedAt": "2026-12-12T00:40:58Z",
+      "pushedAt": "2026-12-17T20:23:22Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-14T22:26:58.764Z",
+        "fetchedAt": "2026-12-21T19:29:01.813Z",
         "percentages": {
-          "Python": 77.9,
-          "JavaScript": 12.6,
-          "HTML": 5.3,
-          "Shell": 3.9,
-          "CSS": 0.2
+          "Python": 72.2,
+          "JavaScript": 18.1,
+          "HTML": 4.8,
+          "Shell": 4.7,
+          "CSS": 0.1
         },
         "primary": "Python"
       },
@@ -1053,7 +1048,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-14T22:26:59Z",
+          "generated": "2026-12-21T19:29:02Z",
           "source": "GitHub dependency graph",
           "packages": 6,
           "path": "tech/sbom/marin-software.spdx.json"
@@ -1064,12 +1059,12 @@
         "components": [
           {
             "name": "Marin App Shell",
-            "version": "3.9.0",
+            "version": "3.17.0",
             "license": "MIT License"
           },
           {
             "name": "Marin UI",
-            "version": "2.4.2",
+            "version": "2.6.1",
             "license": "MIT License"
           }
         ]
@@ -1096,15 +1091,15 @@
       "repository": "marincountygov/marin-jobs",
       "url": "https://github.com/marincountygov/marin-jobs",
       "license": "MIT",
-      "pushedAt": "2026-12-12T00:40:30Z",
+      "pushedAt": "2026-12-17T20:22:50Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-14T22:26:59.821Z",
+        "fetchedAt": "2026-12-21T19:29:02.913Z",
         "percentages": {
-          "Python": 69.4,
-          "JavaScript": 22.3,
-          "HTML": 4.9,
-          "Shell": 2.9,
+          "Python": 65.8,
+          "JavaScript": 25.7,
+          "HTML": 4.6,
+          "Shell": 3.5,
           "CSS": 0.4
         },
         "primary": "Python"
@@ -1124,7 +1119,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-14T22:27:00Z",
+          "generated": "2026-12-21T19:29:03Z",
           "source": "GitHub dependency graph",
           "packages": 6,
           "path": "tech/sbom/marin-jobs.spdx.json"
@@ -1135,12 +1130,12 @@
         "components": [
           {
             "name": "Marin App Shell",
-            "version": "3.9.0",
+            "version": "3.17.0",
             "license": "MIT License"
           },
           {
             "name": "Marin UI",
-            "version": "2.4.2",
+            "version": "2.6.1",
             "license": "MIT License"
           }
         ]
@@ -1167,16 +1162,16 @@
       "repository": "marincountygov/marin-census",
       "url": "https://github.com/marincountygov/marin-census",
       "license": "MIT",
-      "pushedAt": "2026-12-12T00:40:16Z",
+      "pushedAt": "2026-12-17T20:22:35Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-14T22:27:00.737Z",
+        "fetchedAt": "2026-12-21T19:29:03.946Z",
         "percentages": {
-          "Python": 51.1,
-          "JavaScript": 39.9,
+          "Python": 50.6,
+          "JavaScript": 40.1,
           "CSS": 3.8,
-          "HTML": 3.7,
-          "Shell": 1.6
+          "HTML": 3.6,
+          "Shell": 1.9
         },
         "primary": "Python"
       },
@@ -1192,7 +1187,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-14T22:27:00Z",
+          "generated": "2026-12-21T19:29:04Z",
           "source": "GitHub dependency graph",
           "packages": 4,
           "path": "tech/sbom/marin-census.spdx.json"
@@ -1203,16 +1198,13 @@
         "components": [
           {
             "name": "Marin App Shell",
-            "version": "3.9.0",
+            "version": "3.17.0",
             "license": "MIT License"
           },
           {
             "name": "Marin UI",
-            "version": "2.4.2",
+            "version": "2.6.1",
             "license": "MIT License"
-          },
-          {
-            "name": "Chart.js"
           }
         ]
       },

@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "com.github.marincountygov/marin-chat",
-  "documentNamespace": "https://spdx.org/spdxdocs/protobom/aeea93ed-6cf1-4df3-8363-01399f820a10",
+  "documentNamespace": "https://spdx.org/spdxdocs/protobom/4db728bf-ae54-43e0-85ae-0a8072a904c2",
   "creationInfo": {
     "creators": [
-      "Tool: protobom-v0.0.0-20261214215331-855dd4851337+dirty",
+      "Tool: protobom-v0.0.0-20261218144205-d89a81ef7e77+dirty",
       "Tool: GitHub.com-Dependency-Graph",
       "Tool: dependabot"
     ],
-    "created": "2026-12-14T22:26:56Z"
+    "created": "2026-12-21T19:28:58Z"
   },
   "packages": [
     {
@@ -57,20 +57,6 @@
       ]
     },
     {
-      "name": "marincountygov/marin-app-shell/.github/workflows/accessibility.yml",
-      "SPDXID": "SPDXRef-githubactions-marincountygovmarin-app-shell.githubworkflows-accessibility.yml-main-997a0e",
-      "versionInfo": "main",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:githubactions/marincountygov/marin-app-shell/.github/workflows/accessibility.yml@main"
-        }
-      ]
-    },
-    {
       "name": "marincountygov/marin-app-shell/.github/workflows/dependencies.yml",
       "SPDXID": "SPDXRef-githubactions-marincountygovmarin-app-shell.githubworkflows-dependencies.yml-main-542a75",
       "versionInfo": "main",
@@ -81,6 +67,20 @@
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
           "referenceLocator": "pkg:githubactions/marincountygov/marin-app-shell/.github/workflows/dependencies.yml@main"
+        }
+      ]
+    },
+    {
+      "name": "marincountygov/marin-app-shell/.github/workflows/accessibility.yml",
+      "SPDXID": "SPDXRef-githubactions-marincountygovmarin-app-shell.githubworkflows-accessibility.yml-main-997a0e",
+      "versionInfo": "main",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:githubactions/marincountygov/marin-app-shell/.github/workflows/accessibility.yml@main"
         }
       ]
     },
@@ -132,12 +132,12 @@
     },
     {
       "spdxElementId": "SPDXRef-github-marincountygov-marin-chat-main-9eae8e",
-      "relatedSpdxElement": "SPDXRef-githubactions-marincountygovmarin-app-shell.githubworkflows-accessibility.yml-main-997a0e",
+      "relatedSpdxElement": "SPDXRef-githubactions-marincountygovmarin-app-shell.githubworkflows-dependencies.yml-main-542a75",
       "relationshipType": "DEPENDS_ON"
     },
     {
       "spdxElementId": "SPDXRef-github-marincountygov-marin-chat-main-9eae8e",
-      "relatedSpdxElement": "SPDXRef-githubactions-marincountygovmarin-app-shell.githubworkflows-dependencies.yml-main-542a75",
+      "relatedSpdxElement": "SPDXRef-githubactions-marincountygovmarin-app-shell.githubworkflows-accessibility.yml-main-997a0e",
       "relationshipType": "DEPENDS_ON"
     },
     {
