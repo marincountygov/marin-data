@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T19:08:29.594Z",
+  "generatedAt": "2026-12-28T20:09:21.151Z",
   "source": {
     "name": "Google Lighthouse",
     "service": "PageSpeed Insights API",
@@ -18,9 +18,9 @@
       "status": "success",
       "url": "https://marincountygov.github.io/marin-os/",
       "score": 100,
-      "testedAt": "2026-12-21T19:03:57.378Z",
+      "testedAt": "2026-12-28T20:05:09.852Z",
       "performance": 100,
-      "layoutShift": 0,
+      "layoutShift": 0.001,
       "bestPractices": 100,
       "seo": 100,
       "desktop": {
@@ -30,7 +30,7 @@
         "bestPractices": 100,
         "seo": 100
       },
-      "lighthouseVersion": "13.8.0",
+      "lighthouseVersion": "13.9.0",
       "audits": [
         {
           "id": "focusable-controls",
@@ -98,19 +98,19 @@
       "status": "success",
       "url": "https://marincountygov.github.io/marin-magic/",
       "score": 100,
-      "testedAt": "2026-12-21T19:04:14.776Z",
+      "testedAt": "2026-12-28T20:05:28.629Z",
       "performance": 100,
-      "layoutShift": 0.004,
+      "layoutShift": 0.003,
       "bestPractices": 100,
       "seo": 100,
       "desktop": {
         "score": 100,
         "performance": 100,
-        "layoutShift": 0.001,
+        "layoutShift": 0,
         "bestPractices": 100,
         "seo": 100
       },
-      "lighthouseVersion": "13.8.0",
+      "lighthouseVersion": "13.9.0",
       "audits": [
         {
           "id": "focusable-controls",
@@ -178,7 +178,7 @@
       "status": "success",
       "url": "https://marincountygov.github.io/marin-docs/",
       "score": 100,
-      "testedAt": "2026-12-21T19:04:30.374Z",
+      "testedAt": "2026-12-28T20:05:42.551Z",
       "performance": 100,
       "layoutShift": 0.001,
       "bestPractices": 100,
@@ -190,7 +190,7 @@
         "bestPractices": 100,
         "seo": 100
       },
-      "lighthouseVersion": "13.8.0",
+      "lighthouseVersion": "13.9.0",
       "audits": [
         {
           "id": "focusable-controls",
@@ -258,19 +258,19 @@
       "status": "success",
       "url": "https://marincountygov.github.io/marin-mentions/",
       "score": 100,
-      "testedAt": "2026-12-21T19:04:50.284Z",
+      "testedAt": "2026-12-28T20:05:57.958Z",
       "performance": 100,
-      "layoutShift": 0,
+      "layoutShift": 0.031,
       "bestPractices": 96,
       "seo": 100,
       "desktop": {
         "score": 100,
-        "performance": 100,
-        "layoutShift": 0.034,
+        "performance": 98,
+        "layoutShift": 0.01,
         "bestPractices": 96,
         "seo": 100
       },
-      "lighthouseVersion": "13.8.0",
+      "lighthouseVersion": "13.9.0",
       "audits": [
         {
           "id": "focusable-controls",
@@ -338,9 +338,9 @@
       "status": "success",
       "url": "https://marincountygov.github.io/marin-learn/",
       "score": 100,
-      "testedAt": "2026-12-21T19:05:07.868Z",
+      "testedAt": "2026-12-28T20:06:18.553Z",
       "performance": 92,
-      "layoutShift": 0,
+      "layoutShift": 0.001,
       "bestPractices": 100,
       "seo": 100,
       "desktop": {
@@ -350,7 +350,7 @@
         "bestPractices": 100,
         "seo": 100
       },
-      "lighthouseVersion": "13.8.0",
+      "lighthouseVersion": "13.9.0",
       "audits": [
         {
           "id": "focusable-controls",
@@ -418,7 +418,7 @@
       "status": "success",
       "url": "https://marincountygov.github.io/marin-meeting-meter/",
       "score": 100,
-      "testedAt": "2026-12-21T19:05:24.108Z",
+      "testedAt": "2026-12-28T20:06:33.102Z",
       "performance": 100,
       "layoutShift": 0.001,
       "bestPractices": 100,
@@ -430,7 +430,7 @@
         "bestPractices": 100,
         "seo": 100
       },
-      "lighthouseVersion": "13.8.0",
+      "lighthouseVersion": "13.9.0",
       "audits": [
         {
           "id": "focusable-controls",
@@ -498,19 +498,19 @@
       "status": "success",
       "url": "https://marincountygov.github.io/marin-anonymizer/",
       "score": 100,
-      "testedAt": "2026-12-21T19:05:41.052Z",
+      "testedAt": "2026-12-28T20:06:48.185Z",
       "performance": 100,
-      "layoutShift": 0.003,
+      "layoutShift": 0.001,
       "bestPractices": 100,
       "seo": 100,
       "desktop": {
         "score": 100,
         "performance": 100,
-        "layoutShift": 0.001,
+        "layoutShift": 0,
         "bestPractices": 100,
         "seo": 100
       },
-      "lighthouseVersion": "13.8.0",
+      "lighthouseVersion": "13.9.0",
       "audits": [
         {
           "id": "focusable-controls",
@@ -578,9 +578,9 @@
       "status": "success",
       "url": "https://marincountygov.github.io/marin-zipper/",
       "score": 100,
-      "testedAt": "2026-12-21T19:05:58.575Z",
+      "testedAt": "2026-12-28T20:07:05.152Z",
       "performance": 100,
-      "layoutShift": 0,
+      "layoutShift": 0.003,
       "bestPractices": 100,
       "seo": 100,
       "desktop": {
@@ -590,7 +590,7 @@
         "bestPractices": 100,
         "seo": 100
       },
-      "lighthouseVersion": "13.8.0",
+      "lighthouseVersion": "13.9.0",
       "audits": [
         {
           "id": "focusable-controls",
@@ -658,19 +658,19 @@
       "status": "success",
       "url": "https://marincountygov.github.io/marin-csv/",
       "score": 100,
-      "testedAt": "2026-12-21T19:06:16.972Z",
-      "performance": 100,
-      "layoutShift": 0,
+      "testedAt": "2026-12-28T20:07:18.451Z",
+      "performance": 95,
+      "layoutShift": 0.132,
       "bestPractices": 100,
       "seo": 100,
       "desktop": {
         "score": 100,
         "performance": 100,
-        "layoutShift": 0.003,
+        "layoutShift": 0,
         "bestPractices": 100,
         "seo": 100
       },
-      "lighthouseVersion": "13.8.0",
+      "lighthouseVersion": "13.9.0",
       "audits": [
         {
           "id": "focusable-controls",
@@ -738,7 +738,7 @@
       "status": "success",
       "url": "https://marincountygov.github.io/marin-chat/",
       "score": 100,
-      "testedAt": "2026-12-21T19:06:35.173Z",
+      "testedAt": "2026-12-28T20:07:33.183Z",
       "performance": 100,
       "layoutShift": 0.001,
       "bestPractices": 100,
@@ -750,7 +750,7 @@
         "bestPractices": 100,
         "seo": 100
       },
-      "lighthouseVersion": "13.8.0",
+      "lighthouseVersion": "13.9.0",
       "audits": [
         {
           "id": "focusable-controls",
@@ -818,7 +818,7 @@
       "status": "success",
       "url": "https://marincountygov.github.io/marin-budget/",
       "score": 100,
-      "testedAt": "2026-12-21T19:06:51.139Z",
+      "testedAt": "2026-12-28T20:07:45.893Z",
       "performance": 100,
       "layoutShift": 0,
       "bestPractices": 100,
@@ -830,7 +830,7 @@
         "bestPractices": 100,
         "seo": 100
       },
-      "lighthouseVersion": "13.8.0",
+      "lighthouseVersion": "13.9.0",
       "audits": [
         {
           "id": "focusable-controls",
@@ -898,7 +898,7 @@
       "status": "success",
       "url": "https://marincountygov.github.io/marin-pulse/",
       "score": 100,
-      "testedAt": "2026-12-21T19:07:04.446Z",
+      "testedAt": "2026-12-28T20:07:58.039Z",
       "performance": 99,
       "layoutShift": 0.015,
       "bestPractices": 100,
@@ -910,7 +910,7 @@
         "bestPractices": 100,
         "seo": 100
       },
-      "lighthouseVersion": "13.8.0",
+      "lighthouseVersion": "13.9.0",
       "audits": [
         {
           "id": "focusable-controls",
@@ -978,19 +978,19 @@
       "status": "success",
       "url": "https://marincountygov.github.io/marin-software/",
       "score": 100,
-      "testedAt": "2026-12-21T19:07:18.144Z",
-      "performance": 89,
+      "testedAt": "2026-12-28T20:08:16.472Z",
+      "performance": 91,
       "layoutShift": 0,
       "bestPractices": 100,
       "seo": 100,
       "desktop": {
         "score": 100,
-        "performance": 96,
+        "performance": 98,
         "layoutShift": 0,
         "bestPractices": 100,
         "seo": 100
       },
-      "lighthouseVersion": "13.8.0",
+      "lighthouseVersion": "13.9.0",
       "audits": [
         {
           "id": "focusable-controls",
@@ -1058,8 +1058,8 @@
       "status": "success",
       "url": "https://marincountygov.github.io/marin-jobs/",
       "score": 100,
-      "testedAt": "2026-12-21T19:07:48.914Z",
-      "performance": 81,
+      "testedAt": "2026-12-28T20:08:42.686Z",
+      "performance": 89,
       "layoutShift": 0.015,
       "bestPractices": 100,
       "seo": 100,
@@ -1070,7 +1070,7 @@
         "bestPractices": 100,
         "seo": 100
       },
-      "lighthouseVersion": "13.8.0",
+      "lighthouseVersion": "13.9.0",
       "audits": [
         {
           "id": "focusable-controls",
@@ -1138,7 +1138,7 @@
       "status": "success",
       "url": "https://marincountygov.github.io/marin-census/",
       "score": 100,
-      "testedAt": "2026-12-21T19:08:12.657Z",
+      "testedAt": "2026-12-28T20:09:01.457Z",
       "performance": 89,
       "layoutShift": 0.001,
       "bestPractices": 100,
@@ -1150,7 +1150,7 @@
         "bestPractices": 100,
         "seo": 100
       },
-      "lighthouseVersion": "13.8.0",
+      "lighthouseVersion": "13.9.0",
       "audits": [
         {
           "id": "focusable-controls",
