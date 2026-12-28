@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "com.github.marincountygov/marin-docs",
-  "documentNamespace": "https://spdx.org/spdxdocs/protobom/2ddc1aab-2e3e-4e7a-92d5-5105bc58885f",
+  "documentNamespace": "https://spdx.org/spdxdocs/protobom/7ff3602e-d14e-4abe-b737-b1bcf5e385a1",
   "creationInfo": {
     "creators": [
       "Tool: protobom-v0.0.0-20261218144205-d89a81ef7e77+dirty",
       "Tool: GitHub.com-Dependency-Graph",
       "Tool: dependabot"
     ],
-    "created": "2026-12-21T19:28:52Z"
+    "created": "2026-12-28T20:20:55Z"
   },
   "packages": [
     {
@@ -25,6 +25,48 @@
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
           "referenceLocator": "pkg:pypi/playwright@1.65.2"
+        }
+      ]
+    },
+    {
+      "name": "actions/checkout",
+      "SPDXID": "SPDXRef-githubactions-actions-checkout-3d3c42e5aac5ba805825da76410c181273ba90b1-a75f5c",
+      "versionInfo": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:githubactions/actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1"
+        }
+      ]
+    },
+    {
+      "name": "actions/setup-node",
+      "SPDXID": "SPDXRef-githubactions-actions-setup-node-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce-9731ff",
+      "versionInfo": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:githubactions/actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce"
+        }
+      ]
+    },
+    {
+      "name": "actions/setup-python",
+      "SPDXID": "SPDXRef-githubactions-actions-setup-python-6d4fd22b20465ccc0f7354476588e8df7c9ca0e0-42f512",
+      "versionInfo": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:githubactions/actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0"
         }
       ]
     },
@@ -57,48 +99,6 @@
       ]
     },
     {
-      "name": "actions/setup-node",
-      "SPDXID": "SPDXRef-githubactions-actions-setup-node-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce-9731ff",
-      "versionInfo": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:githubactions/actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce"
-        }
-      ]
-    },
-    {
-      "name": "actions/checkout",
-      "SPDXID": "SPDXRef-githubactions-actions-checkout-3d3c42e5aac5ba805825da76410c181273ba90b1-a75f5c",
-      "versionInfo": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:githubactions/actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1"
-        }
-      ]
-    },
-    {
-      "name": "actions/setup-python",
-      "SPDXID": "SPDXRef-githubactions-actions-setup-python-6d4fd22b20465ccc0f7354476588e8df7c9ca0e0-42f512",
-      "versionInfo": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:githubactions/actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0"
-        }
-      ]
-    },
-    {
       "name": "com.github.marincountygov/marin-docs",
       "SPDXID": "SPDXRef-github-marincountygov-marin-docs-main-06d7c4",
       "versionInfo": "main",
@@ -122,6 +122,11 @@
     },
     {
       "spdxElementId": "SPDXRef-github-marincountygov-marin-docs-main-06d7c4",
+      "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-python-6d4fd22b20465ccc0f7354476588e8df7c9ca0e0-42f512",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-github-marincountygov-marin-docs-main-06d7c4",
       "relatedSpdxElement": "SPDXRef-githubactions-marincountygovmarin-app-shell.githubworkflows-dependencies.yml-main-542a75",
       "relationshipType": "DEPENDS_ON"
     },
@@ -132,17 +137,12 @@
     },
     {
       "spdxElementId": "SPDXRef-github-marincountygov-marin-docs-main-06d7c4",
-      "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-node-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce-9731ff",
-      "relationshipType": "DEPENDS_ON"
-    },
-    {
-      "spdxElementId": "SPDXRef-github-marincountygov-marin-docs-main-06d7c4",
       "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-3d3c42e5aac5ba805825da76410c181273ba90b1-a75f5c",
       "relationshipType": "DEPENDS_ON"
     },
     {
       "spdxElementId": "SPDXRef-github-marincountygov-marin-docs-main-06d7c4",
-      "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-python-6d4fd22b20465ccc0f7354476588e8df7c9ca0e0-42f512",
+      "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-node-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce-9731ff",
       "relationshipType": "DEPENDS_ON"
     },
     {

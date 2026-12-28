@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T19:29:06.488Z",
+  "generatedAt": "2026-12-28T20:21:11.069Z",
   "source": {
     "name": "GitHub",
     "apis": [
@@ -21,7 +21,7 @@
       "pushedAt": "2026-12-17T20:22:19Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-21T19:28:49.350Z",
+        "fetchedAt": "2026-12-28T20:20:52.975Z",
         "percentages": {
           "JavaScript": 42.7,
           "Python": 34,
@@ -46,7 +46,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-21T19:28:49Z",
+          "generated": "2026-12-28T20:20:53Z",
           "source": "GitHub dependency graph",
           "packages": 7,
           "path": "tech/sbom/marin-os.spdx.json"
@@ -86,7 +86,7 @@
       "pushedAt": "2026-12-17T20:23:02Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-21T19:28:50.878Z",
+        "fetchedAt": "2026-12-28T20:20:54.731Z",
         "percentages": {
           "Python": 48.8,
           "JavaScript": 28.8,
@@ -112,7 +112,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-21T19:28:51Z",
+          "generated": "2026-12-28T20:20:55Z",
           "source": "GitHub dependency graph",
           "packages": 7,
           "path": "tech/sbom/marin-magic.spdx.json"
@@ -173,7 +173,7 @@
       "pushedAt": "2026-12-17T20:22:15Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-21T19:28:51.835Z",
+        "fetchedAt": "2026-12-28T20:20:55.705Z",
         "percentages": {
           "HTML": 87.8,
           "JavaScript": 6,
@@ -198,7 +198,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-21T19:28:52Z",
+          "generated": "2026-12-28T20:20:55Z",
           "source": "GitHub dependency graph",
           "packages": 7,
           "path": "tech/sbom/marin-docs.spdx.json"
@@ -244,7 +244,7 @@
       "pushedAt": "2026-12-17T20:23:10Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-21T19:28:52.787Z",
+        "fetchedAt": "2026-12-28T20:20:56.734Z",
         "percentages": {
           "JavaScript": 75.4,
           "Python": 17.4,
@@ -271,7 +271,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-21T19:28:53Z",
+          "generated": "2026-12-28T20:20:57Z",
           "source": "GitHub dependency graph",
           "packages": 17,
           "path": "tech/sbom/marin-mentions.spdx.json"
@@ -345,7 +345,7 @@
       "pushedAt": "2026-12-17T20:22:23Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-21T19:28:55.614Z",
+        "fetchedAt": "2026-12-28T20:20:59.933Z",
         "percentages": {
           "JavaScript": 43.4,
           "Python": 36.4,
@@ -371,7 +371,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-21T19:28:55Z",
+          "generated": "2026-12-28T20:21:00Z",
           "source": "GitHub dependency graph",
           "packages": 7,
           "path": "tech/sbom/marin-anonymizer.spdx.json"
@@ -432,7 +432,7 @@
       "pushedAt": "2026-12-18T17:34:02Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-21T19:28:56.590Z",
+        "fetchedAt": "2026-12-28T20:21:00.988Z",
         "percentages": {
           "JavaScript": 46.8,
           "Python": 23.6,
@@ -457,7 +457,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-21T19:28:56Z",
+          "generated": "2026-12-28T20:21:01Z",
           "source": "GitHub dependency graph",
           "packages": 6,
           "path": "tech/sbom/marin-zipper.spdx.json"
@@ -508,7 +508,7 @@
       "pushedAt": "2026-12-18T21:30:35Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-21T19:29:05.075Z",
+        "fetchedAt": "2026-12-28T20:21:09.353Z",
         "percentages": {
           "Python": 68.1,
           "JavaScript": 28.7,
@@ -530,7 +530,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-21T19:29:05Z",
+          "generated": "2026-12-28T20:21:09Z",
           "source": "GitHub dependency graph",
           "packages": 3,
           "path": "tech/sbom/marin-app-shell.spdx.json"
@@ -558,7 +558,7 @@
       "pushedAt": "2026-12-18T21:30:33Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-21T19:29:05.963Z",
+        "fetchedAt": "2026-12-28T20:21:10.549Z",
         "percentages": {
           "JavaScript": 43.2,
           "Python": 31,
@@ -580,7 +580,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-21T19:29:06Z",
+          "generated": "2026-12-28T20:21:10Z",
           "source": "GitHub dependency graph",
           "packages": 5,
           "path": "tech/sbom/marin-ui.spdx.json"
@@ -617,27 +617,27 @@
       "repository": "marincountygov/marin-csv",
       "url": "https://github.com/marincountygov/marin-csv",
       "license": "MIT",
-      "pushedAt": "2026-12-17T20:22:42Z",
+      "pushedAt": "2026-12-21T23:24:36Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-21T19:28:57.630Z",
+        "fetchedAt": "2026-12-28T20:21:02.059Z",
         "percentages": {
-          "JavaScript": 62.5,
-          "Python": 28.7,
-          "CSS": 4.1,
-          "HTML": 3.9,
-          "Shell": 0.9
+          "JavaScript": 62.2,
+          "Python": 27.8,
+          "CSS": 4.9,
+          "HTML": 4.3,
+          "Shell": 0.8
         },
         "primary": "JavaScript"
       },
       "dependencies": {
         "status": "success",
-        "total": 5,
-        "direct": 5,
+        "total": 6,
+        "direct": 6,
         "transitive": 0,
         "byEcosystem": {
           "npm": 2,
-          "githubactions": 3
+          "githubactions": 4
         },
         "licenses": [
           "MIT"
@@ -645,9 +645,9 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-21T19:28:57Z",
+          "generated": "2026-12-28T20:21:02Z",
           "source": "GitHub dependency graph",
-          "packages": 6,
+          "packages": 7,
           "path": "tech/sbom/marin-csv.spdx.json"
         }
       },
@@ -692,7 +692,7 @@
       "pushedAt": "2026-12-18T17:34:04Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-21T19:28:54.661Z",
+        "fetchedAt": "2026-12-28T20:20:58.967Z",
         "percentages": {
           "JavaScript": 49.5,
           "HTML": 20.9,
@@ -714,7 +714,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-21T19:28:54Z",
+          "generated": "2026-12-28T20:20:59Z",
           "source": "GitHub dependency graph",
           "packages": 6,
           "path": "tech/sbom/marin-meeting-meter.spdx.json"
@@ -750,7 +750,7 @@
       "pushedAt": "2026-12-17T20:22:53Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-21T19:28:53.732Z",
+        "fetchedAt": "2026-12-28T20:20:58.055Z",
         "percentages": {
           "JavaScript": 58.3,
           "Python": 36,
@@ -772,7 +772,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-21T19:28:53Z",
+          "generated": "2026-12-28T20:20:58Z",
           "source": "GitHub dependency graph",
           "packages": 7,
           "path": "tech/sbom/marin-learn.spdx.json"
@@ -813,7 +813,7 @@
       "pushedAt": "2026-12-17T20:22:38Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-21T19:28:58.576Z",
+        "fetchedAt": "2026-12-28T20:21:03.148Z",
         "percentages": {
           "Python": 50.3,
           "HTML": 43.1,
@@ -838,7 +838,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-21T19:28:58Z",
+          "generated": "2026-12-28T20:21:03Z",
           "source": "GitHub dependency graph",
           "packages": 7,
           "path": "tech/sbom/marin-chat.spdx.json"
@@ -873,10 +873,10 @@
       "repository": "marincountygov/marin-budget",
       "url": "https://github.com/marincountygov/marin-budget",
       "license": "MIT",
-      "pushedAt": "2026-12-21T09:16:43Z",
+      "pushedAt": "2026-12-28T11:55:08Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-21T19:28:59.625Z",
+        "fetchedAt": "2026-12-28T20:21:04.043Z",
         "percentages": {
           "HTML": 98.3,
           "JavaScript": 1.3,
@@ -901,7 +901,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-21T19:28:59Z",
+          "generated": "2026-12-28T20:21:04Z",
           "source": "GitHub dependency graph",
           "packages": 5,
           "path": "tech/sbom/marin-budget.spdx.json"
@@ -952,7 +952,7 @@
       "pushedAt": "2026-12-19T00:19:48Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-21T19:29:00.480Z",
+        "fetchedAt": "2026-12-28T20:21:05.168Z",
         "percentages": {
           "HTML": 97.2,
           "JavaScript": 1.7,
@@ -977,7 +977,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-21T19:29:00Z",
+          "generated": "2026-12-28T20:21:05Z",
           "source": "GitHub dependency graph",
           "packages": 7,
           "path": "tech/sbom/marin-pulse.spdx.json"
@@ -1023,7 +1023,7 @@
       "pushedAt": "2026-12-17T20:23:22Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-21T19:29:01.813Z",
+        "fetchedAt": "2026-12-28T20:21:06.203Z",
         "percentages": {
           "Python": 72.2,
           "JavaScript": 18.1,
@@ -1048,7 +1048,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-21T19:29:02Z",
+          "generated": "2026-12-28T20:21:06Z",
           "source": "GitHub dependency graph",
           "packages": 6,
           "path": "tech/sbom/marin-software.spdx.json"
@@ -1094,7 +1094,7 @@
       "pushedAt": "2026-12-17T20:22:50Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-21T19:29:02.913Z",
+        "fetchedAt": "2026-12-28T20:21:07.240Z",
         "percentages": {
           "Python": 65.8,
           "JavaScript": 25.7,
@@ -1119,7 +1119,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-21T19:29:03Z",
+          "generated": "2026-12-28T20:21:07Z",
           "source": "GitHub dependency graph",
           "packages": 6,
           "path": "tech/sbom/marin-jobs.spdx.json"
@@ -1165,7 +1165,7 @@
       "pushedAt": "2026-12-17T20:22:35Z",
       "languages": {
         "status": "success",
-        "fetchedAt": "2026-12-21T19:29:03.946Z",
+        "fetchedAt": "2026-12-28T20:21:08.195Z",
         "percentages": {
           "Python": 50.6,
           "JavaScript": 40.1,
@@ -1187,7 +1187,7 @@
         "sbom": {
           "format": "SPDX",
           "version": "2.3",
-          "generated": "2026-12-21T19:29:04Z",
+          "generated": "2026-12-28T20:21:08Z",
           "source": "GitHub dependency graph",
           "packages": 4,
           "path": "tech/sbom/marin-census.spdx.json"

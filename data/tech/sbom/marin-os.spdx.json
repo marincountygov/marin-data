@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "com.github.marincountygov/marin-os",
-  "documentNamespace": "https://spdx.org/spdxdocs/protobom/77b30bae-8166-45ee-95c6-48cab0c6027d",
+  "documentNamespace": "https://spdx.org/spdxdocs/protobom/0ddffaf3-9cb3-43a7-80a8-0937278221ef",
   "creationInfo": {
     "creators": [
       "Tool: protobom-v0.0.0-20261218144205-d89a81ef7e77+dirty",
       "Tool: GitHub.com-Dependency-Graph",
       "Tool: dependabot"
     ],
-    "created": "2026-12-21T19:28:49Z"
+    "created": "2026-12-28T20:20:53Z"
   },
   "packages": [
     {
@@ -29,20 +29,6 @@
       ]
     },
     {
-      "name": "actions/checkout",
-      "SPDXID": "SPDXRef-githubactions-actions-checkout-3d3c42e5aac5ba805825da76410c181273ba90b1-a75f5c",
-      "versionInfo": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:githubactions/actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1"
-        }
-      ]
-    },
-    {
       "name": "actions/setup-node",
       "SPDXID": "SPDXRef-githubactions-actions-setup-node-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce-9731ff",
       "versionInfo": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
@@ -53,6 +39,20 @@
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
           "referenceLocator": "pkg:githubactions/actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce"
+        }
+      ]
+    },
+    {
+      "name": "actions/checkout",
+      "SPDXID": "SPDXRef-githubactions-actions-checkout-3d3c42e5aac5ba805825da76410c181273ba90b1-a75f5c",
+      "versionInfo": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:githubactions/actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1"
         }
       ]
     },
@@ -137,12 +137,12 @@
     },
     {
       "spdxElementId": "SPDXRef-github-marincountygov-marin-os-main-fb26b7",
-      "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-3d3c42e5aac5ba805825da76410c181273ba90b1-a75f5c",
+      "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-node-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce-9731ff",
       "relationshipType": "DEPENDS_ON"
     },
     {
       "spdxElementId": "SPDXRef-github-marincountygov-marin-os-main-fb26b7",
-      "relatedSpdxElement": "SPDXRef-githubactions-actions-setup-node-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce-9731ff",
+      "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-3d3c42e5aac5ba805825da76410c181273ba90b1-a75f5c",
       "relationshipType": "DEPENDS_ON"
     },
     {
